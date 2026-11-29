@@ -1239,7 +1239,7 @@
    "Resource Management",
    "Fantasy"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-11-29"
  },
  "1588530": {
   "name": "Dungeon Alchemist",
@@ -1855,7 +1855,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-11-29"
  },
  "2768380": {
   "name": "Repterra",
@@ -6092,7 +6092,7 @@
    "Isometric",
    "City Builder"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-11-29"
  },
  "4356780": {
   "name": "Screen Stocks",
@@ -6746,7 +6746,7 @@
    "First-Person",
    "Colorful"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-11-29"
  },
  "3180150": {
   "name": "Mall Simulator",
@@ -7407,18 +7407,18 @@
    "Survival",
    "Multiplayer",
    "Automobile Sim",
+   "Exploration",
    "Realistic",
    "Simulation",
-   "Exploration",
    "Post-apocalyptic",
    "Procedural Generation",
-   "Crafting",
    "Adventure",
+   "Crafting",
    "Sandbox",
    "Choose Your Own Adventure",
    "Base Building"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-11-29"
  },
  "4984870": {
   "name": "Selkie's Salvage&Co.",
@@ -7614,7 +7614,7 @@
    "Capitalism",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-11-29"
  },
  "5312160": {
   "name": "Ocean Dynasty Tycoon",
@@ -13873,22 +13873,22 @@
   "first_review": "2026-11-13",
   "steam_tags": [
    "Strategy",
+   "Artificial Intelligence",
    "Auto Battler",
    "Roguelike",
-   "Tower Defense",
-   "Real Time Tactics",
-   "Roguelite",
    "Pixel Graphics",
+   "Tower Defense",
+   "Roguelite",
+   "Real Time Tactics",
    "2D",
    "Fantasy",
    "Magic",
+   "Indie",
    "Management",
    "Class-Based",
-   "Tactical",
-   "Indie",
-   "Perma Death"
+   "Tactical"
   ],
-  "tags_fetched": "2026-11-13"
+  "tags_fetched": "2026-11-29"
  },
  "5343400": {
   "name": "Car Flipper",
@@ -14407,19 +14407,20 @@
    "Strategy",
    "Tower Defense",
    "Outbreak Sim",
-   "2D",
-   "Top-Down",
-   "PvE",
-   "Singleplayer",
-   "Military",
    "Zombies",
+   "Top-Down",
+   "2D",
+   "Singleplayer",
+   "PvE",
+   "Military",
+   "Simulation",
    "Management",
    "Early Access",
-   "Simulation",
    "War",
-   "Artificial Intelligence"
+   "Artificial Intelligence",
+   "Co-op"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-11-29"
  },
  "2174510": {
   "name": "Backseat Champions",
@@ -14468,14 +14469,14 @@
    "Co-op",
    "Multiplayer",
    "Resource Management",
-   "First-Person",
    "Casual",
+   "First-Person",
    "Management",
-   "Historical",
+   "3D",
    "Indie",
-   "3D"
+   "Historical"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-11-29"
  },
  "4599880": {
   "name": "Grandma Left Me A Building",
@@ -20865,5 +20866,89 @@
    "Female Protagonist"
   ],
   "tags_fetched": "2026-11-28"
+ },
+ "40980": {
+  "name": "Stronghold Legends: Steam Edition",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40980/header.jpg?t=1758725817",
+  "release_date": "2016-09-15",
+  "coming_soon": false,
+  "fetched": "2026-11-29",
+  "first_review": "2016-09-15",
+  "steam_tags": [
+   "City Builder",
+   "Real Time Tactics",
+   "Colony Sim",
+   "Sandbox",
+   "Building",
+   "Management",
+   "Economy",
+   "Medieval",
+   "War",
+   "Military",
+   "Base Building",
+   "Strategy",
+   "Real-Time",
+   "RTS",
+   "Isometric"
+  ],
+  "tags_fetched": "2026-11-29"
+ },
+ "2368930": {
+  "name": "ISLANDERS: New Shores",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2368930/8b46bc2873941e4b04f70ce8008696734b2251eb/header.jpg?t=1767775872",
+  "release_date": "2025-07-10",
+  "coming_soon": false,
+  "fetched": "2026-11-29",
+  "first_review": "2025-07-10",
+  "steam_tags": [
+   "Casual",
+   "Strategy",
+   "City Builder",
+   "Relaxing",
+   "Building",
+   "Indie",
+   "Puzzle",
+   "Colorful",
+   "Atmospheric",
+   "Procedural Generation",
+   "Colony Sim",
+   "Turn-Based Strategy",
+   "Minimalist",
+   "Score Attack",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-11-29"
+ },
+ "5569910": {
+  "name": "Paint the Town",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/19d7f4376c76a1e54f40fd5f8a4f7343e186d496/header.jpg?t=1795793787",
+  "release_date": "2026-11-27",
+  "coming_soon": false,
+  "fetched": "2026-11-29",
+  "first_review": "2026-11-28",
+  "steam_tags": [
+   "Exploration",
+   "Job Simulator",
+   "Idler",
+   "Incremental",
+   "Casual",
+   "Simulation",
+   "Automation",
+   "3D",
+   "First-Person",
+   "Cozy",
+   "Relaxing",
+   "Wholesome",
+   "Cute",
+   "Indie",
+   "Cartoony"
+  ],
+  "tags_fetched": "2026-11-29"
  }
 }
