@@ -1099,7 +1099,7 @@
    "Capitalism",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-11-30"
  },
  "493340": {
   "name": "Planet Coaster",
@@ -1790,16 +1790,16 @@
    "Sandbox",
    "Open World",
    "Building",
-   "Online Co-Op",
    "Survival",
+   "Online Co-Op",
    "Adventure",
    "Co-op",
    "Space",
    "Exploration",
-   "3D",
-   "Resource Management"
+   "Resource Management",
+   "3D"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-11-30"
  },
  "1029780": {
   "name": "Going Medieval",
@@ -1911,7 +1911,7 @@
    "War",
    "Economy"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-11-30"
  },
  "323190": {
   "name": "Frostpunk",
@@ -2117,7 +2117,7 @@
    "Real-Time with Pause",
    "Difficult"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-11-30"
  },
  "3024040": {
   "name": "Stronghold Crusader: Definitive Edition",
@@ -2649,7 +2649,7 @@
    "Immersive Sim",
    "Base Building"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-11-30"
  },
  "602960": {
   "name": "Barotrauma",
@@ -4021,7 +4021,7 @@
    "RPG",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-15"
+  "tags_fetched": "2026-11-30"
  },
  "293760": {
   "name": "Automation - The Car Company Tycoon Game",
@@ -4469,7 +4469,7 @@
    "Relaxing",
    "Strategy"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-11-30"
  },
  "3846120": {
   "name": "MineMogul",
@@ -5449,7 +5449,7 @@
    "Sci-fi",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-11-30"
  },
  "4883590": {
   "name": "iRacing® Studios NASCAR 26",
@@ -7726,7 +7726,7 @@
    "Realistic",
    "Exploration"
   ],
-  "tags_fetched": "2026-10-28"
+  "tags_fetched": "2026-11-30"
  },
  "5080430": {
   "name": "TV Station Tycoon",
@@ -7799,8 +7799,8 @@
    "Idler",
    "Incremental",
    "Capitalism",
-   "Fishing",
    "Economy",
+   "Fishing",
    "Cozy",
    "Nature",
    "Animals",
@@ -7810,7 +7810,7 @@
    "Casual",
    "Simulation"
   ],
-  "tags_fetched": "2026-10-28"
+  "tags_fetched": "2026-11-30"
  },
  "3447280": {
   "name": "Fantasy World Manager",
@@ -9078,7 +9078,7 @@
    "Funny",
    "Hand-drawn"
   ],
-  "tags_fetched": "2026-11-15"
+  "tags_fetched": "2026-11-30"
  },
  "5304530": {
   "name": "AUTOMATE DEATH",
@@ -20950,5 +20950,61 @@
    "Cartoony"
   ],
   "tags_fetched": "2026-11-29"
+ },
+ "3425460": {
+  "name": "Console Shop Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3425460/76b141c90b2c6e9453659d34e029eec62c926290/header.jpg?t=1795886684",
+  "release_date": "2026-11-28",
+  "coming_soon": false,
+  "fetched": "2026-11-30",
+  "first_review": "2025-07-21",
+  "steam_tags": [
+   "Casual",
+   "Simulation",
+   "Capitalism",
+   "Management",
+   "Economy",
+   "Time Management",
+   "Immersive Sim",
+   "Inventory Management",
+   "Education",
+   "Life Sim",
+   "Resource Management",
+   "3D",
+   "Trading",
+   "Automation",
+   "Board Game"
+  ],
+  "tags_fetched": "2026-11-30"
+ },
+ "3098070": {
+  "name": "Cinema Simulator 2027",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098070/1d497d4a5708f3b9fbed310c96092d26cca763f6/header.jpg?t=1796051168",
+  "release_date": "2026-11-30",
+  "coming_soon": false,
+  "fetched": "2026-11-30",
+  "first_review": "2025-02-17",
+  "steam_tags": [
+   "Simulation",
+   "Management",
+   "Job Simulator",
+   "Shop Keeper",
+   "Life Sim",
+   "Time Management",
+   "First-Person",
+   "Economy",
+   "Resource Management",
+   "3D",
+   "Realistic",
+   "Casual",
+   "Capitalism",
+   "FPS",
+   "Immersive Sim"
+  ],
+  "tags_fetched": "2026-11-30"
  }
 }
