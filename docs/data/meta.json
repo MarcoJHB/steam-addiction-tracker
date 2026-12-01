@@ -7082,7 +7082,7 @@
    "Mystery",
    "Platformer"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-01"
  },
  "1449110": {
   "name": "The Outer Worlds 2",
@@ -7558,7 +7558,7 @@
    "Automation",
    "Futuristic"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-12-01"
  },
  "4583230": {
   "name": "Harvest Dice Profit",
@@ -8630,7 +8630,7 @@
    "Fantasy",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-12-01"
  },
  "5345040": {
   "name": "Stick A Fork",
@@ -21592,6 +21592,62 @@
    "Trains",
    "RTS",
    "City Builder"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "5279840": {
+  "name": "SCRAPSCRAP",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a9c8fd60a0024e6875d7c30a2b66dbe996623bd5/header.jpg?t=1796141133",
+  "release_date": "2026-12-01",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2026-12-01",
+  "steam_tags": [
+   "Simulation",
+   "Action-Adventure",
+   "Incremental",
+   "Exploration",
+   "3D",
+   "First-Person",
+   "Futuristic",
+   "Post-apocalyptic",
+   "Automation",
+   "Controller",
+   "Physics",
+   "Singleplayer",
+   "Collectathon",
+   "Immersive Sim",
+   "Job Simulator"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "2464880": {
+  "name": "Terracards",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2464880/78394c81713f0267cb2a17cad78745df68adf57c/header.jpg?t=1796086629",
+  "release_date": "2026-11-30",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2023-11-08",
+  "steam_tags": [
+   "Strategy",
+   "Roguelike Deckbuilder",
+   "Deckbuilding",
+   "Roguelite",
+   "Casual",
+   "Management",
+   "Capitalism",
+   "Building",
+   "Base Building",
+   "Roguelike",
+   "Agriculture",
+   "Resource Management",
+   "Turn-Based Strategy",
+   "Card Game",
+   "Crafting"
   ],
   "tags_fetched": "2026-12-01"
  }
