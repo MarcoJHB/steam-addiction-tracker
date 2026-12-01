@@ -1,0 +1,1466 @@
+{
+ "generated_at": "2026-12-01T08:39:09+00:00",
+ "release_cutoff": "1986-12-01",
+ "reviews_per_game": 500,
+ "pool_tags": [
+  "City Builder",
+  "Colony Sim"
+ ],
+ "core_tags": [
+  "City Builder",
+  "Colony Sim"
+ ],
+ "banned_tags": [
+  "4X",
+  "Clicker",
+  "Idler",
+  "Incremental",
+  "RTS",
+  "Turn-Based Strategy"
+ ],
+ "ranked": [
+  {
+   "appid": 244850,
+   "name": "Space Engineers",
+   "tags": [
+    "Sandbox",
+    "Building",
+    "Space",
+    "Survival",
+    "Simulation",
+    "Physics",
+    "Open World",
+    "Multiplayer",
+    "Base Building",
+    "Singleplayer"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2019-02-28",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/315370aa8bd35ad8dcf37987df5eccf2a4a975e2/header.jpg?t=1794852618",
+   "first_review": "2013-10-23",
+   "status": "ranked",
+   "total_reviews": 135135,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 741.9,
+   "median": 359.2,
+   "p90": 1801.4,
+   "max": 8483.1,
+   "avg_at_review": 727.1,
+   "median_at_review": 352.5,
+   "median_after_review": 3.0,
+   "avg_last_2w": 23.9,
+   "active_pct": 80.2,
+   "heavy_pct": 73.0,
+   "recommended_pct": 91.2,
+   "sample_span_days": 21.5,
+   "score": 76.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 10
+    },
+    {
+     "label": "2-10",
+     "count": 27
+    },
+    {
+     "label": "10-25",
+     "count": 31
+    },
+    {
+     "label": "25-50",
+     "count": 28
+    },
+    {
+     "label": "50-100",
+     "count": 39
+    },
+    {
+     "label": "100-250",
+     "count": 76
+    },
+    {
+     "label": "250-500",
+     "count": 83
+    },
+    {
+     "label": "500-1000",
+     "count": 88
+    },
+    {
+     "label": "1000+",
+     "count": 118
+    }
+   ],
+   "players_now": 2060
+  },
+  {
+   "appid": 457140,
+   "name": "Oxygen Not Included",
+   "tags": [
+    "Colony Sim",
+    "Base Building",
+    "Survival",
+    "Resource Management",
+    "Building",
+    "Singleplayer",
+    "Management",
+    "2D",
+    "Sandbox",
+    "Simulation"
+   ],
+   "core_tag": "Colony Sim",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2019-07-30",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg?t=1795119151",
+   "first_review": "2017-05-18",
+   "status": "ranked",
+   "total_reviews": 146599,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 348.9,
+   "median": 132.3,
+   "p90": 839.0,
+   "max": 12159.1,
+   "avg_at_review": 346.0,
+   "median_at_review": 130.9,
+   "median_after_review": 0.0,
+   "avg_last_2w": 12.5,
+   "active_pct": 85.2,
+   "heavy_pct": 55.4,
+   "recommended_pct": 98.2,
+   "sample_span_days": 3.9,
+   "score": 68.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 8
+    },
+    {
+     "label": "2-10",
+     "count": 56
+    },
+    {
+     "label": "10-25",
+     "count": 55
+    },
+    {
+     "label": "25-50",
+     "count": 52
+    },
+    {
+     "label": "50-100",
+     "count": 52
+    },
+    {
+     "label": "100-250",
+     "count": 96
+    },
+    {
+     "label": "250-500",
+     "count": 77
+    },
+    {
+     "label": "500-1000",
+     "count": 70
+    },
+    {
+     "label": "1000+",
+     "count": 34
+    }
+   ],
+   "players_now": 8497
+  },
+  {
+   "appid": 598960,
+   "name": "Mashinky",
+   "tags": [
+    "Early Access",
+    "Strategy",
+    "Simulation",
+    "Trains",
+    "Management",
+    "Sandbox",
+    "Economy",
+    "Transportation",
+    "Procedural Generation",
+    "Difficult"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2018-10-06",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/598960/header.jpg?t=1730460260",
+   "first_review": "2017-10-06",
+   "status": "ranked",
+   "total_reviews": 2836,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 142.9,
+   "median": 60.3,
+   "p90": 331.5,
+   "max": 2487.2,
+   "avg_at_review": 102.6,
+   "median_at_review": 39.1,
+   "median_after_review": 7.7,
+   "avg_last_2w": 0.3,
+   "active_pct": 5.2,
+   "heavy_pct": 33.4,
+   "recommended_pct": 72.2,
+   "sample_span_days": 1289.1,
+   "score": 13.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 35
+    },
+    {
+     "label": "2-10",
+     "count": 47
+    },
+    {
+     "label": "10-25",
+     "count": 59
+    },
+    {
+     "label": "25-50",
+     "count": 89
+    },
+    {
+     "label": "50-100",
+     "count": 103
+    },
+    {
+     "label": "100-250",
+     "count": 100
+    },
+    {
+     "label": "250-500",
+     "count": 34
+    },
+    {
+     "label": "500-1000",
+     "count": 25
+    },
+    {
+     "label": "1000+",
+     "count": 8
+    }
+   ],
+   "players_now": 18
+  },
+  {
+   "appid": 1127400,
+   "name": "Mindustry",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Tower Defense",
+    "Resource Management",
+    "RTS",
+    "Strategy",
+    "Building",
+    "Sandbox",
+    "Multiplayer",
+    "Co-op"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "RTS"
+   ],
+   "release_date": "2019-09-26",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/98714db25e9ef5a6ea3d39cd0709a60aae41e8dd/header.jpg?t=1784823019",
+   "first_review": "2019-09-26",
+   "status": "ranked",
+   "total_reviews": 29193,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 110.5,
+   "median": 56.4,
+   "p90": 235.4,
+   "max": 2940.2,
+   "avg_at_review": 106.6,
+   "median_at_review": 52.2,
+   "median_after_review": 0.0,
+   "avg_last_2w": 6.6,
+   "active_pct": 85.4,
+   "heavy_pct": 34.2,
+   "recommended_pct": 97.4,
+   "sample_span_days": 20.7,
+   "score": 54.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 15
+    },
+    {
+     "label": "2-10",
+     "count": 42
+    },
+    {
+     "label": "10-25",
+     "count": 85
+    },
+    {
+     "label": "25-50",
+     "count": 89
+    },
+    {
+     "label": "50-100",
+     "count": 98
+    },
+    {
+     "label": "100-250",
+     "count": 123
+    },
+    {
+     "label": "250-500",
+     "count": 36
+    },
+    {
+     "label": "500-1000",
+     "count": 9
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 484
+  },
+  {
+   "appid": 860890,
+   "name": "Factory Town",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Resource Management",
+    "City Builder",
+    "Colony Sim",
+    "Sandbox",
+    "Management",
+    "Crafting",
+    "Economy",
+    "Building"
+   ],
+   "core_tag": "City Builder",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2021-11-17",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860890/header.jpg?t=1789310709",
+   "first_review": "2019-03-12",
+   "status": "ranked",
+   "total_reviews": 4512,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 99.2,
+   "median": 49.4,
+   "p90": 180.6,
+   "max": 6076.2,
+   "avg_at_review": 77.0,
+   "median_at_review": 32.5,
+   "median_after_review": 1.2,
+   "avg_last_2w": 0.5,
+   "active_pct": 4.0,
+   "heavy_pct": 26.0,
+   "recommended_pct": 85.0,
+   "sample_span_days": 1033.4,
+   "score": 10.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 46
+    },
+    {
+     "label": "2-10",
+     "count": 66
+    },
+    {
+     "label": "10-25",
+     "count": 61
+    },
+    {
+     "label": "25-50",
+     "count": 81
+    },
+    {
+     "label": "50-100",
+     "count": 116
+    },
+    {
+     "label": "100-250",
+     "count": 97
+    },
+    {
+     "label": "250-500",
+     "count": 20
+    },
+    {
+     "label": "500-1000",
+     "count": 8
+    },
+    {
+     "label": "1000+",
+     "count": 5
+    }
+   ],
+   "players_now": 24
+  },
+  {
+   "appid": 361420,
+   "name": "ASTRONEER",
+   "tags": [
+    "Multiplayer",
+    "Open World Survival Craft",
+    "Open World",
+    "Space",
+    "Survival",
+    "Exploration",
+    "Base Building",
+    "Co-op",
+    "Sandbox",
+    "Adventure"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2019-02-05",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1770767049",
+   "first_review": "2016-12-16",
+   "status": "ranked",
+   "total_reviews": 140446,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 90.0,
+   "median": 51.8,
+   "p90": 203.3,
+   "max": 1895.2,
+   "avg_at_review": 86.7,
+   "median_at_review": 49.2,
+   "median_after_review": 0.0,
+   "avg_last_2w": 7.3,
+   "active_pct": 73.0,
+   "heavy_pct": 26.2,
+   "recommended_pct": 94.0,
+   "sample_span_days": 18.2,
+   "score": 43.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 22
+    },
+    {
+     "label": "2-10",
+     "count": 32
+    },
+    {
+     "label": "10-25",
+     "count": 69
+    },
+    {
+     "label": "25-50",
+     "count": 119
+    },
+    {
+     "label": "50-100",
+     "count": 127
+    },
+    {
+     "label": "100-250",
+     "count": 102
+    },
+    {
+     "label": "250-500",
+     "count": 21
+    },
+    {
+     "label": "500-1000",
+     "count": 7
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 592
+  },
+  {
+   "appid": 1450900,
+   "name": "Desynced",
+   "tags": [
+    "Strategy",
+    "Automation",
+    "Programming",
+    "Base Building",
+    "Sandbox",
+    "City Builder",
+    "Sci-fi",
+    "RTS",
+    "Simulation",
+    "Multiplayer"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2026-03-05",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450900/917f1af87f61fdc2aa66407223bbb802b842fdcc/header.jpg?t=1789395759",
+   "first_review": "2023-08-15",
+   "status": "ranked",
+   "total_reviews": 2118,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 77.8,
+   "median": 34.0,
+   "p90": 205.7,
+   "max": 1661.5,
+   "avg_at_review": 56.8,
+   "median_at_review": 20.4,
+   "median_after_review": 0.4,
+   "avg_last_2w": 1.3,
+   "active_pct": 9.4,
+   "heavy_pct": 24.2,
+   "recommended_pct": 72.0,
+   "sample_span_days": 265.1,
+   "score": 15.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 33
+    },
+    {
+     "label": "2-10",
+     "count": 120
+    },
+    {
+     "label": "10-25",
+     "count": 71
+    },
+    {
+     "label": "25-50",
+     "count": 69
+    },
+    {
+     "label": "50-100",
+     "count": 86
+    },
+    {
+     "label": "100-250",
+     "count": 87
+    },
+    {
+     "label": "250-500",
+     "count": 24
+    },
+    {
+     "label": "500-1000",
+     "count": 8
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 57
+  },
+  {
+   "appid": 300570,
+   "name": "Infinifactory",
+   "tags": [
+    "Puzzle",
+    "Building",
+    "Automation",
+    "Indie",
+    "Programming",
+    "Sandbox",
+    "Simulation",
+    "Singleplayer",
+    "Difficult",
+    "First-Person"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2015-06-30",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/300570/header.jpg?t=1667071348",
+   "first_review": "2015-01-19",
+   "status": "ranked",
+   "total_reviews": 2488,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 70.8,
+   "median": 31.5,
+   "p90": 129.5,
+   "max": 5231.4,
+   "avg_at_review": 42.9,
+   "median_at_review": 20.3,
+   "median_after_review": 2.3,
+   "avg_last_2w": 0.0,
+   "active_pct": 1.2,
+   "heavy_pct": 14.0,
+   "recommended_pct": 93.2,
+   "sample_span_days": 2114.0,
+   "score": 4.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 35
+    },
+    {
+     "label": "2-10",
+     "count": 76
+    },
+    {
+     "label": "10-25",
+     "count": 98
+    },
+    {
+     "label": "25-50",
+     "count": 113
+    },
+    {
+     "label": "50-100",
+     "count": 108
+    },
+    {
+     "label": "100-250",
+     "count": 54
+    },
+    {
+     "label": "250-500",
+     "count": 7
+    },
+    {
+     "label": "500-1000",
+     "count": 6
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 3
+  },
+  {
+   "appid": 732050,
+   "name": "Voxel Tycoon",
+   "tags": [
+    "Early Access",
+    "Sandbox",
+    "Automation",
+    "Building",
+    "Crafting",
+    "Economy",
+    "Management",
+    "Trains",
+    "Transportation",
+    "City Builder"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2021-04-15",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/header.jpg?t=1783208264",
+   "first_review": "2021-04-15",
+   "status": "ranked",
+   "total_reviews": 1800,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 68.1,
+   "median": 31.1,
+   "p90": 167.2,
+   "max": 1652.6,
+   "avg_at_review": 44.9,
+   "median_at_review": 19.5,
+   "median_after_review": 3.2,
+   "avg_last_2w": 0.2,
+   "active_pct": 4.0,
+   "heavy_pct": 18.0,
+   "recommended_pct": 66.0,
+   "sample_span_days": 1409.5,
+   "score": 8.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 29
+    },
+    {
+     "label": "2-10",
+     "count": 72
+    },
+    {
+     "label": "10-25",
+     "count": 111
+    },
+    {
+     "label": "25-50",
+     "count": 107
+    },
+    {
+     "label": "50-100",
+     "count": 91
+    },
+    {
+     "label": "100-250",
+     "count": 67
+    },
+    {
+     "label": "250-500",
+     "count": 17
+    },
+    {
+     "label": "500-1000",
+     "count": 5
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 7
+  },
+  {
+   "appid": 574720,
+   "name": "Little Big Workshop",
+   "tags": [
+    "Simulation",
+    "Strategy",
+    "Management",
+    "Building",
+    "Resource Management",
+    "Economy",
+    "Automation",
+    "Sandbox",
+    "Singleplayer",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2019-10-17",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/4ff5560c7503df436fd54fc6c28296e2c56df826/header.jpg?t=1793707977",
+   "first_review": "2019-10-17",
+   "status": "ranked",
+   "total_reviews": 3411,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 61.2,
+   "median": 30.6,
+   "p90": 122.5,
+   "max": 1486.6,
+   "avg_at_review": 42.2,
+   "median_at_review": 21.8,
+   "median_after_review": 1.4,
+   "avg_last_2w": 0.0,
+   "active_pct": 1.8,
+   "heavy_pct": 13.6,
+   "recommended_pct": 78.4,
+   "sample_span_days": 1210.9,
+   "score": 4.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 32
+    },
+    {
+     "label": "2-10",
+     "count": 69
+    },
+    {
+     "label": "10-25",
+     "count": 105
+    },
+    {
+     "label": "25-50",
+     "count": 138
+    },
+    {
+     "label": "50-100",
+     "count": 88
+    },
+    {
+     "label": "100-250",
+     "count": 51
+    },
+    {
+     "label": "250-500",
+     "count": 10
+    },
+    {
+     "label": "500-1000",
+     "count": 4
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 20
+  },
+  {
+   "appid": 344850,
+   "name": "Big Pharma",
+   "tags": [
+    "Management",
+    "Simulation",
+    "Medical Sim",
+    "Strategy",
+    "Automation",
+    "Indie",
+    "Puzzle",
+    "Economy",
+    "Singleplayer",
+    "Isometric"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2015-08-27",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/344850/header.jpg?t=1793616284",
+   "first_review": "2015-08-27",
+   "status": "ranked",
+   "total_reviews": 1947,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 61.1,
+   "median": 27.4,
+   "p90": 145.7,
+   "max": 1037.5,
+   "avg_at_review": 41.3,
+   "median_at_review": 16.4,
+   "median_after_review": 1.7,
+   "avg_last_2w": 0.1,
+   "active_pct": 0.8,
+   "heavy_pct": 19.6,
+   "recommended_pct": 78.0,
+   "sample_span_days": 2451.8,
+   "score": 4.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 37
+    },
+    {
+     "label": "2-10",
+     "count": 96
+    },
+    {
+     "label": "10-25",
+     "count": 108
+    },
+    {
+     "label": "25-50",
+     "count": 86
+    },
+    {
+     "label": "50-100",
+     "count": 75
+    },
+    {
+     "label": "100-250",
+     "count": 78
+    },
+    {
+     "label": "250-500",
+     "count": 17
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 3
+  },
+  {
+   "appid": 1511460,
+   "name": "InfraSpace",
+   "tags": [
+    "City Builder",
+    "Automation",
+    "Transportation",
+    "Space",
+    "Resource Management",
+    "Sandbox",
+    "Building",
+    "Economy",
+    "Management",
+    "Sci-fi"
+   ],
+   "core_tag": "City Builder",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2023-09-22",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/header.jpg?t=1773847551",
+   "first_review": "2021-10-15",
+   "status": "ranked",
+   "total_reviews": 2006,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 56.7,
+   "median": 28.5,
+   "p90": 118.4,
+   "max": 1135.6,
+   "avg_at_review": 36.1,
+   "median_at_review": 16.5,
+   "median_after_review": 1.2,
+   "avg_last_2w": 0.6,
+   "active_pct": 4.6,
+   "heavy_pct": 14.2,
+   "recommended_pct": 74.4,
+   "sample_span_days": 712.3,
+   "score": 8.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 52
+    },
+    {
+     "label": "2-10",
+     "count": 75
+    },
+    {
+     "label": "10-25",
+     "count": 110
+    },
+    {
+     "label": "25-50",
+     "count": 97
+    },
+    {
+     "label": "50-100",
+     "count": 95
+    },
+    {
+     "label": "100-250",
+     "count": 55
+    },
+    {
+     "label": "250-500",
+     "count": 11
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 18
+  },
+  {
+   "appid": 591370,
+   "name": "Production Line : Car factory simulation",
+   "tags": [
+    "Management",
+    "Simulation",
+    "Strategy",
+    "Economy",
+    "Automation",
+    "Building",
+    "Resource Management",
+    "Sandbox",
+    "Indie",
+    "Base Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2019-03-07",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/591370/header.jpg?t=1787433272",
+   "first_review": "2017-05-18",
+   "status": "ranked",
+   "total_reviews": 3490,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 51.7,
+   "median": 25.5,
+   "p90": 111.5,
+   "max": 1605.0,
+   "avg_at_review": 34.6,
+   "median_at_review": 17.2,
+   "median_after_review": 2.9,
+   "avg_last_2w": 0.1,
+   "active_pct": 2.4,
+   "heavy_pct": 11.4,
+   "recommended_pct": 73.0,
+   "sample_span_days": 1556.5,
+   "score": 5.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 37
+    },
+    {
+     "label": "2-10",
+     "count": 77
+    },
+    {
+     "label": "10-25",
+     "count": 133
+    },
+    {
+     "label": "25-50",
+     "count": 116
+    },
+    {
+     "label": "50-100",
+     "count": 80
+    },
+    {
+     "label": "100-250",
+     "count": 45
+    },
+    {
+     "label": "250-500",
+     "count": 10
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 8
+  },
+  {
+   "appid": 803050,
+   "name": "Per Aspera",
+   "tags": [
+    "Online Co-Op",
+    "Real-Time",
+    "Management",
+    "Strategy",
+    "Base Building",
+    "Automation",
+    "City Builder",
+    "Colony Sim",
+    "Moddable",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2020-12-03",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/803050/header.jpg?t=1776065690",
+   "first_review": "2020-12-03",
+   "status": "ranked",
+   "total_reviews": 5807,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 47.0,
+   "median": 27.5,
+   "p90": 105.6,
+   "max": 511.0,
+   "avg_at_review": 36.1,
+   "median_at_review": 23.3,
+   "median_after_review": 0.0,
+   "avg_last_2w": 0.2,
+   "active_pct": 2.0,
+   "heavy_pct": 11.2,
+   "recommended_pct": 76.6,
+   "sample_span_days": 695.4,
+   "score": 4.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 17
+    },
+    {
+     "label": "2-10",
+     "count": 53
+    },
+    {
+     "label": "10-25",
+     "count": 150
+    },
+    {
+     "label": "25-50",
+     "count": 136
+    },
+    {
+     "label": "50-100",
+     "count": 88
+    },
+    {
+     "label": "100-250",
+     "count": 47
+    },
+    {
+     "label": "250-500",
+     "count": 7
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 22
+  },
+  {
+   "appid": 1342260,
+   "name": "SAMURAI SHODOWN",
+   "tags": [
+    "Action",
+    "2D Fighter",
+    "3D",
+    "PvP",
+    "Multiplayer",
+    "Singleplayer",
+    "Fighting",
+    "Gore",
+    "Samurai",
+    "Anime"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2021-06-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342260/header.jpg?t=1718092533",
+   "first_review": "2021-06-14",
+   "status": "ranked",
+   "total_reviews": 1761,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 37.9,
+   "median": 8.7,
+   "p90": 51.2,
+   "max": 2061.1,
+   "avg_at_review": 17.9,
+   "median_at_review": 5.1,
+   "median_after_review": 1.3,
+   "avg_last_2w": 0.3,
+   "active_pct": 7.4,
+   "heavy_pct": 5.8,
+   "recommended_pct": 86.6,
+   "sample_span_days": 872.9,
+   "score": 6.6,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 68
+    },
+    {
+     "label": "2-10",
+     "count": 205
+    },
+    {
+     "label": "10-25",
+     "count": 122
+    },
+    {
+     "label": "25-50",
+     "count": 54
+    },
+    {
+     "label": "50-100",
+     "count": 22
+    },
+    {
+     "label": "100-250",
+     "count": 17
+    },
+    {
+     "label": "250-500",
+     "count": 5
+    },
+    {
+     "label": "500-1000",
+     "count": 3
+    },
+    {
+     "label": "1000+",
+     "count": 4
+    }
+   ],
+   "players_now": 4
+  },
+  {
+   "appid": 671440,
+   "name": "Rise of Industry",
+   "tags": [
+    "Management",
+    "Strategy",
+    "Economy",
+    "Simulation",
+    "City Builder",
+    "Resource Management",
+    "Indie",
+    "Base Building",
+    "Trading",
+    "Building"
+   ],
+   "core_tag": "City Builder",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2019-05-02",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/671440/header.jpg?t=1762525699",
+   "first_review": "2018-02-09",
+   "status": "ranked",
+   "total_reviews": 4210,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 36.4,
+   "median": 16.3,
+   "p90": 88.4,
+   "max": 683.6,
+   "avg_at_review": 27.8,
+   "median_at_review": 12.1,
+   "median_after_review": 0.0,
+   "avg_last_2w": 0.0,
+   "active_pct": 2.0,
+   "heavy_pct": 8.2,
+   "recommended_pct": 57.8,
+   "sample_span_days": 1291.2,
+   "score": 4.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 71
+    },
+    {
+     "label": "2-10",
+     "count": 117
+    },
+    {
+     "label": "10-25",
+     "count": 114
+    },
+    {
+     "label": "25-50",
+     "count": 93
+    },
+    {
+     "label": "50-100",
+     "count": 64
+    },
+    {
+     "label": "100-250",
+     "count": 34
+    },
+    {
+     "label": "250-500",
+     "count": 5
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 12
+  },
+  {
+   "appid": 1150090,
+   "name": "Learning Factory",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Cats",
+    "Resource Management",
+    "Management",
+    "Economy",
+    "Education",
+    "Science",
+    "Sandbox",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2025-01-27",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150090/1228491d67d93cba5384f056b7977f0132974002/header_alt_assets_7.jpg?t=1795904743",
+   "first_review": "2021-02-18",
+   "status": "ranked",
+   "total_reviews": 535,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 34.9,
+   "median": 10.9,
+   "p90": 92.7,
+   "max": 904.6,
+   "avg_at_review": 16.1,
+   "median_at_review": 4.0,
+   "median_after_review": 2.6,
+   "avg_last_2w": 0.2,
+   "active_pct": 2.2,
+   "heavy_pct": 8.6,
+   "recommended_pct": 86.2,
+   "sample_span_days": 2098.9,
+   "score": 4.3,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 72
+    },
+    {
+     "label": "2-10",
+     "count": 168
+    },
+    {
+     "label": "10-25",
+     "count": 93
+    },
+    {
+     "label": "25-50",
+     "count": 66
+    },
+    {
+     "label": "50-100",
+     "count": 58
+    },
+    {
+     "label": "100-250",
+     "count": 37
+    },
+    {
+     "label": "250-500",
+     "count": 5
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 0
+  },
+  {
+   "appid": 611760,
+   "name": "Don't Escape: 4 Days to Survive",
+   "tags": [
+    "Pixel Graphics",
+    "Point & Click",
+    "Adventure",
+    "Post-apocalyptic",
+    "Indie",
+    "Singleplayer",
+    "Story Rich",
+    "Choices Matter",
+    "Survival",
+    "2D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "release_date": "2019-03-11",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611760/header.jpg?t=1726580887",
+   "first_review": "2019-03-11",
+   "status": "ranked",
+   "total_reviews": 2876,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 15.9,
+   "median": 11.7,
+   "p90": 24.3,
+   "max": 731.5,
+   "avg_at_review": 12.2,
+   "median_at_review": 10.2,
+   "median_after_review": 0.0,
+   "avg_last_2w": 0.4,
+   "active_pct": 4.8,
+   "heavy_pct": 0.8,
+   "recommended_pct": 97.6,
+   "sample_span_days": 458.8,
+   "score": 2.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 10
+    },
+    {
+     "label": "2-10",
+     "count": 175
+    },
+    {
+     "label": "10-25",
+     "count": 270
+    },
+    {
+     "label": "25-50",
+     "count": 36
+    },
+    {
+     "label": "50-100",
+     "count": 5
+    },
+    {
+     "label": "100-250",
+     "count": 3
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 9
+  }
+ ],
+ "excluded": []
+}
