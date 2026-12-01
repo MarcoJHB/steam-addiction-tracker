@@ -1,0 +1,9212 @@
+{
+ "generated_at": "2026-12-01T08:35:51+00:00",
+ "release_cutoff": "1986-12-01",
+ "reviews_per_game": 500,
+ "pool_tags": [
+  "Automation"
+ ],
+ "core_tags": [
+  "Automation"
+ ],
+ "banned_tags": [
+  "4X",
+  "Clicker",
+  "Idler",
+  "Incremental",
+  "RTS",
+  "Turn-Based Strategy"
+ ],
+ "ranked": [
+  {
+   "appid": 427520,
+   "name": "Factorio",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Resource Management",
+    "Sandbox",
+    "Crafting",
+    "Strategy",
+    "Multiplayer",
+    "Survival",
+    "Management",
+    "Open World"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2020-08-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+   "first_review": "2016-02-25",
+   "status": "ranked",
+   "total_reviews": 238113,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 484.1,
+   "median": 190.8,
+   "p90": 1121.1,
+   "max": 11122.8,
+   "avg_at_review": 477.5,
+   "median_at_review": 183.2,
+   "median_after_review": 1.0,
+   "avg_last_2w": 24.9,
+   "active_pct": 85.4,
+   "heavy_pct": 65.4,
+   "recommended_pct": 97.6,
+   "sample_span_days": 6.8,
+   "score": 74.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 5
+    },
+    {
+     "label": "2-10",
+     "count": 24
+    },
+    {
+     "label": "10-25",
+     "count": 36
+    },
+    {
+     "label": "25-50",
+     "count": 45
+    },
+    {
+     "label": "50-100",
+     "count": 63
+    },
+    {
+     "label": "100-250",
+     "count": 119
+    },
+    {
+     "label": "250-500",
+     "count": 83
+    },
+    {
+     "label": "500-1000",
+     "count": 62
+    },
+    {
+     "label": "1000+",
+     "count": 63
+    }
+   ],
+   "players_now": 8941
+  },
+  {
+   "appid": 464350,
+   "name": "Screeps: World",
+   "tags": [
+    "Programming",
+    "Strategy",
+    "Massively Multiplayer",
+    "Sandbox",
+    "Automation",
+    "Open World",
+    "Base Building",
+    "Artificial Intelligence",
+    "Economy",
+    "Hacking"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2016-11-16",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/464350/d1efe845a1ba21f781f8dffd96a1242d4db0115d/header.jpg?t=1793478993",
+   "first_review": "2016-06-20",
+   "status": "ranked",
+   "total_reviews": 2114,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 453.6,
+   "median": 96.9,
+   "p90": 1169.2,
+   "max": 14104.5,
+   "avg_at_review": 313.1,
+   "median_at_review": 42.0,
+   "median_after_review": 13.5,
+   "avg_last_2w": 1.6,
+   "active_pct": 8.2,
+   "heavy_pct": 49.4,
+   "recommended_pct": 77.2,
+   "sample_span_days": 1424.8,
+   "score": 20.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 42
+    },
+    {
+     "label": "2-10",
+     "count": 57
+    },
+    {
+     "label": "10-25",
+     "count": 48
+    },
+    {
+     "label": "25-50",
+     "count": 48
+    },
+    {
+     "label": "50-100",
+     "count": 58
+    },
+    {
+     "label": "100-250",
+     "count": 82
+    },
+    {
+     "label": "250-500",
+     "count": 58
+    },
+    {
+     "label": "500-1000",
+     "count": 49
+    },
+    {
+     "label": "1000+",
+     "count": 58
+    }
+   ],
+   "players_now": 46
+  },
+  {
+   "appid": 1594320,
+   "name": "Captain of Industry",
+   "tags": [
+    "Automation",
+    "Resource Management",
+    "Base Building",
+    "Simulation",
+    "Strategy",
+    "Economy",
+    "Management",
+    "Building",
+    "City Builder",
+    "Colony Sim"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2022-05-31",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594320/9a604b771ff99f83f21020ac2c0a2a54a7d18627/header.jpg?t=1794024921",
+   "first_review": "2022-05-31",
+   "status": "ranked",
+   "total_reviews": 12033,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 381.6,
+   "median": 156.8,
+   "p90": 884.2,
+   "max": 13583.8,
+   "avg_at_review": 338.6,
+   "median_at_review": 112.8,
+   "median_after_review": 10.6,
+   "avg_last_2w": 15.3,
+   "active_pct": 53.8,
+   "heavy_pct": 63.2,
+   "recommended_pct": 92.8,
+   "sample_span_days": 83.7,
+   "score": 58.3,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 12
+    },
+    {
+     "label": "2-10",
+     "count": 20
+    },
+    {
+     "label": "10-25",
+     "count": 28
+    },
+    {
+     "label": "25-50",
+     "count": 48
+    },
+    {
+     "label": "50-100",
+     "count": 76
+    },
+    {
+     "label": "100-250",
+     "count": 122
+    },
+    {
+     "label": "250-500",
+     "count": 94
+    },
+    {
+     "label": "500-1000",
+     "count": 55
+    },
+    {
+     "label": "1000+",
+     "count": 45
+    }
+   ],
+   "players_now": 1423
+  },
+  {
+   "appid": 544550,
+   "name": "Stationeers",
+   "tags": [
+    "Early Access",
+    "Base Building",
+    "Automation",
+    "Survival",
+    "Physics",
+    "Colony Sim",
+    "Logic",
+    "Building",
+    "Sandbox",
+    "Crafting"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2017-12-12",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544550/header.jpg?t=1787270003",
+   "first_review": "2017-12-12",
+   "status": "ranked",
+   "total_reviews": 9438,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 308.8,
+   "median": 157.1,
+   "p90": 725.5,
+   "max": 6055.8,
+   "avg_at_review": 251.2,
+   "median_at_review": 99.4,
+   "median_after_review": 16.1,
+   "avg_last_2w": 6.0,
+   "active_pct": 27.8,
+   "heavy_pct": 61.0,
+   "recommended_pct": 91.4,
+   "sample_span_days": 219.9,
+   "score": 41.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 14
+    },
+    {
+     "label": "2-10",
+     "count": 26
+    },
+    {
+     "label": "10-25",
+     "count": 31
+    },
+    {
+     "label": "25-50",
+     "count": 41
+    },
+    {
+     "label": "50-100",
+     "count": 83
+    },
+    {
+     "label": "100-250",
+     "count": 127
+    },
+    {
+     "label": "250-500",
+     "count": 90
+    },
+    {
+     "label": "500-1000",
+     "count": 62
+    },
+    {
+     "label": "1000+",
+     "count": 26
+    }
+   ],
+   "players_now": 194
+  },
+  {
+   "appid": 526870,
+   "name": "Satisfactory",
+   "tags": [
+    "Base Building",
+    "Automation",
+    "Open World",
+    "Crafting",
+    "Multiplayer",
+    "Co-op",
+    "Building",
+    "Resource Management",
+    "Sandbox",
+    "Exploration"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2024-09-10",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+   "first_review": "2020-06-08",
+   "status": "ranked",
+   "total_reviews": 285885,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 307.1,
+   "median": 188.2,
+   "p90": 697.3,
+   "max": 4800.2,
+   "avg_at_review": 305.1,
+   "median_at_review": 185.9,
+   "median_after_review": 0.0,
+   "avg_last_2w": 14.0,
+   "active_pct": 80.8,
+   "heavy_pct": 71.2,
+   "recommended_pct": 99.0,
+   "sample_span_days": 2.7,
+   "score": 75.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 4
+    },
+    {
+     "label": "2-10",
+     "count": 16
+    },
+    {
+     "label": "10-25",
+     "count": 28
+    },
+    {
+     "label": "25-50",
+     "count": 31
+    },
+    {
+     "label": "50-100",
+     "count": 65
+    },
+    {
+     "label": "100-250",
+     "count": 165
+    },
+    {
+     "label": "250-500",
+     "count": 115
+    },
+    {
+     "label": "500-1000",
+     "count": 47
+    },
+    {
+     "label": "1000+",
+     "count": 29
+    }
+   ],
+   "players_now": 7524
+  },
+  {
+   "appid": 254200,
+   "name": "FortressCraft Evolved!",
+   "tags": [
+    "Open World Survival Craft",
+    "Automation",
+    "Sandbox",
+    "Crafting",
+    "Building",
+    "Survival",
+    "Indie",
+    "Strategy",
+    "Base Building",
+    "Adventure"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2015-11-09",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254200/header.jpg?t=1730217000",
+   "first_review": "2013-12-10",
+   "status": "ranked",
+   "total_reviews": 3068,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 299.4,
+   "median": 75.3,
+   "p90": 719.9,
+   "max": 6866.4,
+   "avg_at_review": 238.2,
+   "median_at_review": 49.3,
+   "median_after_review": 0.8,
+   "avg_last_2w": 0.7,
+   "active_pct": 2.6,
+   "heavy_pct": 46.0,
+   "recommended_pct": 60.4,
+   "sample_span_days": 2237.3,
+   "score": 10.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 102
+    },
+    {
+     "label": "2-10",
+     "count": 70
+    },
+    {
+     "label": "10-25",
+     "count": 32
+    },
+    {
+     "label": "25-50",
+     "count": 22
+    },
+    {
+     "label": "50-100",
+     "count": 44
+    },
+    {
+     "label": "100-250",
+     "count": 83
+    },
+    {
+     "label": "250-500",
+     "count": 71
+    },
+    {
+     "label": "500-1000",
+     "count": 42
+    },
+    {
+     "label": "1000+",
+     "count": 34
+    }
+   ],
+   "players_now": 12
+  },
+  {
+   "appid": 1366540,
+   "name": "Dyson Sphere Program",
+   "tags": [
+    "Automation",
+    "Space",
+    "Base Building",
+    "Building",
+    "Resource Management",
+    "Open World",
+    "Simulation",
+    "Sci-fi",
+    "Management",
+    "Sandbox"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2021-01-20",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/2521472f3f71b6f179515fdcfa33d27c212ba3ce/header.jpg?t=1776523171",
+   "first_review": "2021-01-21",
+   "status": "ranked",
+   "total_reviews": 92554,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 280.4,
+   "median": 142.3,
+   "p90": 648.0,
+   "max": 5048.0,
+   "avg_at_review": 268.1,
+   "median_at_review": 133.6,
+   "median_after_review": 0.0,
+   "avg_last_2w": 12.7,
+   "active_pct": 70.6,
+   "heavy_pct": 62.6,
+   "recommended_pct": 97.0,
+   "sample_span_days": 34.3,
+   "score": 66.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 15
+    },
+    {
+     "label": "2-10",
+     "count": 25
+    },
+    {
+     "label": "10-25",
+     "count": 28
+    },
+    {
+     "label": "25-50",
+     "count": 44
+    },
+    {
+     "label": "50-100",
+     "count": 75
+    },
+    {
+     "label": "100-250",
+     "count": 160
+    },
+    {
+     "label": "250-500",
+     "count": 83
+    },
+    {
+     "label": "500-1000",
+     "count": 46
+    },
+    {
+     "label": "1000+",
+     "count": 24
+    }
+   ],
+   "players_now": 2460
+  },
+  {
+   "appid": 1062090,
+   "name": "Timberborn",
+   "tags": [
+    "City Builder",
+    "Colony Sim",
+    "Voxel",
+    "Sandbox",
+    "Automation",
+    "Building",
+    "Nature",
+    "Management",
+    "Base Building",
+    "Survival"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2026-03-12",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/eeb2babf15cbf4ebc175316a5d3e42a060f3d97c/header.jpg?t=1788438437",
+   "first_review": "2021-09-15",
+   "status": "ranked",
+   "total_reviews": 43963,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 192.4,
+   "median": 98.1,
+   "p90": 466.7,
+   "max": 1996.9,
+   "avg_at_review": 190.3,
+   "median_at_review": 95.7,
+   "median_after_review": 0.0,
+   "avg_last_2w": 7.5,
+   "active_pct": 74.8,
+   "heavy_pct": 48.8,
+   "recommended_pct": 99.6,
+   "sample_span_days": 5.0,
+   "score": 60.4,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 4
+    },
+    {
+     "label": "2-10",
+     "count": 28
+    },
+    {
+     "label": "10-25",
+     "count": 37
+    },
+    {
+     "label": "25-50",
+     "count": 68
+    },
+    {
+     "label": "50-100",
+     "count": 119
+    },
+    {
+     "label": "100-250",
+     "count": 131
+    },
+    {
+     "label": "250-500",
+     "count": 68
+    },
+    {
+     "label": "500-1000",
+     "count": 33
+    },
+    {
+     "label": "1000+",
+     "count": 12
+    }
+   ],
+   "players_now": 1854
+  },
+  {
+   "appid": 397340,
+   "name": "SimplePlanes",
+   "tags": [
+    "Flight",
+    "Sandbox",
+    "Physics",
+    "Building",
+    "Automation",
+    "Exploration",
+    "Racing",
+    "Automobile Sim",
+    "Combat Racing",
+    "Military"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2015-12-17",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397340/header.jpg?t=1749669836",
+   "first_review": "2015-12-17",
+   "status": "ranked",
+   "total_reviews": 10940,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 183.8,
+   "median": 29.7,
+   "p90": 295.0,
+   "max": 11519.0,
+   "avg_at_review": 151.3,
+   "median_at_review": 14.7,
+   "median_after_review": 4.8,
+   "avg_last_2w": 1.3,
+   "active_pct": 19.4,
+   "heavy_pct": 24.2,
+   "recommended_pct": 95.0,
+   "sample_span_days": 402.2,
+   "score": 21.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 23
+    },
+    {
+     "label": "2-10",
+     "count": 75
+    },
+    {
+     "label": "10-25",
+     "count": 124
+    },
+    {
+     "label": "25-50",
+     "count": 79
+    },
+    {
+     "label": "50-100",
+     "count": 78
+    },
+    {
+     "label": "100-250",
+     "count": 66
+    },
+    {
+     "label": "250-500",
+     "count": 22
+    },
+    {
+     "label": "500-1000",
+     "count": 12
+    },
+    {
+     "label": "1000+",
+     "count": 21
+    }
+   ],
+   "players_now": 22
+  },
+  {
+   "appid": 979120,
+   "name": "Autonauts",
+   "tags": [
+    "Automation",
+    "Programming",
+    "Simulation",
+    "Indie",
+    "Casual",
+    "Base Building",
+    "Colony Sim",
+    "Crafting",
+    "Sandbox",
+    "Cute"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2019-10-17",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979120/header.jpg?t=1791470037",
+   "first_review": "2019-10-17",
+   "status": "ranked",
+   "total_reviews": 4995,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 136.5,
+   "median": 52.9,
+   "p90": 296.3,
+   "max": 4092.8,
+   "avg_at_review": 100.5,
+   "median_at_review": 29.8,
+   "median_after_review": 2.3,
+   "avg_last_2w": 0.6,
+   "active_pct": 4.6,
+   "heavy_pct": 36.2,
+   "recommended_pct": 87.0,
+   "sample_span_days": 905.0,
+   "score": 12.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 23
+    },
+    {
+     "label": "2-10",
+     "count": 67
+    },
+    {
+     "label": "10-25",
+     "count": 70
+    },
+    {
+     "label": "25-50",
+     "count": 81
+    },
+    {
+     "label": "50-100",
+     "count": 78
+    },
+    {
+     "label": "100-250",
+     "count": 112
+    },
+    {
+     "label": "250-500",
+     "count": 50
+    },
+    {
+     "label": "500-1000",
+     "count": 11
+    },
+    {
+     "label": "1000+",
+     "count": 8
+    }
+   ],
+   "players_now": 39
+  },
+  {
+   "appid": 1465470,
+   "name": "The Crust",
+   "tags": [
+    "Base Building",
+    "Space",
+    "Automation",
+    "Colony Sim",
+    "Resource Management",
+    "Sandbox",
+    "Strategy",
+    "City Builder",
+    "Building",
+    "Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-09-10",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465470/3f8a8fdfce140e37a104ace2e6d2bc88f8a90c68/header_alt_assets_19.jpg?t=1795460197",
+   "first_review": "2024-07-15",
+   "status": "ranked",
+   "total_reviews": 4835,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 131.8,
+   "median": 76.2,
+   "p90": 298.6,
+   "max": 2281.2,
+   "avg_at_review": 111.5,
+   "median_at_review": 51.5,
+   "median_after_review": 2.4,
+   "avg_last_2w": 10.4,
+   "active_pct": 50.2,
+   "heavy_pct": 41.0,
+   "recommended_pct": 81.4,
+   "sample_span_days": 62.7,
+   "score": 45.4,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 12
+    },
+    {
+     "label": "2-10",
+     "count": 30
+    },
+    {
+     "label": "10-25",
+     "count": 66
+    },
+    {
+     "label": "25-50",
+     "count": 84
+    },
+    {
+     "label": "50-100",
+     "count": 103
+    },
+    {
+     "label": "100-250",
+     "count": 137
+    },
+    {
+     "label": "250-500",
+     "count": 50
+    },
+    {
+     "label": "500-1000",
+     "count": 15
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 296
+  },
+  {
+   "appid": 983870,
+   "name": "FOUNDRY",
+   "tags": [
+    "Base Building",
+    "Automation",
+    "Open World",
+    "Multiplayer",
+    "Crafting",
+    "Co-op",
+    "Building",
+    "Resource Management",
+    "Sandbox",
+    "Exploration"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2024-05-02",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/983870/0f30201b6e555fc7728769321c577b617667c390/header.jpg?t=1777381483",
+   "first_review": "2024-05-02",
+   "status": "ranked",
+   "total_reviews": 4035,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 123.9,
+   "median": 40.7,
+   "p90": 296.1,
+   "max": 3340.4,
+   "avg_at_review": 85.8,
+   "median_at_review": 21.1,
+   "median_after_review": 3.8,
+   "avg_last_2w": 2.1,
+   "active_pct": 12.6,
+   "heavy_pct": 33.2,
+   "recommended_pct": 74.2,
+   "sample_span_days": 214.1,
+   "score": 20.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 53
+    },
+    {
+     "label": "2-10",
+     "count": 81
+    },
+    {
+     "label": "10-25",
+     "count": 76
+    },
+    {
+     "label": "25-50",
+     "count": 53
+    },
+    {
+     "label": "50-100",
+     "count": 71
+    },
+    {
+     "label": "100-250",
+     "count": 100
+    },
+    {
+     "label": "250-500",
+     "count": 47
+    },
+    {
+     "label": "500-1000",
+     "count": 11
+    },
+    {
+     "label": "1000+",
+     "count": 8
+    }
+   ],
+   "players_now": 151
+  },
+  {
+   "appid": 3669570,
+   "name": "Alchemy Factory",
+   "tags": [
+    "Automation",
+    "Medieval",
+    "Building",
+    "Sandbox",
+    "Multiplayer",
+    "Strategy",
+    "Singleplayer",
+    "Casual",
+    "Crafting",
+    "Base Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-09-07",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/da84f32f1e93388acac5b683e52e9ea143f10f38/header.jpg?t=1789021559",
+   "first_review": "2025-12-12",
+   "status": "ranked",
+   "total_reviews": 3547,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 100.7,
+   "median": 52.8,
+   "p90": 250.8,
+   "max": 3390.6,
+   "avg_at_review": 90.5,
+   "median_at_review": 41.4,
+   "median_after_review": 0.0,
+   "avg_last_2w": 8.6,
+   "active_pct": 64.4,
+   "heavy_pct": 29.2,
+   "recommended_pct": 95.6,
+   "sample_span_days": 41.0,
+   "score": 43.4,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 8
+    },
+    {
+     "label": "2-10",
+     "count": 47
+    },
+    {
+     "label": "10-25",
+     "count": 101
+    },
+    {
+     "label": "25-50",
+     "count": 86
+    },
+    {
+     "label": "50-100",
+     "count": 112
+    },
+    {
+     "label": "100-250",
+     "count": 95
+    },
+    {
+     "label": "250-500",
+     "count": 43
+    },
+    {
+     "label": "500-1000",
+     "count": 7
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 418
+  },
+  {
+   "appid": 1457320,
+   "name": "Techtonica",
+   "tags": [
+    "Automation",
+    "Simulation",
+    "Building",
+    "Base Building",
+    "Exploration",
+    "Immersive Sim",
+    "Online Co-Op",
+    "Strategy",
+    "Resource Management",
+    "Sandbox"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2024-11-07",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457320/header.jpg?t=1734628470",
+   "first_review": "2023-07-18",
+   "status": "ranked",
+   "total_reviews": 3300,
+   "review_score_desc": "Mixed",
+   "sample": 500,
+   "avg": 100.4,
+   "median": 62.3,
+   "p90": 238.3,
+   "max": 1595.7,
+   "avg_at_review": 82.5,
+   "median_at_review": 35.9,
+   "median_after_review": 0.0,
+   "avg_last_2w": 0.4,
+   "active_pct": 4.0,
+   "heavy_pct": 31.2,
+   "recommended_pct": 55.0,
+   "sample_span_days": 541.3,
+   "score": 11.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 36
+    },
+    {
+     "label": "2-10",
+     "count": 54
+    },
+    {
+     "label": "10-25",
+     "count": 75
+    },
+    {
+     "label": "25-50",
+     "count": 74
+    },
+    {
+     "label": "50-100",
+     "count": 105
+    },
+    {
+     "label": "100-250",
+     "count": 108
+    },
+    {
+     "label": "250-500",
+     "count": 38
+    },
+    {
+     "label": "500-1000",
+     "count": 8
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 40
+  },
+  {
+   "appid": 1631270,
+   "name": "StarRupture",
+   "tags": [
+    "Early Access",
+    "Base Building",
+    "Automation",
+    "Open World Survival Craft",
+    "Survival",
+    "Co-op",
+    "Open World",
+    "Multiplayer",
+    "Crafting",
+    "Exploration"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-01-06",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1631270/ac59c6fb366d7c47147a75e5ba3ee80f1f84466b/header_alt_assets_5.jpg?t=1795184368",
+   "first_review": "2026-01-06",
+   "status": "ranked",
+   "total_reviews": 14328,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 90.9,
+   "median": 47.8,
+   "p90": 195.9,
+   "max": 2809.6,
+   "avg_at_review": 86.6,
+   "median_at_review": 43.7,
+   "median_after_review": 0.0,
+   "avg_last_2w": 8.9,
+   "active_pct": 65.0,
+   "heavy_pct": 25.2,
+   "recommended_pct": 87.0,
+   "sample_span_days": 22.1,
+   "score": 40.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 16
+    },
+    {
+     "label": "2-10",
+     "count": 57
+    },
+    {
+     "label": "10-25",
+     "count": 91
+    },
+    {
+     "label": "25-50",
+     "count": 96
+    },
+    {
+     "label": "50-100",
+     "count": 114
+    },
+    {
+     "label": "100-250",
+     "count": 92
+    },
+    {
+     "label": "250-500",
+     "count": 25
+    },
+    {
+     "label": "500-1000",
+     "count": 6
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 515
+  },
+  {
+   "appid": 1817800,
+   "name": "Oddsparks: An Automation Adventure",
+   "tags": [
+    "Building",
+    "Singleplayer",
+    "Automation",
+    "Co-op",
+    "Procedural Generation",
+    "3D",
+    "Base Building",
+    "Open World",
+    "Resource Management",
+    "Logic"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2025-05-27",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817800/c505cd263cf0cb85f1e69fac24de81b196141212/header.jpg?t=1791461895",
+   "first_review": "2024-04-24",
+   "status": "ranked",
+   "total_reviews": 2331,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 90.1,
+   "median": 55.9,
+   "p90": 187.0,
+   "max": 1561.9,
+   "avg_at_review": 67.5,
+   "median_at_review": 35.8,
+   "median_after_review": 1.9,
+   "avg_last_2w": 0.3,
+   "active_pct": 6.0,
+   "heavy_pct": 27.4,
+   "recommended_pct": 73.4,
+   "sample_span_days": 499.0,
+   "score": 12.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 13
+    },
+    {
+     "label": "2-10",
+     "count": 62
+    },
+    {
+     "label": "10-25",
+     "count": 66
+    },
+    {
+     "label": "25-50",
+     "count": 93
+    },
+    {
+     "label": "50-100",
+     "count": 129
+    },
+    {
+     "label": "100-250",
+     "count": 106
+    },
+    {
+     "label": "250-500",
+     "count": 21
+    },
+    {
+     "label": "500-1000",
+     "count": 7
+    },
+    {
+     "label": "1000+",
+     "count": 3
+    }
+   ],
+   "players_now": 35
+  },
+  {
+   "appid": 4436200,
+   "name": "FluxWerks",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Simulation",
+    "Building",
+    "City Builder",
+    "Crafting",
+    "Strategy",
+    "Transportation",
+    "Voxel",
+    "Sandbox"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-09-23",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4436200/3fecdbb0725f6a0c102d5ba924f58b91d4d0700b/header.jpg?t=1793273678",
+   "first_review": "2026-09-23",
+   "status": "ranked",
+   "total_reviews": 126,
+   "review_score_desc": "Very Positive",
+   "sample": 126,
+   "avg": 85.9,
+   "median": 24.0,
+   "p90": 238.1,
+   "max": 714.0,
+   "avg_at_review": 38.8,
+   "median_at_review": 10.2,
+   "median_after_review": 5.7,
+   "avg_last_2w": 6.1,
+   "active_pct": 24.6,
+   "heavy_pct": 23.0,
+   "recommended_pct": 91.3,
+   "sample_span_days": 67.0,
+   "score": 23.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 10
+    },
+    {
+     "label": "2-10",
+     "count": 28
+    },
+    {
+     "label": "10-25",
+     "count": 26
+    },
+    {
+     "label": "25-50",
+     "count": 17
+    },
+    {
+     "label": "50-100",
+     "count": 16
+    },
+    {
+     "label": "100-250",
+     "count": 17
+    },
+    {
+     "label": "250-500",
+     "count": 8
+    },
+    {
+     "label": "500-1000",
+     "count": 4
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 13
+  },
+  {
+   "appid": 1885690,
+   "name": "Virtual Circuit Board",
+   "tags": [
+    "Programming",
+    "Education",
+    "Simulation",
+    "Automation",
+    "Minimalist",
+    "Logic",
+    "Puzzle",
+    "Hacking",
+    "Sandbox",
+    "Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2023-10-06",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1885690/header.jpg?t=1785963334",
+   "first_review": "2022-05-20",
+   "status": "ranked",
+   "total_reviews": 327,
+   "review_score_desc": "Very Positive",
+   "sample": 327,
+   "avg": 84.9,
+   "median": 21.1,
+   "p90": 203.2,
+   "max": 2028.2,
+   "avg_at_review": 30.4,
+   "median_at_review": 7.4,
+   "median_after_review": 7.0,
+   "avg_last_2w": 0.2,
+   "active_pct": 3.7,
+   "heavy_pct": 18.0,
+   "recommended_pct": 91.7,
+   "sample_span_days": 1653.3,
+   "score": 8.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 41
+    },
+    {
+     "label": "2-10",
+     "count": 77
+    },
+    {
+     "label": "10-25",
+     "count": 59
+    },
+    {
+     "label": "25-50",
+     "count": 48
+    },
+    {
+     "label": "50-100",
+     "count": 43
+    },
+    {
+     "label": "100-250",
+     "count": 33
+    },
+    {
+     "label": "250-500",
+     "count": 15
+    },
+    {
+     "label": "500-1000",
+     "count": 7
+    },
+    {
+     "label": "1000+",
+     "count": 4
+    }
+   ],
+   "players_now": 1
+  },
+  {
+   "appid": 1614550,
+   "name": "Astro Colony",
+   "tags": [
+    "Base Building",
+    "Automation",
+    "Space",
+    "Colony Sim",
+    "Resource Management",
+    "Multiplayer",
+    "Simulation",
+    "Strategy",
+    "Building",
+    "Indie"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-06-02",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1614550/a903c2d1d88e1ece56790228f5151a44586305a0/header.jpg?t=1791879094",
+   "first_review": "2022-11-07",
+   "status": "ranked",
+   "total_reviews": 2832,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 84.7,
+   "median": 38.2,
+   "p90": 175.3,
+   "max": 3785.6,
+   "avg_at_review": 67.4,
+   "median_at_review": 27.8,
+   "median_after_review": 0.6,
+   "avg_last_2w": 1.5,
+   "active_pct": 12.4,
+   "heavy_pct": 23.0,
+   "recommended_pct": 73.6,
+   "sample_span_days": 457.2,
+   "score": 16.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 41
+    },
+    {
+     "label": "2-10",
+     "count": 78
+    },
+    {
+     "label": "10-25",
+     "count": 86
+    },
+    {
+     "label": "25-50",
+     "count": 80
+    },
+    {
+     "label": "50-100",
+     "count": 100
+    },
+    {
+     "label": "100-250",
+     "count": 86
+    },
+    {
+     "label": "250-500",
+     "count": 20
+    },
+    {
+     "label": "500-1000",
+     "count": 7
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 72
+  },
+  {
+   "appid": 1803550,
+   "name": "MegaFactory Titan",
+   "tags": [
+    "Building",
+    "Automation",
+    "Resource Management",
+    "Base Building",
+    "Procedural Generation",
+    "Mining",
+    "City Builder",
+    "Management",
+    "Capitalism",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-06-02",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803550/0f82d207a97e2989b779f5e6294d30a22916a053/header.jpg?t=1780419158",
+   "first_review": "2022-02-24",
+   "status": "ranked",
+   "total_reviews": 155,
+   "review_score_desc": "Mostly Positive",
+   "sample": 155,
+   "avg": 82.5,
+   "median": 30.3,
+   "p90": 151.9,
+   "max": 1994.3,
+   "avg_at_review": 39.9,
+   "median_at_review": 16.2,
+   "median_after_review": 8.1,
+   "avg_last_2w": 0.6,
+   "active_pct": 1.9,
+   "heavy_pct": 21.9,
+   "recommended_pct": 77.4,
+   "sample_span_days": 1713.8,
+   "score": 6.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 16
+    },
+    {
+     "label": "2-10",
+     "count": 22
+    },
+    {
+     "label": "10-25",
+     "count": 32
+    },
+    {
+     "label": "25-50",
+     "count": 27
+    },
+    {
+     "label": "50-100",
+     "count": 24
+    },
+    {
+     "label": "100-250",
+     "count": 27
+    },
+    {
+     "label": "250-500",
+     "count": 4
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 1
+  },
+  {
+   "appid": 2570210,
+   "name": "Eden Crafters",
+   "tags": [
+    "Automation",
+    "Open World Survival Craft",
+    "Base Building",
+    "Crafting",
+    "Sandbox",
+    "Open World",
+    "Building",
+    "Survival",
+    "Online Co-Op",
+    "Adventure"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-05-07",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2570210/9887c3a4f9b82d9e32c14b07bfe122c63326b707/header.jpg?t=1791903755",
+   "first_review": "2024-10-16",
+   "status": "ranked",
+   "total_reviews": 2922,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 76.2,
+   "median": 41.7,
+   "p90": 181.9,
+   "max": 693.8,
+   "avg_at_review": 54.4,
+   "median_at_review": 29.8,
+   "median_after_review": 1.7,
+   "avg_last_2w": 5.1,
+   "active_pct": 28.0,
+   "heavy_pct": 22.4,
+   "recommended_pct": 82.2,
+   "sample_span_days": 187.9,
+   "score": 25.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 35
+    },
+    {
+     "label": "2-10",
+     "count": 52
+    },
+    {
+     "label": "10-25",
+     "count": 80
+    },
+    {
+     "label": "25-50",
+     "count": 121
+    },
+    {
+     "label": "50-100",
+     "count": 100
+    },
+    {
+     "label": "100-250",
+     "count": 85
+    },
+    {
+     "label": "250-500",
+     "count": 20
+    },
+    {
+     "label": "500-1000",
+     "count": 7
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 111
+  },
+  {
+   "appid": 2488370,
+   "name": "Cash Cleaner Simulator",
+   "tags": [
+    "Immersive Sim",
+    "Sandbox",
+    "Automation",
+    "Management",
+    "Crime",
+    "Physics",
+    "First-Person",
+    "Life Sim",
+    "Cleaning",
+    "Relaxing"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2025-05-08",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2488370/9a0f03eb9e77649696d52726b646c24010773082/header.jpg?t=1795004068",
+   "first_review": "2025-05-08",
+   "status": "ranked",
+   "total_reviews": 8290,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 75.7,
+   "median": 46.8,
+   "p90": 169.1,
+   "max": 1202.8,
+   "avg_at_review": 63.4,
+   "median_at_review": 34.8,
+   "median_after_review": 1.9,
+   "avg_last_2w": 2.4,
+   "active_pct": 23.6,
+   "heavy_pct": 20.0,
+   "recommended_pct": 93.0,
+   "sample_span_days": 112.1,
+   "score": 21.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 13
+    },
+    {
+     "label": "2-10",
+     "count": 40
+    },
+    {
+     "label": "10-25",
+     "count": 92
+    },
+    {
+     "label": "25-50",
+     "count": 118
+    },
+    {
+     "label": "50-100",
+     "count": 137
+    },
+    {
+     "label": "100-250",
+     "count": 75
+    },
+    {
+     "label": "250-500",
+     "count": 20
+    },
+    {
+     "label": "500-1000",
+     "count": 4
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 283
+  },
+  {
+   "appid": 1383150,
+   "name": "Final Factory",
+   "tags": [
+    "Early Access",
+    "Automation",
+    "Base Building",
+    "Resource Management",
+    "Crafting",
+    "Simulation",
+    "Sandbox",
+    "Sci-fi",
+    "Strategy",
+    "Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2024-04-09",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383150/b87a549e0e9dfe68ccadcb3d0bfca10e0f676749/header.jpg?t=1791761858",
+   "first_review": "2024-04-09",
+   "status": "ranked",
+   "total_reviews": 310,
+   "review_score_desc": "Mostly Positive",
+   "sample": 310,
+   "avg": 74.6,
+   "median": 16.4,
+   "p90": 174.3,
+   "max": 1581.9,
+   "avg_at_review": 37.5,
+   "median_at_review": 8.5,
+   "median_after_review": 2.2,
+   "avg_last_2w": 0.4,
+   "active_pct": 2.6,
+   "heavy_pct": 17.4,
+   "recommended_pct": 79.0,
+   "sample_span_days": 962.3,
+   "score": 6.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 42
+    },
+    {
+     "label": "2-10",
+     "count": 81
+    },
+    {
+     "label": "10-25",
+     "count": 59
+    },
+    {
+     "label": "25-50",
+     "count": 31
+    },
+    {
+     "label": "50-100",
+     "count": 43
+    },
+    {
+     "label": "100-250",
+     "count": 34
+    },
+    {
+     "label": "250-500",
+     "count": 13
+    },
+    {
+     "label": "500-1000",
+     "count": 3
+    },
+    {
+     "label": "1000+",
+     "count": 4
+    }
+   ],
+   "players_now": 4
+  },
+  {
+   "appid": 4668220,
+   "name": "Farm Factory Simulator",
+   "tags": [
+    "Automation",
+    "Simulation",
+    "Casual",
+    "Farming Sim",
+    "Shop Keeper",
+    "Sandbox",
+    "Agriculture",
+    "Time Management",
+    "Relaxing",
+    "Early Access"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-07-16",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668220/6544efa5ff311e20101f6b08f1dacf7202f12039/header.jpg?t=1796086801",
+   "first_review": "2026-07-16",
+   "status": "ranked",
+   "total_reviews": 133,
+   "review_score_desc": "Very Positive",
+   "sample": 133,
+   "avg": 70.0,
+   "median": 29.9,
+   "p90": 151.8,
+   "max": 1498.4,
+   "avg_at_review": 35.2,
+   "median_at_review": 16.3,
+   "median_after_review": 6.1,
+   "avg_last_2w": 4.5,
+   "active_pct": 21.1,
+   "heavy_pct": 21.1,
+   "recommended_pct": 94.7,
+   "sample_span_days": 135.9,
+   "score": 21.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 8
+    },
+    {
+     "label": "2-10",
+     "count": 18
+    },
+    {
+     "label": "10-25",
+     "count": 35
+    },
+    {
+     "label": "25-50",
+     "count": 22
+    },
+    {
+     "label": "50-100",
+     "count": 22
+    },
+    {
+     "label": "100-250",
+     "count": 24
+    },
+    {
+     "label": "250-500",
+     "count": 3
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 34
+  },
+  {
+   "appid": 2162800,
+   "name": "shapez 2 - Factory",
+   "tags": [
+    "Automation",
+    "Management",
+    "Building",
+    "Strategy",
+    "Futuristic",
+    "Simulation",
+    "Puzzle",
+    "Sandbox",
+    "Crafting",
+    "Base Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-04-23",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/680ac087db67c922e0340548103235a7529ec5df/header.jpg?t=1788787557",
+   "first_review": "2024-08-15",
+   "status": "ranked",
+   "total_reviews": 16716,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 69.8,
+   "median": 33.8,
+   "p90": 159.1,
+   "max": 1649.0,
+   "avg_at_review": 68.9,
+   "median_at_review": 33.5,
+   "median_after_review": 0.0,
+   "avg_last_2w": 2.8,
+   "active_pct": 75.2,
+   "heavy_pct": 19.2,
+   "recommended_pct": 99.6,
+   "sample_span_days": 5.8,
+   "score": 38.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 30
+    },
+    {
+     "label": "2-10",
+     "count": 89
+    },
+    {
+     "label": "10-25",
+     "count": 103
+    },
+    {
+     "label": "25-50",
+     "count": 84
+    },
+    {
+     "label": "50-100",
+     "count": 98
+    },
+    {
+     "label": "100-250",
+     "count": 76
+    },
+    {
+     "label": "250-500",
+     "count": 13
+    },
+    {
+     "label": "500-1000",
+     "count": 5
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 339
+  },
+  {
+   "appid": 3242950,
+   "name": "Outworld Station",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Space",
+    "Simulation",
+    "Co-op",
+    "Sandbox",
+    "Management",
+    "Crafting",
+    "Strategy",
+    "PvE"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-05-05",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3242950/e5e55c6f4b10303151dc964950b78b9ea501e7ac/header_alt_assets_1.jpg?t=1786016284",
+   "first_review": "2025-04-22",
+   "status": "ranked",
+   "total_reviews": 925,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 64.1,
+   "median": 40.1,
+   "p90": 156.5,
+   "max": 1029.3,
+   "avg_at_review": 43.0,
+   "median_at_review": 23.5,
+   "median_after_review": 1.5,
+   "avg_last_2w": 0.5,
+   "active_pct": 6.2,
+   "heavy_pct": 17.8,
+   "recommended_pct": 78.2,
+   "sample_span_days": 393.2,
+   "score": 10.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 30
+    },
+    {
+     "label": "2-10",
+     "count": 64
+    },
+    {
+     "label": "10-25",
+     "count": 98
+    },
+    {
+     "label": "25-50",
+     "count": 94
+    },
+    {
+     "label": "50-100",
+     "count": 125
+    },
+    {
+     "label": "100-250",
+     "count": 75
+    },
+    {
+     "label": "250-500",
+     "count": 11
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 21
+  },
+  {
+   "appid": 3589510,
+   "name": "Returns Outlet Simulator",
+   "tags": [
+    "Immersive Sim",
+    "Shop Keeper",
+    "Education",
+    "Automation",
+    "Economy",
+    "Management",
+    "Trading",
+    "Base Building",
+    "Casual",
+    "Relaxing"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2025-08-15",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589510/d9abb21482dceab7f1ef428fd505e9142aab2bef/header.jpg?t=1790348118",
+   "first_review": "2025-08-15",
+   "status": "ranked",
+   "total_reviews": 1121,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 61.4,
+   "median": 36.6,
+   "p90": 138.4,
+   "max": 551.7,
+   "avg_at_review": 36.6,
+   "median_at_review": 18.1,
+   "median_after_review": 10.2,
+   "avg_last_2w": 1.5,
+   "active_pct": 15.0,
+   "heavy_pct": 15.6,
+   "recommended_pct": 92.6,
+   "sample_span_days": 232.2,
+   "score": 15.3,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 16
+    },
+    {
+     "label": "2-10",
+     "count": 29
+    },
+    {
+     "label": "10-25",
+     "count": 127
+    },
+    {
+     "label": "25-50",
+     "count": 129
+    },
+    {
+     "label": "50-100",
+     "count": 121
+    },
+    {
+     "label": "100-250",
+     "count": 61
+    },
+    {
+     "label": "250-500",
+     "count": 14
+    },
+    {
+     "label": "500-1000",
+     "count": 3
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 66
+  },
+  {
+   "appid": 868160,
+   "name": "Code: Terraform",
+   "tags": [
+    "Early Access",
+    "Programming",
+    "Automation",
+    "Simulation",
+    "Sandbox",
+    "Colony Sim",
+    "Incremental",
+    "Strategy",
+    "Exploration",
+    "Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-09-09",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/868160/258f3a03b0a2c75d09450839d745ef67efd4b715/header.jpg?t=1794084043",
+   "first_review": "2026-09-09",
+   "status": "ranked",
+   "total_reviews": 439,
+   "review_score_desc": "Very Positive",
+   "sample": 439,
+   "avg": 61.2,
+   "median": 16.5,
+   "p90": 146.5,
+   "max": 1502.9,
+   "avg_at_review": 25.1,
+   "median_at_review": 7.0,
+   "median_after_review": 3.9,
+   "avg_last_2w": 3.4,
+   "active_pct": 18.0,
+   "heavy_pct": 13.9,
+   "recommended_pct": 83.8,
+   "sample_span_days": 82.0,
+   "score": 15.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 55
+    },
+    {
+     "label": "2-10",
+     "count": 112
+    },
+    {
+     "label": "10-25",
+     "count": 104
+    },
+    {
+     "label": "25-50",
+     "count": 68
+    },
+    {
+     "label": "50-100",
+     "count": 39
+    },
+    {
+     "label": "100-250",
+     "count": 34
+    },
+    {
+     "label": "250-500",
+     "count": 18
+    },
+    {
+     "label": "500-1000",
+     "count": 8
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 56
+  },
+  {
+   "appid": 3928990,
+   "name": "Food Processing Simulator",
+   "tags": [
+    "Automation",
+    "Simulation",
+    "Life Sim",
+    "Sandbox",
+    "Immersive Sim",
+    "Time Management",
+    "Inventory Management",
+    "Resource Management",
+    "Management",
+    "Job Simulator"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-05-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3928990/eac411f79e01598aecf585c4f62655248224da7a/header.jpg?t=1795510548",
+   "first_review": "2025-12-18",
+   "status": "ranked",
+   "total_reviews": 364,
+   "review_score_desc": "Very Positive",
+   "sample": 364,
+   "avg": 56.6,
+   "median": 27.3,
+   "p90": 133.2,
+   "max": 824.0,
+   "avg_at_review": 23.4,
+   "median_at_review": 10.9,
+   "median_after_review": 8.7,
+   "avg_last_2w": 0.4,
+   "active_pct": 11.5,
+   "heavy_pct": 15.4,
+   "recommended_pct": 88.2,
+   "sample_span_days": 347.1,
+   "score": 13.3,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 19
+    },
+    {
+     "label": "2-10",
+     "count": 62
+    },
+    {
+     "label": "10-25",
+     "count": 93
+    },
+    {
+     "label": "25-50",
+     "count": 75
+    },
+    {
+     "label": "50-100",
+     "count": 59
+    },
+    {
+     "label": "100-250",
+     "count": 42
+    },
+    {
+     "label": "250-500",
+     "count": 11
+    },
+    {
+     "label": "500-1000",
+     "count": 3
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 30
+  },
+  {
+   "appid": 2213700,
+   "name": "Sintopia",
+   "tags": [
+    "Management",
+    "God Game",
+    "Automation",
+    "Simulation",
+    "Base Building",
+    "Resource Management",
+    "1980s",
+    "Dark Humor",
+    "Strategy",
+    "City Builder"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-04-16",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2213700/e0ec26bd058154ce1e7a24e2e0d4ffcc90fe731d/header.jpg?t=1785921001",
+   "first_review": "2026-04-16",
+   "status": "ranked",
+   "total_reviews": 1151,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 52.7,
+   "median": 33.3,
+   "p90": 115.7,
+   "max": 698.9,
+   "avg_at_review": 34.1,
+   "median_at_review": 23.6,
+   "median_after_review": 2.8,
+   "avg_last_2w": 0.8,
+   "active_pct": 7.6,
+   "heavy_pct": 11.0,
+   "recommended_pct": 77.6,
+   "sample_span_days": 210.8,
+   "score": 9.1,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 29
+    },
+    {
+     "label": "2-10",
+     "count": 56
+    },
+    {
+     "label": "10-25",
+     "count": 115
+    },
+    {
+     "label": "25-50",
+     "count": 139
+    },
+    {
+     "label": "50-100",
+     "count": 106
+    },
+    {
+     "label": "100-250",
+     "count": 40
+    },
+    {
+     "label": "250-500",
+     "count": 11
+    },
+    {
+     "label": "500-1000",
+     "count": 4
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 42
+  },
+  {
+   "appid": 1106840,
+   "name": "Hydroneer",
+   "tags": [
+    "Base Building",
+    "Automation",
+    "Mining",
+    "Sandbox",
+    "Co-op",
+    "Multiplayer",
+    "Open World",
+    "Building",
+    "Funny",
+    "Simulation"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2020-05-08",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1106840/header.jpg?t=1777546952",
+   "first_review": "2020-05-08",
+   "status": "ranked",
+   "total_reviews": 28786,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 50.5,
+   "median": 27.0,
+   "p90": 109.1,
+   "max": 959.3,
+   "avg_at_review": 41.7,
+   "median_at_review": 18.9,
+   "median_after_review": 0.8,
+   "avg_last_2w": 3.3,
+   "active_pct": 21.4,
+   "heavy_pct": 11.6,
+   "recommended_pct": 77.8,
+   "sample_span_days": 104.3,
+   "score": 15.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 51
+    },
+    {
+     "label": "2-10",
+     "count": 76
+    },
+    {
+     "label": "10-25",
+     "count": 110
+    },
+    {
+     "label": "25-50",
+     "count": 125
+    },
+    {
+     "label": "50-100",
+     "count": 80
+    },
+    {
+     "label": "100-250",
+     "count": 40
+    },
+    {
+     "label": "250-500",
+     "count": 13
+    },
+    {
+     "label": "500-1000",
+     "count": 5
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 127
+  },
+  {
+   "appid": 1318690,
+   "name": "shapez",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Resource Management",
+    "Sandbox",
+    "Crafting",
+    "Strategy",
+    "Singleplayer",
+    "Management",
+    "Building",
+    "Open World"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2020-06-07",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/header.jpg?t=1788789036",
+   "first_review": "2020-06-07",
+   "status": "ranked",
+   "total_reviews": 16168,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 47.2,
+   "median": 22.7,
+   "p90": 95.7,
+   "max": 2847.2,
+   "avg_at_review": 35.9,
+   "median_at_review": 13.7,
+   "median_after_review": 2.2,
+   "avg_last_2w": 1.3,
+   "active_pct": 15.2,
+   "heavy_pct": 9.4,
+   "recommended_pct": 94.0,
+   "sample_span_days": 123.0,
+   "score": 12.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 37
+    },
+    {
+     "label": "2-10",
+     "count": 93
+    },
+    {
+     "label": "10-25",
+     "count": 132
+    },
+    {
+     "label": "25-50",
+     "count": 102
+    },
+    {
+     "label": "50-100",
+     "count": 89
+    },
+    {
+     "label": "100-250",
+     "count": 40
+    },
+    {
+     "label": "250-500",
+     "count": 6
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 181
+  },
+  {
+   "appid": 1894430,
+   "name": "Plan B: Terraform",
+   "tags": [
+    "Automation",
+    "Resource Management",
+    "Transportation",
+    "Simulation",
+    "Colony Sim",
+    "Sandbox",
+    "Trains",
+    "Base Building",
+    "Colorful",
+    "Hex Grid"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2025-08-29",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1894430/b9402bd69c131dd8cd4ab224c7384c6493674656/header.jpg?t=1790187005",
+   "first_review": "2023-02-15",
+   "status": "ranked",
+   "total_reviews": 3794,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 46.9,
+   "median": 32.4,
+   "p90": 102.7,
+   "max": 708.8,
+   "avg_at_review": 35.9,
+   "median_at_review": 24.0,
+   "median_after_review": 3.1,
+   "avg_last_2w": 2.1,
+   "active_pct": 13.6,
+   "heavy_pct": 10.2,
+   "recommended_pct": 88.4,
+   "sample_span_days": 344.2,
+   "score": 11.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 21
+    },
+    {
+     "label": "2-10",
+     "count": 55
+    },
+    {
+     "label": "10-25",
+     "count": 121
+    },
+    {
+     "label": "25-50",
+     "count": 156
+    },
+    {
+     "label": "50-100",
+     "count": 96
+    },
+    {
+     "label": "100-250",
+     "count": 46
+    },
+    {
+     "label": "250-500",
+     "count": 4
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 53
+  },
+  {
+   "appid": 5119400,
+   "name": "WORKS: Motorsport Factory",
+   "tags": [
+    "Racing",
+    "Strategy",
+    "Automation",
+    "Management",
+    "2D",
+    "Sports",
+    "Base Building",
+    "Inventory Management",
+    "Crafting",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-11-05",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119400/fbeae6072b2700f617fb48ca1b2d5e519af17433/header.jpg?t=1796090915",
+   "first_review": "2026-11-05",
+   "status": "ranked",
+   "total_reviews": 327,
+   "review_score_desc": "Very Positive",
+   "sample": 327,
+   "avg": 45.9,
+   "median": 33.8,
+   "p90": 98.7,
+   "max": 563.7,
+   "avg_at_review": 23.3,
+   "median_at_review": 14.1,
+   "median_after_review": 10.5,
+   "avg_last_2w": 16.8,
+   "active_pct": 71.3,
+   "heavy_pct": 9.8,
+   "recommended_pct": 93.9,
+   "sample_span_days": 25.4,
+   "score": 26.4,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 10
+    },
+    {
+     "label": "2-10",
+     "count": 44
+    },
+    {
+     "label": "10-25",
+     "count": 77
+    },
+    {
+     "label": "25-50",
+     "count": 92
+    },
+    {
+     "label": "50-100",
+     "count": 72
+    },
+    {
+     "label": "100-250",
+     "count": 29
+    },
+    {
+     "label": "250-500",
+     "count": 2
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 115
+  },
+  {
+   "appid": 1677110,
+   "name": "Lightyear Frontier",
+   "tags": [
+    "Farming Sim",
+    "Open World Survival Craft",
+    "Automation",
+    "Base Building",
+    "Crafting",
+    "Building",
+    "Online Co-Op",
+    "Relaxing",
+    "Mechs",
+    "Open World"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-11-04",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677110/f4aec944f634f189990fe69e6d353b5609787955/header_alt_assets_7.jpg?t=1793891345",
+   "first_review": "2024-03-19",
+   "status": "ranked",
+   "total_reviews": 6296,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 44.6,
+   "median": 31.3,
+   "p90": 93.4,
+   "max": 517.8,
+   "avg_at_review": 42.0,
+   "median_at_review": 28.0,
+   "median_after_review": 0.0,
+   "avg_last_2w": 12.1,
+   "active_pct": 80.2,
+   "heavy_pct": 9.2,
+   "recommended_pct": 95.8,
+   "sample_span_days": 6.3,
+   "score": 27.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 23
+    },
+    {
+     "label": "2-10",
+     "count": 70
+    },
+    {
+     "label": "10-25",
+     "count": 116
+    },
+    {
+     "label": "25-50",
+     "count": 138
+    },
+    {
+     "label": "50-100",
+     "count": 107
+    },
+    {
+     "label": "100-250",
+     "count": 43
+    },
+    {
+     "label": "250-500",
+     "count": 2
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 549
+  },
+  {
+   "appid": 4732690,
+   "name": "Arknights: Endfield",
+   "tags": [
+    "Anime",
+    "Base Building",
+    "Automation",
+    "Action",
+    "Adventure",
+    "RPG",
+    "Free to Play",
+    "Action-Adventure",
+    "Building",
+    "Exploration"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-10-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/28ddc0e937d3aeae5357541417d2c6af792a85f4/header.jpg?t=1795558796",
+   "first_review": "2026-10-14",
+   "status": "ranked",
+   "total_reviews": 7120,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 42.8,
+   "median": 24.0,
+   "p90": 92.9,
+   "max": 737.7,
+   "avg_at_review": 40.6,
+   "median_at_review": 22.5,
+   "median_after_review": 0.4,
+   "avg_last_2w": 18.2,
+   "active_pct": 92.8,
+   "heavy_pct": 8.2,
+   "recommended_pct": 95.2,
+   "sample_span_days": 2.5,
+   "score": 27.6,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 71
+    },
+    {
+     "label": "2-10",
+     "count": 100
+    },
+    {
+     "label": "10-25",
+     "count": 83
+    },
+    {
+     "label": "25-50",
+     "count": 101
+    },
+    {
+     "label": "50-100",
+     "count": 104
+    },
+    {
+     "label": "100-250",
+     "count": 33
+    },
+    {
+     "label": "250-500",
+     "count": 6
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 3303
+  },
+  {
+   "appid": 504210,
+   "name": "SHENZHEN I/O",
+   "tags": [
+    "Programming",
+    "Automation",
+    "Puzzle",
+    "Logic",
+    "Simulation",
+    "Difficult",
+    "Indie",
+    "Education",
+    "Singleplayer",
+    "Sandbox"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2016-11-17",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504210/header.jpg?t=1787697741",
+   "first_review": "2016-10-06",
+   "status": "ranked",
+   "total_reviews": 4554,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 42.0,
+   "median": 15.3,
+   "p90": 68.7,
+   "max": 4296.6,
+   "avg_at_review": 30.7,
+   "median_at_review": 8.5,
+   "median_after_review": 1.4,
+   "avg_last_2w": 0.3,
+   "active_pct": 5.8,
+   "heavy_pct": 6.2,
+   "recommended_pct": 91.8,
+   "sample_span_days": 671.8,
+   "score": 6.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 47
+    },
+    {
+     "label": "2-10",
+     "count": 143
+    },
+    {
+     "label": "10-25",
+     "count": 137
+    },
+    {
+     "label": "25-50",
+     "count": 93
+    },
+    {
+     "label": "50-100",
+     "count": 49
+    },
+    {
+     "label": "100-250",
+     "count": 26
+    },
+    {
+     "label": "250-500",
+     "count": 3
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 2
+    }
+   ],
+   "players_now": 19
+  },
+  {
+   "appid": 2764460,
+   "name": "Sandustry",
+   "tags": [
+    "Sandbox",
+    "Automation",
+    "Crafting",
+    "Open World",
+    "Open World Survival Craft",
+    "Building",
+    "Exploration",
+    "Survival",
+    "Adventure",
+    "Simulation"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-08-13",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/985a3a20945ec9c8e3e898e16cdaffe99d00e884/header.jpg?t=1795529333",
+   "first_review": "2026-08-13",
+   "status": "ranked",
+   "total_reviews": 6725,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 40.9,
+   "median": 28.4,
+   "p90": 81.6,
+   "max": 413.1,
+   "avg_at_review": 38.3,
+   "median_at_review": 25.9,
+   "median_after_review": 0.0,
+   "avg_last_2w": 7.9,
+   "active_pct": 84.4,
+   "heavy_pct": 6.2,
+   "recommended_pct": 99.6,
+   "sample_span_days": 7.1,
+   "score": 22.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 10
+    },
+    {
+     "label": "2-10",
+     "count": 54
+    },
+    {
+     "label": "10-25",
+     "count": 150
+    },
+    {
+     "label": "25-50",
+     "count": 162
+    },
+    {
+     "label": "50-100",
+     "count": 93
+    },
+    {
+     "label": "100-250",
+     "count": 27
+    },
+    {
+     "label": "250-500",
+     "count": 4
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 636
+  },
+  {
+   "appid": 3887090,
+   "name": "Airport Baggage Simulator",
+   "tags": [
+    "Simulation",
+    "Automation",
+    "First-Person",
+    "Immersive Sim",
+    "Casual",
+    "Management",
+    "3D",
+    "Life Sim",
+    "Economy",
+    "Inventory Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-05-28",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3887090/747323dfd16b7e6ace2319810ddb908cb2fcac89/header.jpg?t=1793091321",
+   "first_review": "2026-05-28",
+   "status": "ranked",
+   "total_reviews": 148,
+   "review_score_desc": "Very Positive",
+   "sample": 148,
+   "avg": 40.9,
+   "median": 28.1,
+   "p90": 87.1,
+   "max": 210.8,
+   "avg_at_review": 25.5,
+   "median_at_review": 13.5,
+   "median_after_review": 3.7,
+   "avg_last_2w": 0.2,
+   "active_pct": 6.8,
+   "heavy_pct": 9.5,
+   "recommended_pct": 92.6,
+   "sample_span_days": 185.9,
+   "score": 8.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 13
+    },
+    {
+     "label": "2-10",
+     "count": 26
+    },
+    {
+     "label": "10-25",
+     "count": 27
+    },
+    {
+     "label": "25-50",
+     "count": 39
+    },
+    {
+     "label": "50-100",
+     "count": 29
+    },
+    {
+     "label": "100-250",
+     "count": 14
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 6
+  },
+  {
+   "appid": 1444480,
+   "name": "Turing Complete",
+   "tags": [
+    "Hardware",
+    "Logic",
+    "Automation",
+    "Base Building",
+    "Simulation",
+    "Programming",
+    "Building",
+    "Sandbox",
+    "Education",
+    "Hacking"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2021-10-02",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1444480/8440c6246573308442238af5801639abef4ec97f/header.jpg?t=1787893529",
+   "first_review": "2021-10-02",
+   "status": "ranked",
+   "total_reviews": 6049,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 40.6,
+   "median": 22.9,
+   "p90": 88.2,
+   "max": 623.1,
+   "avg_at_review": 28.0,
+   "median_at_review": 13.8,
+   "median_after_review": 3.6,
+   "avg_last_2w": 1.9,
+   "active_pct": 25.6,
+   "heavy_pct": 8.4,
+   "recommended_pct": 94.6,
+   "sample_span_days": 105.8,
+   "score": 14.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 18
+    },
+    {
+     "label": "2-10",
+     "count": 100
+    },
+    {
+     "label": "10-25",
+     "count": 149
+    },
+    {
+     "label": "25-50",
+     "count": 130
+    },
+    {
+     "label": "50-100",
+     "count": 61
+    },
+    {
+     "label": "100-250",
+     "count": 36
+    },
+    {
+     "label": "250-500",
+     "count": 3
+    },
+    {
+     "label": "500-1000",
+     "count": 3
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 114
+  },
+  {
+   "appid": 558990,
+   "name": "Opus Magnum",
+   "tags": [
+    "Puzzle",
+    "Programming",
+    "Automation",
+    "Indie",
+    "Simulation",
+    "Logic",
+    "Singleplayer",
+    "Steampunk",
+    "Great Soundtrack",
+    "Difficult"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2017-12-07",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558990/6d8aa1ce08dd0c0e711e0eb068d9d9af6fdb3317/header.jpg?t=1774910584",
+   "first_review": "2017-10-19",
+   "status": "ranked",
+   "total_reviews": 7472,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 39.4,
+   "median": 22.6,
+   "p90": 78.9,
+   "max": 972.9,
+   "avg_at_review": 28.5,
+   "median_at_review": 14.6,
+   "median_after_review": 3.2,
+   "avg_last_2w": 1.6,
+   "active_pct": 26.2,
+   "heavy_pct": 7.0,
+   "recommended_pct": 97.4,
+   "sample_span_days": 156.3,
+   "score": 13.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 10
+    },
+    {
+     "label": "2-10",
+     "count": 84
+    },
+    {
+     "label": "10-25",
+     "count": 184
+    },
+    {
+     "label": "25-50",
+     "count": 119
+    },
+    {
+     "label": "50-100",
+     "count": 68
+    },
+    {
+     "label": "100-250",
+     "count": 27
+    },
+    {
+     "label": "250-500",
+     "count": 7
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 44
+  },
+  {
+   "appid": 716490,
+   "name": "EXAPUNKS",
+   "tags": [
+    "Programming",
+    "Puzzle",
+    "Hacking",
+    "Automation",
+    "Indie",
+    "Simulation",
+    "Logic",
+    "Cyberpunk",
+    "Singleplayer",
+    "Difficult"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2018-10-22",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716490/header.jpg?t=1787697739",
+   "first_review": "2018-08-09",
+   "status": "ranked",
+   "total_reviews": 1907,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 39.1,
+   "median": 25.7,
+   "p90": 79.9,
+   "max": 442.6,
+   "avg_at_review": 28.5,
+   "median_at_review": 17.0,
+   "median_after_review": 2.0,
+   "avg_last_2w": 0.0,
+   "active_pct": 2.2,
+   "heavy_pct": 7.4,
+   "recommended_pct": 94.0,
+   "sample_span_days": 1528.5,
+   "score": 4.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 23
+    },
+    {
+     "label": "2-10",
+     "count": 83
+    },
+    {
+     "label": "10-25",
+     "count": 136
+    },
+    {
+     "label": "25-50",
+     "count": 139
+    },
+    {
+     "label": "50-100",
+     "count": 82
+    },
+    {
+     "label": "100-250",
+     "count": 32
+    },
+    {
+     "label": "250-500",
+     "count": 5
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 7
+  },
+  {
+   "appid": 3846120,
+   "name": "MineMogul",
+   "tags": [
+    "Early Access",
+    "Automation",
+    "Building",
+    "Physics",
+    "Mining",
+    "Strategy",
+    "Crafting",
+    "Simulation",
+    "Base Building",
+    "Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2025-12-04",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3846120/5c8238352e4921752576fba9db56a5b824101ea2/header.jpg?t=1790314892",
+   "first_review": "2025-12-04",
+   "status": "ranked",
+   "total_reviews": 4930,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 38.4,
+   "median": 22.4,
+   "p90": 85.1,
+   "max": 355.2,
+   "avg_at_review": 33.8,
+   "median_at_review": 19.6,
+   "median_after_review": 0.0,
+   "avg_last_2w": 2.2,
+   "active_pct": 51.6,
+   "heavy_pct": 7.6,
+   "recommended_pct": 98.6,
+   "sample_span_days": 68.6,
+   "score": 19.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 7
+    },
+    {
+     "label": "2-10",
+     "count": 103
+    },
+    {
+     "label": "10-25",
+     "count": 169
+    },
+    {
+     "label": "25-50",
+     "count": 116
+    },
+    {
+     "label": "50-100",
+     "count": 67
+    },
+    {
+     "label": "100-250",
+     "count": 32
+    },
+    {
+     "label": "250-500",
+     "count": 6
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 91
+  },
+  {
+   "appid": 1730260,
+   "name": "Retro Gadgets",
+   "tags": [
+    "Early Access",
+    "Education",
+    "Automation",
+    "2D",
+    "Puzzle",
+    "Building",
+    "Game Development",
+    "Simulation",
+    "Sandbox",
+    "Programming"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2022-11-30",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730260/header.jpg?t=1777652658",
+   "first_review": "2022-11-30",
+   "status": "ranked",
+   "total_reviews": 548,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 37.2,
+   "median": 11.6,
+   "p90": 76.5,
+   "max": 1154.2,
+   "avg_at_review": 16.9,
+   "median_at_review": 5.4,
+   "median_after_review": 2.5,
+   "avg_last_2w": 0.3,
+   "active_pct": 6.4,
+   "heavy_pct": 7.6,
+   "recommended_pct": 87.8,
+   "sample_span_days": 1441.3,
+   "score": 7.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 91
+    },
+    {
+     "label": "2-10",
+     "count": 145
+    },
+    {
+     "label": "10-25",
+     "count": 114
+    },
+    {
+     "label": "25-50",
+     "count": 73
+    },
+    {
+     "label": "50-100",
+     "count": 39
+    },
+    {
+     "label": "100-250",
+     "count": 24
+    },
+    {
+     "label": "250-500",
+     "count": 8
+    },
+    {
+     "label": "500-1000",
+     "count": 5
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 0
+  },
+  {
+   "appid": 2674590,
+   "name": "Beltmatic",
+   "tags": [
+    "Automation",
+    "Casual",
+    "Base Building",
+    "Sandbox",
+    "Resource Management",
+    "Simulation",
+    "Strategy",
+    "Crafting",
+    "Idler",
+    "Education"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2024-03-29",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2674590/header.jpg?t=1744824205",
+   "first_review": "2024-03-29",
+   "status": "ranked",
+   "total_reviews": 2335,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 36.9,
+   "median": 18.1,
+   "p90": 74.2,
+   "max": 1772.9,
+   "avg_at_review": 24.2,
+   "median_at_review": 10.8,
+   "median_after_review": 2.2,
+   "avg_last_2w": 0.7,
+   "active_pct": 14.6,
+   "heavy_pct": 5.2,
+   "recommended_pct": 94.8,
+   "sample_span_days": 345.9,
+   "score": 8.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 13
+    },
+    {
+     "label": "2-10",
+     "count": 148
+    },
+    {
+     "label": "10-25",
+     "count": 151
+    },
+    {
+     "label": "25-50",
+     "count": 101
+    },
+    {
+     "label": "50-100",
+     "count": 61
+    },
+    {
+     "label": "100-250",
+     "count": 20
+    },
+    {
+     "label": "250-500",
+     "count": 4
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 42
+  },
+  {
+   "appid": 2487190,
+   "name": "Main Sequence",
+   "tags": [
+    "Early Access",
+    "Automation",
+    "Space Sim",
+    "Base Building",
+    "Simulation",
+    "First-Person",
+    "Space",
+    "Multiplayer",
+    "Online Co-Op",
+    "Singleplayer"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-11-12",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2487190/73ed2165456629bf1bd7586ad0113a2accecefc9/header.jpg?t=1794507021",
+   "first_review": "2026-11-12",
+   "status": "ranked",
+   "total_reviews": 623,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 33.3,
+   "median": 22.3,
+   "p90": 76.3,
+   "max": 280.1,
+   "avg_at_review": 18.9,
+   "median_at_review": 11.4,
+   "median_after_review": 4.7,
+   "avg_last_2w": 22.9,
+   "active_pct": 85.8,
+   "heavy_pct": 6.0,
+   "recommended_pct": 84.4,
+   "sample_span_days": 17.1,
+   "score": 22.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 31
+    },
+    {
+     "label": "2-10",
+     "count": 104
+    },
+    {
+     "label": "10-25",
+     "count": 132
+    },
+    {
+     "label": "25-50",
+     "count": 132
+    },
+    {
+     "label": "50-100",
+     "count": 71
+    },
+    {
+     "label": "100-250",
+     "count": 29
+    },
+    {
+     "label": "250-500",
+     "count": 1
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 411
+  },
+  {
+   "appid": 1501610,
+   "name": "Nova Lands",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Sandbox",
+    "Adventure",
+    "Open World Survival Craft",
+    "Pixel Graphics",
+    "Resource Management",
+    "Survival",
+    "Robots",
+    "Open World"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2023-06-22",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/header.jpg?t=1769181148",
+   "first_review": "2023-06-22",
+   "status": "ranked",
+   "total_reviews": 3594,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 32.5,
+   "median": 26.1,
+   "p90": 64.6,
+   "max": 291.3,
+   "avg_at_review": 28.3,
+   "median_at_review": 23.4,
+   "median_after_review": 0.0,
+   "avg_last_2w": 0.3,
+   "active_pct": 3.4,
+   "heavy_pct": 3.4,
+   "recommended_pct": 86.2,
+   "sample_span_days": 425.8,
+   "score": 3.4,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 12
+    },
+    {
+     "label": "2-10",
+     "count": 72
+    },
+    {
+     "label": "10-25",
+     "count": 150
+    },
+    {
+     "label": "25-50",
+     "count": 183
+    },
+    {
+     "label": "50-100",
+     "count": 66
+    },
+    {
+     "label": "100-250",
+     "count": 15
+    },
+    {
+     "label": "250-500",
+     "count": 2
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 25
+  },
+  {
+   "appid": 1133120,
+   "name": "Ecosystem",
+   "tags": [
+    "Colony Sim",
+    "Automation",
+    "Simulation",
+    "God Game",
+    "Life Sim",
+    "Sandbox",
+    "Fishing",
+    "Underwater",
+    "Nature",
+    "Realistic"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2024-11-08",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1133120/header.jpg?t=1793723990",
+   "first_review": "2021-03-16",
+   "status": "ranked",
+   "total_reviews": 651,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 27.6,
+   "median": 9.8,
+   "p90": 64.0,
+   "max": 587.6,
+   "avg_at_review": 15.8,
+   "median_at_review": 5.6,
+   "median_after_review": 1.3,
+   "avg_last_2w": 0.1,
+   "active_pct": 2.8,
+   "heavy_pct": 5.2,
+   "recommended_pct": 74.0,
+   "sample_span_days": 1933.3,
+   "score": 3.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 85
+    },
+    {
+     "label": "2-10",
+     "count": 166
+    },
+    {
+     "label": "10-25",
+     "count": 125
+    },
+    {
+     "label": "25-50",
+     "count": 61
+    },
+    {
+     "label": "50-100",
+     "count": 37
+    },
+    {
+     "label": "100-250",
+     "count": 16
+    },
+    {
+     "label": "250-500",
+     "count": 8
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 4
+  },
+  {
+   "appid": 2719750,
+   "name": "Star Birds",
+   "tags": [
+    "Early Access",
+    "Resource Management",
+    "Base Building",
+    "Colorful",
+    "Automation",
+    "Stylized",
+    "Building",
+    "Casual",
+    "Minimalist",
+    "Crafting"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2025-09-10",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719750/6f27b7c046cf8ec7148a7d9ad94de8c86d71c63a/header.jpg?t=1795001344",
+   "first_review": "2025-09-10",
+   "status": "ranked",
+   "total_reviews": 3283,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 25.8,
+   "median": 10.5,
+   "p90": 47.3,
+   "max": 1267.7,
+   "avg_at_review": 14.1,
+   "median_at_review": 6.6,
+   "median_after_review": 1.5,
+   "avg_last_2w": 1.1,
+   "active_pct": 14.8,
+   "heavy_pct": 3.6,
+   "recommended_pct": 90.8,
+   "sample_span_days": 182.9,
+   "score": 7.3,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 46
+    },
+    {
+     "label": "2-10",
+     "count": 196
+    },
+    {
+     "label": "10-25",
+     "count": 135
+    },
+    {
+     "label": "25-50",
+     "count": 77
+    },
+    {
+     "label": "50-100",
+     "count": 28
+    },
+    {
+     "label": "100-250",
+     "count": 12
+    },
+    {
+     "label": "250-500",
+     "count": 4
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 20
+  },
+  {
+   "appid": 3275210,
+   "name": "Pionero Capital",
+   "tags": [
+    "Early Access",
+    "Management",
+    "Simulation",
+    "Automation",
+    "Driving",
+    "Open World",
+    "Capitalism",
+    "Life Sim",
+    "Sandbox",
+    "Automobile Sim"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2026-11-04",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3275210/c4a0b91c0398e98e31bb3563d17165d079954a8d/header.jpg?t=1795324392",
+   "first_review": "2026-11-04",
+   "status": "ranked",
+   "total_reviews": 249,
+   "review_score_desc": "Very Positive",
+   "sample": 248,
+   "avg": 25.4,
+   "median": 20.8,
+   "p90": 48.5,
+   "max": 107.2,
+   "avg_at_review": 14.2,
+   "median_at_review": 9.7,
+   "median_after_review": 6.9,
+   "avg_last_2w": 5.0,
+   "active_pct": 61.3,
+   "heavy_pct": 0.4,
+   "recommended_pct": 96.8,
+   "sample_span_days": 26.0,
+   "score": 5.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 9
+    },
+    {
+     "label": "2-10",
+     "count": 37
+    },
+    {
+     "label": "10-25",
+     "count": 102
+    },
+    {
+     "label": "25-50",
+     "count": 77
+    },
+    {
+     "label": "50-100",
+     "count": 22
+    },
+    {
+     "label": "100-250",
+     "count": 1
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 31
+  },
+  {
+   "appid": 4610080,
+   "name": "Bering Tonnage",
+   "tags": [
+    "Simulation",
+    "Automation",
+    "Transportation",
+    "Management",
+    "Naval",
+    "Strategy",
+    "Political Sim",
+    "Capitalism",
+    "Diplomacy",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-10-05",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610080/f6ff04196a206d6c588526666e723fd17baddc8b/header.jpg?t=1795969755",
+   "first_review": "2026-10-06",
+   "status": "ranked",
+   "total_reviews": 109,
+   "review_score_desc": "Very Positive",
+   "sample": 109,
+   "avg": 25.1,
+   "median": 14.1,
+   "p90": 60.6,
+   "max": 201.1,
+   "avg_at_review": 12.2,
+   "median_at_review": 6.7,
+   "median_after_review": 3.0,
+   "avg_last_2w": 0.9,
+   "active_pct": 23.9,
+   "heavy_pct": 4.6,
+   "recommended_pct": 80.7,
+   "sample_span_days": 56.2,
+   "score": 10.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 17
+    },
+    {
+     "label": "2-10",
+     "count": 30
+    },
+    {
+     "label": "10-25",
+     "count": 27
+    },
+    {
+     "label": "25-50",
+     "count": 20
+    },
+    {
+     "label": "50-100",
+     "count": 10
+    },
+    {
+     "label": "100-250",
+     "count": 5
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 13
+  },
+  {
+   "appid": 4170200,
+   "name": "Data Center",
+   "tags": [
+    "Simulation",
+    "Automation",
+    "Hardware",
+    "Logic",
+    "Job Simulator",
+    "Incremental",
+    "Management",
+    "Economy",
+    "Sandbox",
+    "Time Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-03-31",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4170200/0608b0774dad1ac38875db0389f719c99f6ccf63/header.jpg?t=1796054265",
+   "first_review": "2026-03-31",
+   "status": "ranked",
+   "total_reviews": 1136,
+   "review_score_desc": "Mostly Positive",
+   "sample": 500,
+   "avg": 24.9,
+   "median": 10.4,
+   "p90": 54.1,
+   "max": 840.9,
+   "avg_at_review": 15.9,
+   "median_at_review": 6.9,
+   "median_after_review": 0.6,
+   "avg_last_2w": 0.6,
+   "active_pct": 21.4,
+   "heavy_pct": 4.6,
+   "recommended_pct": 81.0,
+   "sample_span_days": 210.3,
+   "score": 9.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 73
+    },
+    {
+     "label": "2-10",
+     "count": 170
+    },
+    {
+     "label": "10-25",
+     "count": 126
+    },
+    {
+     "label": "25-50",
+     "count": 70
+    },
+    {
+     "label": "50-100",
+     "count": 38
+    },
+    {
+     "label": "100-250",
+     "count": 20
+    },
+    {
+     "label": "250-500",
+     "count": 1
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 18
+  },
+  {
+   "appid": 4210580,
+   "name": "Ore Factory Squad ⛏️",
+   "tags": [
+    "Simulation",
+    "Mining",
+    "Online Co-Op",
+    "Sandbox",
+    "Automation",
+    "Co-op",
+    "Building",
+    "Management",
+    "Exploration",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2026-07-16",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210580/b305646840dc9db685bc40596da7bdaea388c694/header.jpg?t=1794847662",
+   "first_review": "2026-07-16",
+   "status": "ranked",
+   "total_reviews": 2338,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 23.6,
+   "median": 17.3,
+   "p90": 48.9,
+   "max": 220.8,
+   "avg_at_review": 18.1,
+   "median_at_review": 12.9,
+   "median_after_review": 0.1,
+   "avg_last_2w": 1.2,
+   "active_pct": 25.6,
+   "heavy_pct": 1.8,
+   "recommended_pct": 89.4,
+   "sample_span_days": 71.9,
+   "score": 6.8,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 12
+    },
+    {
+     "label": "2-10",
+     "count": 117
+    },
+    {
+     "label": "10-25",
+     "count": 217
+    },
+    {
+     "label": "25-50",
+     "count": 106
+    },
+    {
+     "label": "50-100",
+     "count": 39
+    },
+    {
+     "label": "100-250",
+     "count": 9
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 55
+  },
+  {
+   "appid": 4809710,
+   "name": "Paystreak: A Gold Mining Tycoon",
+   "tags": [
+    "Simulation",
+    "Management",
+    "Automation",
+    "Time Management",
+    "Colony Sim",
+    "Building",
+    "Economy",
+    "Capitalism",
+    "Resource Management",
+    "Singleplayer"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-11-12",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809710/fef5f9272767337be9857b12bc6504a41e14ca45/header.jpg?t=1794591975",
+   "first_review": "2026-11-12",
+   "status": "ranked",
+   "total_reviews": 116,
+   "review_score_desc": "Very Positive",
+   "sample": 116,
+   "avg": 22.8,
+   "median": 16.8,
+   "p90": 51.1,
+   "max": 95.1,
+   "avg_at_review": 13.4,
+   "median_at_review": 10.1,
+   "median_after_review": 4.5,
+   "avg_last_2w": 11.1,
+   "active_pct": 72.4,
+   "heavy_pct": 0.0,
+   "recommended_pct": 87.9,
+   "sample_span_days": 18.3,
+   "score": 0.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 6
+    },
+    {
+     "label": "2-10",
+     "count": 22
+    },
+    {
+     "label": "10-25",
+     "count": 53
+    },
+    {
+     "label": "25-50",
+     "count": 22
+    },
+    {
+     "label": "50-100",
+     "count": 13
+    },
+    {
+     "label": "100-250",
+     "count": 0
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 79
+  },
+  {
+   "appid": 2275490,
+   "name": "Kaizen: A Factory Story",
+   "tags": [
+    "Programming",
+    "Strategy",
+    "Puzzle",
+    "Simulation",
+    "Automation",
+    "Logic",
+    "Difficult",
+    "Singleplayer",
+    "1980s",
+    "Education"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2025-07-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2275490/7645034021f6c4e58511c314ef2d13c0922baf62/header.jpg?t=1789059851",
+   "first_review": "2025-07-14",
+   "status": "ranked",
+   "total_reviews": 732,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 21.7,
+   "median": 15.0,
+   "p90": 38.6,
+   "max": 593.2,
+   "avg_at_review": 16.1,
+   "median_at_review": 11.6,
+   "median_after_review": 1.4,
+   "avg_last_2w": 0.0,
+   "active_pct": 1.2,
+   "heavy_pct": 1.2,
+   "recommended_pct": 92.2,
+   "sample_span_days": 496.0,
+   "score": 1.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 28
+    },
+    {
+     "label": "2-10",
+     "count": 120
+    },
+    {
+     "label": "10-25",
+     "count": 219
+    },
+    {
+     "label": "25-50",
+     "count": 107
+    },
+    {
+     "label": "50-100",
+     "count": 20
+    },
+    {
+     "label": "100-250",
+     "count": 4
+    },
+    {
+     "label": "250-500",
+     "count": 1
+    },
+    {
+     "label": "500-1000",
+     "count": 1
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 3
+  },
+  {
+   "appid": 1866300,
+   "name": "Dawn Apart",
+   "tags": [
+    "Colony Sim",
+    "Base Building",
+    "Automation",
+    "Strategy",
+    "Crafting",
+    "Voxel",
+    "Space",
+    "Simulation",
+    "Resource Management",
+    "Physics"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-11-18",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1866300/9569bf5c864c4cefe1ab4461eff461b89d042a30/header.jpg?t=1795980608",
+   "first_review": "2025-07-14",
+   "status": "ranked",
+   "total_reviews": 293,
+   "review_score_desc": "Mixed",
+   "sample": 293,
+   "avg": 16.8,
+   "median": 6.0,
+   "p90": 24.0,
+   "max": 1767.0,
+   "avg_at_review": 9.2,
+   "median_at_review": 4.6,
+   "median_after_review": 0.1,
+   "avg_last_2w": 0.8,
+   "active_pct": 12.3,
+   "heavy_pct": 0.7,
+   "recommended_pct": 67.6,
+   "sample_span_days": 497.3,
+   "score": 2.9,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 62
+    },
+    {
+     "label": "2-10",
+     "count": 129
+    },
+    {
+     "label": "10-25",
+     "count": 75
+    },
+    {
+     "label": "25-50",
+     "count": 15
+    },
+    {
+     "label": "50-100",
+     "count": 10
+    },
+    {
+     "label": "100-250",
+     "count": 1
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 1
+    }
+   ],
+   "players_now": 6
+  },
+  {
+   "appid": 1486940,
+   "name": "EarthX 2",
+   "tags": [
+    "Early Access",
+    "Simulation",
+    "Space Sim",
+    "Automation",
+    "Mining",
+    "Strategy",
+    "Base Building",
+    "Colony Sim",
+    "Resource Management",
+    "Real Time Tactics"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2026-10-15",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1486940/f0822a9ff9594e9ad7ae2cc218b974e9b76f07c9/header.jpg?t=1792079548",
+   "first_review": "2026-10-15",
+   "status": "ranked",
+   "total_reviews": 118,
+   "review_score_desc": "Very Positive",
+   "sample": 118,
+   "avg": 12.6,
+   "median": 9.3,
+   "p90": 26.0,
+   "max": 111.5,
+   "avg_at_review": 9.0,
+   "median_at_review": 5.8,
+   "median_after_review": 1.1,
+   "avg_last_2w": 1.4,
+   "active_pct": 32.2,
+   "heavy_pct": 0.8,
+   "recommended_pct": 85.6,
+   "sample_span_days": 43.2,
+   "score": 5.2,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 17
+    },
+    {
+     "label": "2-10",
+     "count": 47
+    },
+    {
+     "label": "10-25",
+     "count": 41
+    },
+    {
+     "label": "25-50",
+     "count": 10
+    },
+    {
+     "label": "50-100",
+     "count": 2
+    },
+    {
+     "label": "100-250",
+     "count": 1
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 2
+  },
+  {
+   "appid": 5373210,
+   "name": "Arteria",
+   "tags": [
+    "Time Management",
+    "Simulation",
+    "City Builder",
+    "Automation",
+    "Transportation",
+    "Top-Down",
+    "Singleplayer"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2026-11-13",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373210/db45aefea26b7a68339b9af56979281c37374ffc/header.jpg?t=1794996526",
+   "first_review": "2026-11-13",
+   "status": "ranked",
+   "total_reviews": 103,
+   "review_score_desc": "Mostly Positive",
+   "sample": 103,
+   "avg": 12.3,
+   "median": 6.5,
+   "p90": 21.8,
+   "max": 248.0,
+   "avg_at_review": 7.0,
+   "median_at_review": 3.0,
+   "median_after_review": 1.8,
+   "avg_last_2w": 7.9,
+   "active_pct": 73.8,
+   "heavy_pct": 1.0,
+   "recommended_pct": 71.8,
+   "sample_span_days": 17.6,
+   "score": 8.5,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 25
+    },
+    {
+     "label": "2-10",
+     "count": 44
+    },
+    {
+     "label": "10-25",
+     "count": 24
+    },
+    {
+     "label": "25-50",
+     "count": 7
+    },
+    {
+     "label": "50-100",
+     "count": 2
+    },
+    {
+     "label": "100-250",
+     "count": 1
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 20
+  },
+  {
+   "appid": 4098030,
+   "name": "Shipping Store Simulator 2037",
+   "tags": [
+    "Simulation",
+    "Management",
+    "Automation",
+    "Shop Keeper",
+    "Resource Management",
+    "Singleplayer",
+    "Job Simulator",
+    "Economy",
+    "Robots",
+    "Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-10-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/5779065f314165697c01a5382faee517b39e1436/header.jpg?t=1795689799",
+   "first_review": "2026-10-14",
+   "status": "ranked",
+   "total_reviews": 1052,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 12.2,
+   "median": 10.7,
+   "p90": 19.5,
+   "max": 56.9,
+   "avg_at_review": 10.9,
+   "median_at_review": 9.8,
+   "median_after_review": 0.0,
+   "avg_last_2w": 1.0,
+   "active_pct": 22.6,
+   "heavy_pct": 0.0,
+   "recommended_pct": 93.8,
+   "sample_span_days": 39.4,
+   "score": 0.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 8
+    },
+    {
+     "label": "2-10",
+     "count": 214
+    },
+    {
+     "label": "10-25",
+     "count": 255
+    },
+    {
+     "label": "25-50",
+     "count": 21
+    },
+    {
+     "label": "50-100",
+     "count": 2
+    },
+    {
+     "label": "100-250",
+     "count": 0
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 31
+  },
+  {
+   "appid": 5458210,
+   "name": "How They Built the Pyramids",
+   "tags": [
+    "Online Co-Op",
+    "Building",
+    "Automation",
+    "Simulation",
+    "Base Building",
+    "Funny",
+    "Co-op",
+    "Multiplayer",
+    "Resource Management",
+    "Casual"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-11-13",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/e8525d1cf30149534fbc6b2ee780a2dddc2f328b/header.jpg?t=1794589252",
+   "first_review": "2026-11-13",
+   "status": "ranked",
+   "total_reviews": 1592,
+   "review_score_desc": "Overwhelmingly Positive",
+   "sample": 500,
+   "avg": 12.1,
+   "median": 8.5,
+   "p90": 24.6,
+   "max": 101.3,
+   "avg_at_review": 10.7,
+   "median_at_review": 6.9,
+   "median_after_review": 0.0,
+   "avg_last_2w": 11.2,
+   "active_pct": 98.6,
+   "heavy_pct": 0.2,
+   "recommended_pct": 97.8,
+   "sample_span_days": 5.6,
+   "score": 4.4,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 9
+    },
+    {
+     "label": "2-10",
+     "count": 277
+    },
+    {
+     "label": "10-25",
+     "count": 165
+    },
+    {
+     "label": "25-50",
+     "count": 42
+    },
+    {
+     "label": "50-100",
+     "count": 6
+    },
+    {
+     "label": "100-250",
+     "count": 1
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 1701
+  },
+  {
+   "appid": 1577620,
+   "name": "The Signal State",
+   "tags": [
+    "Puzzle",
+    "Logic",
+    "Simulation",
+    "Automation",
+    "Programming",
+    "Indie",
+    "Sandbox",
+    "Level Editor",
+    "Moddable",
+    "Tutorial"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2021-09-23",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1577620/header.jpg?t=1774945576",
+   "first_review": "2021-09-23",
+   "status": "ranked",
+   "total_reviews": 707,
+   "review_score_desc": "Very Positive",
+   "sample": 500,
+   "avg": 12.0,
+   "median": 8.0,
+   "p90": 23.0,
+   "max": 179.7,
+   "avg_at_review": 8.6,
+   "median_at_review": 5.3,
+   "median_after_review": 0.4,
+   "avg_last_2w": 0.0,
+   "active_pct": 1.2,
+   "heavy_pct": 0.4,
+   "recommended_pct": 83.8,
+   "sample_span_days": 1798.2,
+   "score": 0.7,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 54
+    },
+    {
+     "label": "2-10",
+     "count": 256
+    },
+    {
+     "label": "10-25",
+     "count": 149
+    },
+    {
+     "label": "25-50",
+     "count": 27
+    },
+    {
+     "label": "50-100",
+     "count": 12
+    },
+    {
+     "label": "100-250",
+     "count": 2
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 3
+  },
+  {
+   "appid": 5196330,
+   "name": "IT THINKS! - Build Your Own GPU",
+   "tags": [
+    "Hardware",
+    "Logic",
+    "Artificial Intelligence",
+    "Automation",
+    "Building",
+    "Simulation",
+    "Base Building",
+    "Programming",
+    "Strategy",
+    "Science"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2026-11-19",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5196330/792d0e1bcce8bc8a03f6419bfaf00f388ff83b08/header.jpg?t=1795166083",
+   "first_review": "2026-11-19",
+   "status": "ranked",
+   "total_reviews": 126,
+   "review_score_desc": "Very Positive",
+   "sample": 126,
+   "avg": 10.7,
+   "median": 7.2,
+   "p90": 27.5,
+   "max": 65.8,
+   "avg_at_review": 6.1,
+   "median_at_review": 3.9,
+   "median_after_review": 0.8,
+   "avg_last_2w": 10.7,
+   "active_pct": 100.0,
+   "heavy_pct": 0.0,
+   "recommended_pct": 80.2,
+   "sample_span_days": 11.4,
+   "score": 0.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 27
+    },
+    {
+     "label": "2-10",
+     "count": 56
+    },
+    {
+     "label": "10-25",
+     "count": 27
+    },
+    {
+     "label": "25-50",
+     "count": 13
+    },
+    {
+     "label": "50-100",
+     "count": 3
+    },
+    {
+     "label": "100-250",
+     "count": 0
+    },
+    {
+     "label": "250-500",
+     "count": 0
+    },
+    {
+     "label": "500-1000",
+     "count": 0
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 49
+  }
+ ],
+ "excluded": [
+  {
+   "appid": 5335510,
+   "name": "Moon Sweepers",
+   "tags": [
+    "Automation",
+    "Co-op",
+    "Incremental",
+    "Artificial Intelligence",
+    "Indie",
+    "Job Simulator",
+    "Simulation",
+    "Base Building",
+    "Cleaning",
+    "Multiplayer"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 5472080,
+   "name": "SHRED A BILLION",
+   "tags": [
+    "Casual",
+    "Incremental",
+    "Idler",
+    "Co-op",
+    "First-Person",
+    "Indie",
+    "Simulation",
+    "Online Co-Op",
+    "Automation",
+    "Relaxing"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 3164500,
+   "name": "Schedule I",
+   "tags": [
+    "Simulation",
+    "Crime",
+    "Co-op",
+    "Management",
+    "Multiplayer",
+    "Open World",
+    "First-Person",
+    "Crafting",
+    "Automation",
+    "Base Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1623730,
+   "name": "Palworld",
+   "tags": [
+    "Open World",
+    "Survival",
+    "Creature Collector",
+    "Multiplayer",
+    "Open World Survival Craft",
+    "Online Co-Op",
+    "Crafting",
+    "Indie",
+    "Co-op",
+    "Adventure"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5266240,
+   "name": "Potato Please",
+   "tags": [
+    "Simulation",
+    "Incremental",
+    "Casual",
+    "First-Person",
+    "Relaxing",
+    "Job Simulator",
+    "Physics",
+    "Cold War",
+    "3D",
+    "Dark Humor"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2104890,
+   "name": "RoadCraft",
+   "tags": [
+    "Simulation",
+    "Building",
+    "Driving",
+    "Physics",
+    "Online Co-Op",
+    "Adventure",
+    "Automobile Sim",
+    "Multiplayer",
+    "Automation",
+    "Nature"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1169040,
+   "name": "Necesse",
+   "tags": [
+    "Open World Survival Craft",
+    "Pixel Graphics",
+    "Multiplayer",
+    "Open World",
+    "Sandbox",
+    "Survival",
+    "Crafting",
+    "Adventure",
+    "Indie",
+    "RPG"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5160800,
+   "name": "Find The Needle",
+   "tags": [
+    "Early Access",
+    "Simulation",
+    "Incremental",
+    "Automation",
+    "Physics",
+    "Base Building",
+    "Management",
+    "Casual",
+    "Agriculture",
+    "Resource Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 5066010,
+   "name": "Here Comes the Horde",
+   "tags": [
+    "Auto Battler",
+    "Incremental",
+    "Relaxing",
+    "Tower Defense",
+    "2D",
+    "Zombies",
+    "Singleplayer",
+    "Top-Down",
+    "Dark Humor",
+    "Casual"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 529340,
+   "name": "Victoria 3",
+   "tags": [
+    "Strategy",
+    "Simulation",
+    "Grand Strategy",
+    "Economy",
+    "Political Sim",
+    "Historical",
+    "Capitalism",
+    "Diplomacy",
+    "Management",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1284190,
+   "name": "The Planet Crafter",
+   "tags": [
+    "Base Building",
+    "Open World Survival Craft",
+    "Survival",
+    "Online Co-Op",
+    "Co-op",
+    "Building",
+    "Space",
+    "Crafting",
+    "Open World",
+    "Exploration"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5258340,
+   "name": "One Million Coins",
+   "tags": [
+    "Casual",
+    "Incremental",
+    "Exploration",
+    "Action Roguelike",
+    "3D",
+    "First-Person",
+    "Automation",
+    "Cartoony",
+    "Singleplayer",
+    "Indie"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2763740,
+   "name": "Revolution Idle",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Free to Play",
+    "Casual",
+    "Simulation",
+    "Automation",
+    "Minimalist",
+    "2D",
+    "Indie",
+    "Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5569910,
+   "name": "Paint the Town",
+   "tags": [
+    "Exploration",
+    "Job Simulator",
+    "Idler",
+    "Incremental",
+    "Casual",
+    "Simulation",
+    "Automation",
+    "3D",
+    "First-Person",
+    "Cozy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 5181520,
+   "name": "Mycelarium",
+   "tags": [
+    "Incremental",
+    "Automation",
+    "Exploration",
+    "Resource Management",
+    "Relaxing",
+    "Idler",
+    "Nature",
+    "Pixel Graphics",
+    "Procedural Generation",
+    "Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 1121640,
+   "name": "The Wandering Village",
+   "tags": [
+    "City Builder",
+    "Simulation",
+    "Management",
+    "Post-apocalyptic",
+    "Colony Sim",
+    "Resource Management",
+    "Exploration",
+    "Cute",
+    "Nature",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1857080,
+   "name": "The Last Starship",
+   "tags": [
+    "Space",
+    "Simulation",
+    "Building",
+    "Strategy",
+    "Sandbox",
+    "Sci-fi",
+    "Base Building",
+    "Singleplayer",
+    "Management",
+    "Colony Sim"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1783560,
+   "name": "The Last Caretaker",
+   "tags": [
+    "Early Access",
+    "Survival",
+    "Crafting",
+    "Base Building",
+    "Open World",
+    "Automation",
+    "Sandbox",
+    "Singleplayer",
+    "First-Person",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 361420,
+   "name": "ASTRONEER",
+   "tags": [
+    "Multiplayer",
+    "Open World Survival Craft",
+    "Open World",
+    "Space",
+    "Survival",
+    "Exploration",
+    "Base Building",
+    "Co-op",
+    "Sandbox",
+    "Adventure"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4358690,
+   "name": "Graveyard Keeper 2",
+   "tags": [
+    "Sandbox",
+    "Building",
+    "Medieval",
+    "Crafting",
+    "Pixel Graphics",
+    "Capitalism",
+    "Automation",
+    "Agriculture",
+    "Casual",
+    "2.5D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5073430,
+   "name": "Worm Capitalist",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Automation",
+    "Management",
+    "Casual",
+    "Capitalism",
+    "Simulation",
+    "Pixel Graphics",
+    "Economy",
+    "Funny"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5088440,
+   "name": "Rip It! Card Collector",
+   "tags": [
+    "Incremental",
+    "Collectathon",
+    "Simulation",
+    "Organizing",
+    "Relaxing",
+    "Job Simulator",
+    "Indie",
+    "3D",
+    "Atmospheric",
+    "Casual"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 3861740,
+   "name": "A Thousand Cloys",
+   "tags": [
+    "Incremental",
+    "Exploration",
+    "Simulation",
+    "Resource Management",
+    "Automation",
+    "Idler",
+    "Colony Sim",
+    "Casual",
+    "Funny",
+    "Minimalist"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 293760,
+   "name": "Automation - The Car Company Tycoon Game",
+   "tags": [
+    "Simulation",
+    "Management",
+    "Building",
+    "Automobile Sim",
+    "Sandbox",
+    "Realistic",
+    "Crafting",
+    "Strategy",
+    "Early Access",
+    "Moddable"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5455960,
+   "name": "Round and Round Inc.",
+   "tags": [
+    "Simulation",
+    "Casual",
+    "Incremental",
+    "Idler",
+    "Minimalist",
+    "Isometric",
+    "Stylized",
+    "Relaxing",
+    "Comedy",
+    "Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 2295060,
+   "name": "Beyond These Stars",
+   "tags": [
+    "Strategy",
+    "Simulation",
+    "City Builder",
+    "Base Building",
+    "Colony Sim",
+    "Building",
+    "Management",
+    "Sandbox",
+    "Resource Management",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4984870,
+   "name": "Selkie's Salvage&Co.",
+   "tags": [
+    "Incremental",
+    "Physics",
+    "3D",
+    "Sandbox",
+    "Atmospheric",
+    "Singleplayer",
+    "Casual",
+    "Management",
+    "First-Person",
+    "Post-apocalyptic"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 1805110,
+   "name": "Solarpunk™",
+   "tags": [
+    "Open World Survival Craft",
+    "Co-op",
+    "Base Building",
+    "Crafting",
+    "Building",
+    "Online Co-Op",
+    "Multiplayer",
+    "Sandbox",
+    "Open World",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4526450,
+   "name": "Incremental RTS",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Auto Battler",
+    "RTS",
+    "Real Time Tactics",
+    "Automation",
+    "Strategy",
+    "Resource Management",
+    "PvE",
+    "Hand-drawn"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler",
+    "RTS"
+   ],
+   "status": "excluded: Incremental, Idler, RTS in top 5 tags"
+  },
+  {
+   "appid": 2060160,
+   "name": "The Farmer Was Replaced",
+   "tags": [
+    "Programming",
+    "Automation",
+    "Education",
+    "Idler",
+    "Puzzle",
+    "Logic",
+    "Text-Based",
+    "Farming Sim",
+    "Minimalist",
+    "Resource Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 4026250,
+   "name": "Project P.I.T.T.",
+   "tags": [
+    "Physics",
+    "Incremental",
+    "Sandbox",
+    "Automation",
+    "Capitalism",
+    "First-Person",
+    "3D",
+    "Dark Comedy",
+    "Casual",
+    "Simulation"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4178790,
+   "name": "Clicky Islands",
+   "tags": [
+    "Incremental",
+    "Casual",
+    "City Builder",
+    "Base Building",
+    "Strategy",
+    "Resource Management",
+    "Automation",
+    "Relaxing"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4731620,
+   "name": "Fortune Mill",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Automation",
+    "Pixel Graphics",
+    "Economy",
+    "Simulation",
+    "Resource Management",
+    "Gambling",
+    "Casual",
+    "Loot"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 821250,
+   "name": "Flotsam",
+   "tags": [
+    "Base Building",
+    "Colony Sim",
+    "City Builder",
+    "Sandbox",
+    "Resource Management",
+    "Automation",
+    "Survival",
+    "Open World",
+    "Farming Sim",
+    "Real-Time with Pause"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5504190,
+   "name": "Zero Mass",
+   "tags": [
+    "Mining",
+    "Destruction",
+    "Incremental",
+    "Simulation",
+    "Space Sim",
+    "Resource Management",
+    "Space",
+    "Action",
+    "Sandbox",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2646460,
+   "name": "Soulmask",
+   "tags": [
+    "Open World Survival Craft",
+    "Survival",
+    "Base Building",
+    "Open World",
+    "Crafting",
+    "PvE",
+    "PvP",
+    "Hunting",
+    "Singleplayer",
+    "Sandbox"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3425460,
+   "name": "Console Shop Simulator",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Capitalism",
+    "Management",
+    "Economy",
+    "Time Management",
+    "Immersive Sim",
+    "Inventory Management",
+    "Education",
+    "Life Sim"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 573090,
+   "name": "Stormworks: Build and Rescue",
+   "tags": [
+    "Sandbox",
+    "Building",
+    "Open World",
+    "Base Building",
+    "Physics",
+    "Immersive Sim",
+    "Flight",
+    "Automation",
+    "Programming",
+    "Sailing"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3904850,
+   "name": "Approximately Up",
+   "tags": [
+    "Sandbox",
+    "Building",
+    "Space Sim",
+    "Physics",
+    "Simulation",
+    "Automation",
+    "Spaceships",
+    "Space",
+    "Flight",
+    "Exploration"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4369130,
+   "name": "Chop Chop Inc.",
+   "tags": [
+    "Job Simulator",
+    "Crafting",
+    "Comedy",
+    "Relaxing",
+    "First-Person",
+    "Exploration",
+    "Resource Management",
+    "Funny",
+    "Simulation",
+    "Atmospheric"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5364230,
+   "name": "Winky!: Find the Golden Ticket",
+   "tags": [
+    "Online Co-Op",
+    "First-Person",
+    "Funny",
+    "Automation",
+    "Incremental",
+    "Simulation",
+    "Co-op",
+    "Casual",
+    "Multiplayer",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4364730,
+   "name": "IGTAP: an Incremental Game That's Also a Platformer",
+   "tags": [
+    "Incremental",
+    "2D Platformer",
+    "Idler",
+    "Precision Platformer",
+    "Automation",
+    "Management",
+    "Economy",
+    "Exploration",
+    "Platformer",
+    "2D"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 2897580,
+   "name": "Idle Hero TD - Tower Defense RPG",
+   "tags": [
+    "Early Access",
+    "Strategy",
+    "Tower Defense",
+    "Idler",
+    "Incremental",
+    "Free to Play",
+    "Auto Battler",
+    "Time Management",
+    "Strategy RPG",
+    "Simulation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 2840470,
+   "name": "SimplePlanes 2",
+   "tags": [
+    "Early Access",
+    "Simulation",
+    "Sandbox",
+    "Open World",
+    "Building",
+    "Multiplayer",
+    "Destruction",
+    "Military",
+    "Co-op",
+    "Automobile Sim"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2471100,
+   "name": "Unnamed Space Idle",
+   "tags": [
+    "Idler",
+    "Incremental",
+    "Free to Play",
+    "Casual",
+    "Simulation",
+    "Space",
+    "Resource Management",
+    "Singleplayer",
+    "2D",
+    "Sci-fi"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 1267910,
+   "name": "Melvor Idle",
+   "tags": [
+    "Idler",
+    "RPG",
+    "Casual",
+    "Indie",
+    "Singleplayer",
+    "Adventure",
+    "2D",
+    "Mining",
+    "Automation",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 4992770,
+   "name": "Infinite Loop: Incremental",
+   "tags": [
+    "Early Access",
+    "Idler",
+    "Incremental",
+    "Text-Based",
+    "Automation",
+    "Replay Value",
+    "Choices Matter",
+    "Resource Management",
+    "Exploration",
+    "Minimalist"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 4132330,
+   "name": "Pizza House Simulator🍕",
+   "tags": [
+    "Cooking",
+    "Multiplayer",
+    "Co-op",
+    "Simulation",
+    "Online Co-Op",
+    "Life Sim",
+    "First-Person",
+    "Management",
+    "Immersive Sim",
+    "Character Customization"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2467810,
+   "name": "Orebound",
+   "tags": [
+    "Early Access",
+    "Resource Management",
+    "Dwarves",
+    "Singleplayer",
+    "Indie",
+    "First-Person",
+    "Building",
+    "Simulation",
+    "Open World",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1067360,
+   "name": "Pax Autocratica",
+   "tags": [
+    "Early Access",
+    "Base Building",
+    "Action Roguelike",
+    "Colony Sim",
+    "Crafting",
+    "Vehicular Combat",
+    "Mechs",
+    "Automation",
+    "Military",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4538080,
+   "name": "Kingdom Inc.",
+   "tags": [
+    "Automation",
+    "Incremental",
+    "Resource Management",
+    "Strategy",
+    "Simulation",
+    "Idler",
+    "Capitalism",
+    "Time Management",
+    "2D",
+    "Minimalist"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4557380,
+   "name": "Batomon Showdown",
+   "tags": [
+    "Auto Battler",
+    "Asynchronous Multiplayer",
+    "Creature Collector",
+    "Strategy",
+    "Deckbuilding",
+    "Roguelike",
+    "PvP",
+    "2D",
+    "Card Battler",
+    "Pixel Graphics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2487300,
+   "name": "Docked",
+   "tags": [
+    "Simulation",
+    "Sandbox",
+    "Physics",
+    "Realistic",
+    "Management",
+    "Automation",
+    "Singleplayer",
+    "Immersive Sim",
+    "Automobile Sim",
+    "3D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4358660,
+   "name": "Hull Rupture",
+   "tags": [
+    "Time Management",
+    "Tower Defense",
+    "Strategy",
+    "Roguelite",
+    "City Builder",
+    "RTS",
+    "Roguelike",
+    "2D",
+    "Base Building",
+    "Pixel Graphics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4224490,
+   "name": "Internet Cafe 98",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Capitalism",
+    "Economy",
+    "Management",
+    "Retro",
+    "Resource Management",
+    "Pixel Graphics",
+    "1990's",
+    "Cozy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5085740,
+   "name": "Needle In A Haystack",
+   "tags": [
+    "Hidden Object",
+    "Online Co-Op",
+    "Simulation",
+    "Funny",
+    "Casual",
+    "Incremental",
+    "Physics",
+    "Automation",
+    "Comedy",
+    "Stylized"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5193770,
+   "name": "Koishi’s Fishing Journal",
+   "tags": [
+    "Casual",
+    "Fishing",
+    "Desktop Companion",
+    "Idler",
+    "Relaxing",
+    "Automation",
+    "Incremental",
+    "Cooking",
+    "Simulation",
+    "Creature Collector"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 5185750,
+   "name": "Trafficity",
+   "tags": [
+    "Transportation",
+    "Simulation",
+    "City Builder",
+    "Building",
+    "Management",
+    "Automation",
+    "Sandbox",
+    "2D",
+    "Indie",
+    "Top-Down"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4572120,
+   "name": "Dirt Clicker",
+   "tags": [
+    "Idler",
+    "Incremental",
+    "Automation",
+    "Capitalism",
+    "Economy",
+    "Arcade",
+    "Cute",
+    "Cozy",
+    "Relaxing",
+    "Top-Down"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 2707490,
+   "name": "Tower Factory",
+   "tags": [
+    "Automation",
+    "Tower Defense",
+    "Strategy",
+    "RTS",
+    "Roguelite",
+    "Roguelike",
+    "Base Building",
+    "Resource Management",
+    "Management",
+    "Crafting"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [
+    "RTS"
+   ],
+   "status": "excluded: RTS in top 5 tags"
+  },
+  {
+   "appid": 803050,
+   "name": "Per Aspera",
+   "tags": [
+    "Online Co-Op",
+    "Real-Time",
+    "Management",
+    "Strategy",
+    "Base Building",
+    "Automation",
+    "City Builder",
+    "Colony Sim",
+    "Moddable",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1975520,
+   "name": "Astronomics",
+   "tags": [
+    "Space",
+    "Procedural Generation",
+    "Exploration",
+    "Top-Down",
+    "Physics",
+    "Time Management",
+    "3D",
+    "Sci-fi",
+    "Sandbox",
+    "Collectathon"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4574820,
+   "name": "Rejected Draft",
+   "tags": [
+    "RPG",
+    "Incremental",
+    "Idler",
+    "Roguelite",
+    "Resource Management",
+    "Automation",
+    "Nonlinear",
+    "Hand-drawn",
+    "Simulation",
+    "Auto Battler"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 2938460,
+   "name": "Police Chief Simulator",
+   "tags": [
+    "Simulation",
+    "First-Person",
+    "Management",
+    "Life Sim",
+    "Immersive Sim",
+    "Sandbox",
+    "Automation",
+    "Political Sim",
+    "Investigation",
+    "Detective"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4364930,
+   "name": "Birb",
+   "tags": [
+    "Incremental",
+    "Casual",
+    "Idler",
+    "Arcade",
+    "2D",
+    "Relaxing",
+    "Dark Fantasy",
+    "Management",
+    "Lovecraftian",
+    "Indie"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 2706020,
+   "name": "ALL WILL FALL",
+   "tags": [
+    "Colony Sim",
+    "Base Building",
+    "Post-apocalyptic",
+    "Simulation",
+    "Open World Survival Craft",
+    "City Builder",
+    "Replay Value",
+    "Sandbox",
+    "Strategy",
+    "Physics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 346900,
+   "name": "AdVenture Capitalist",
+   "tags": [
+    "Idler",
+    "Incremental",
+    "Automation",
+    "Capitalism",
+    "Economy",
+    "Management",
+    "Tutorial",
+    "Space",
+    "Character Customization",
+    "Strategy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 3659410,
+   "name": "Your Big, Cute Monster Farm",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Strategy",
+    "Farming Sim",
+    "Idler",
+    "Creature Collector",
+    "Pixel Graphics",
+    "2D",
+    "Agriculture",
+    "Relaxing"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 4729050,
+   "name": "Vibe Train",
+   "tags": [
+    "Idler",
+    "Desktop Companion",
+    "Relaxing",
+    "Trains",
+    "Cozy",
+    "Collectathon",
+    "Cute",
+    "Wholesome",
+    "Pixel Graphics",
+    "Casual"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 3524750,
+   "name": "Tabletop Game Shop Simulator",
+   "tags": [
+    "Simulation",
+    "Shop Keeper",
+    "Collectathon",
+    "Immersive Sim",
+    "Management",
+    "Capitalism",
+    "Job Simulator",
+    "Life Sim",
+    "First-Person",
+    "3D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2860490,
+   "name": "Warota: I Live Next to The Demon King's Castle LOL",
+   "tags": [
+    "Action RPG",
+    "City Builder",
+    "Indie",
+    "Action",
+    "Colony Sim",
+    "Crafting",
+    "Collectathon",
+    "Cute",
+    "RPG",
+    "Sandbox"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2541530,
+   "name": "AETHUS",
+   "tags": [
+    "Survival",
+    "Base Building",
+    "Story Rich",
+    "Crafting",
+    "Mining",
+    "Exploration",
+    "Narrative",
+    "Sci-fi",
+    "Building",
+    "Sandbox"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5475960,
+   "name": "Incremental Traffic",
+   "tags": [
+    "Simulation",
+    "Transportation",
+    "Incremental",
+    "Economy",
+    "Minimalist",
+    "Sandbox",
+    "Automation",
+    "Building",
+    "Capitalism",
+    "Colorful"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2753900,
+   "name": "The King is Watching",
+   "tags": [
+    "Roguelike",
+    "Base Building",
+    "Tower Defense",
+    "RTS",
+    "Dark Fantasy",
+    "Fantasy",
+    "Strategy",
+    "Resource Management",
+    "City Builder",
+    "Roguelite"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "RTS"
+   ],
+   "status": "excluded: RTS in top 5 tags"
+  },
+  {
+   "appid": 4626680,
+   "name": "STEEL GULLET",
+   "tags": [
+    "Automation",
+    "Sandbox",
+    "Building",
+    "Physics",
+    "Simulation",
+    "Management",
+    "Strategy",
+    "Top-Down",
+    "Alternate History",
+    "Lore-Rich"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-11-16",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626680/18ecf80120ebd7e2e46a9a6a5f0f5d9718b2dee2/header.jpg?t=1795374945",
+   "first_review": "2026-11-17",
+   "status": "excluded: only 41 recent reviews"
+  },
+  {
+   "appid": 4126220,
+   "name": "Crusaders Quest : Hero Town",
+   "tags": [
+    "Desktop Companion",
+    "RPG",
+    "Pixel Graphics",
+    "Idler",
+    "Cute",
+    "Fantasy",
+    "Emotional",
+    "Incremental",
+    "City Builder",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 1520340,
+   "name": "Astario",
+   "tags": [
+    "Early Access",
+    "Space",
+    "Building",
+    "Mining",
+    "Crafting",
+    "Simulation",
+    "Automation",
+    "Adventure",
+    "Exploration",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3602030,
+   "name": "Steel Artery: Train City Builder",
+   "tags": [
+    "City Builder",
+    "Colony Sim",
+    "Sandbox",
+    "Building",
+    "Economy",
+    "Trains",
+    "Management",
+    "Survival",
+    "Base Building",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4725220,
+   "name": "Slice of Fortune",
+   "tags": [
+    "Incremental",
+    "Casual",
+    "Roguelike",
+    "Idler",
+    "Relaxing",
+    "Economy",
+    "Samurai",
+    "Arcade",
+    "Hunting",
+    "Strategy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 4390080,
+   "name": "Bottled by Bears",
+   "tags": [
+    "Creature Collector",
+    "Idler",
+    "Cozy",
+    "Casual",
+    "Management",
+    "Incremental",
+    "Collectathon",
+    "Nature",
+    "Farming Sim",
+    "Hand-drawn"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 4088520,
+   "name": "MeowFactory",
+   "tags": [
+    "Simulation",
+    "Strategy",
+    "Sandbox",
+    "God Game",
+    "Colony Sim",
+    "Immersive Sim",
+    "Time Management",
+    "Cute",
+    "3D",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4736470,
+   "name": "Dead Sector",
+   "tags": [
+    "Management",
+    "Automation",
+    "Simulation",
+    "Base Building",
+    "Strategy",
+    "Resource Management",
+    "Building",
+    "Hardware",
+    "Programming",
+    "Logic"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-11-03",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4736470/b225922ac905c6ef335b320013daed27975bd655/header.jpg?t=1793732275",
+   "first_review": "2026-11-03",
+   "status": "excluded: only 93 recent reviews"
+  },
+  {
+   "appid": 1898300,
+   "name": "ASKA",
+   "tags": [
+    "Early Access",
+    "Colony Sim",
+    "Survival",
+    "Open World Survival Craft",
+    "Multiplayer",
+    "Base Building",
+    "Vikings",
+    "Sandbox",
+    "Online Co-Op",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2666510,
+   "name": "Rusty's Retirement",
+   "tags": [
+    "Idler",
+    "Farming Sim",
+    "Desktop Companion",
+    "Automation",
+    "Management",
+    "Simulation",
+    "Relaxing",
+    "Farming",
+    "Building",
+    "Nature"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 870200,
+   "name": "Juno: New Origins",
+   "tags": [
+    "Building",
+    "Science",
+    "Space Sim",
+    "Programming",
+    "Flight",
+    "Education",
+    "Base Building",
+    "Realistic",
+    "Sandbox",
+    "Physics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5570100,
+   "name": "Deep Shaft",
+   "tags": [
+    "Mining",
+    "Exploration",
+    "Job Simulator",
+    "Sandbox",
+    "Automation",
+    "Co-op",
+    "Building",
+    "Driving",
+    "Simulation",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2026-11-26",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570100/c9e348c648460ea9a6c6f709339169b6010958c4/header.jpg?t=1795949925",
+   "first_review": "2026-11-26",
+   "status": "excluded: only 19 recent reviews"
+  },
+  {
+   "appid": 4140700,
+   "name": "Cash is King! Business Simulator",
+   "tags": [
+    "Simulation",
+    "Singleplayer",
+    "Management",
+    "Life Sim",
+    "Shop Keeper",
+    "Casual",
+    "Capitalism",
+    "Economy",
+    "First-Person",
+    "Funny"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2195120,
+   "name": "Go-Go Town!",
+   "tags": [
+    "Simulation",
+    "City Builder",
+    "Decorating",
+    "Life Sim",
+    "Building",
+    "Management",
+    "Sandbox",
+    "Funny",
+    "Fishing",
+    "Indie"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3618390,
+   "name": "Gamblers Table",
+   "tags": [
+    "Incremental",
+    "Automation",
+    "Minimalist",
+    "Management",
+    "Gambling",
+    "Cute",
+    "Capitalism",
+    "Economy",
+    "Idler",
+    "Casual"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 5062420,
+   "name": "Iris's Idle Log",
+   "tags": [
+    "RPG",
+    "Idler",
+    "Incremental",
+    "Automation",
+    "Casual",
+    "Pixel Graphics",
+    "Resource Management",
+    "Relaxing",
+    "Crafting",
+    "Inventory Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 4654120,
+   "name": "Graveyard Orbit",
+   "tags": [
+    "Mining",
+    "Incremental",
+    "Space",
+    "Casual",
+    "Arcade",
+    "Top-Down",
+    "Idler",
+    "Singleplayer",
+    "2D",
+    "Top-Down Shooter"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 1127400,
+   "name": "Mindustry",
+   "tags": [
+    "Automation",
+    "Base Building",
+    "Tower Defense",
+    "Resource Management",
+    "RTS",
+    "Strategy",
+    "Building",
+    "Sandbox",
+    "Multiplayer",
+    "Co-op"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [
+    "RTS"
+   ],
+   "status": "excluded: RTS in top 5 tags"
+  },
+  {
+   "appid": 4614210,
+   "name": "Crack the Pack",
+   "tags": [
+    "Action",
+    "Casual",
+    "Simulation",
+    "Arcade",
+    "Incremental",
+    "Card Game",
+    "Collectathon",
+    "Idler",
+    "2D",
+    "Pixel Graphics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 378760,
+   "name": "Pixel Starships",
+   "tags": [
+    "Post-apocalyptic",
+    "Sci-fi",
+    "Space Sim",
+    "Space",
+    "Pixel Graphics",
+    "Strategy",
+    "Automation",
+    "Base Building",
+    "Massively Multiplayer",
+    "2D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3576870,
+   "name": "Blossom: The Seed of Life",
+   "tags": [
+    "Open World Survival Craft",
+    "Co-op",
+    "Mars",
+    "Base Building",
+    "Exploration",
+    "Robots",
+    "Sandbox",
+    "Space Sim",
+    "Building",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 406350,
+   "name": "KartKraft™",
+   "tags": [
+    "Racing",
+    "Immersive Sim",
+    "Sports",
+    "Driving",
+    "Physics",
+    "PvP",
+    "Game Development",
+    "PvE",
+    "Automobile Sim",
+    "Arcade"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2353250,
+   "name": "Astrometica",
+   "tags": [
+    "Space Sim",
+    "Survival",
+    "Open World",
+    "First-Person",
+    "Adventure",
+    "Crafting",
+    "Space",
+    "Automation",
+    "Base Building",
+    "Sci-fi"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5491940,
+   "name": "Project Hole",
+   "tags": [
+    "Mining",
+    "Simulation",
+    "Cozy",
+    "Online Co-Op",
+    "Building",
+    "Casual",
+    "Relaxing",
+    "First-Person",
+    "Exploration",
+    "Sandbox"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4039140,
+   "name": "Subway Builder",
+   "tags": [
+    "Strategy",
+    "Simulation",
+    "City Builder",
+    "Building",
+    "Management",
+    "Resource Management",
+    "Singleplayer",
+    "Sandbox",
+    "Immersive Sim",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4243990,
+   "name": "Path of Idle: Old Gods Rising",
+   "tags": [
+    "RPG",
+    "Idler",
+    "Strategy",
+    "Adventure",
+    "Casual",
+    "Loot",
+    "Indie",
+    "Party-Based RPG",
+    "Dark Fantasy",
+    "Auto Battler"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 3276050,
+   "name": "SpaceCraft",
+   "tags": [
+    "Early Access",
+    "Space",
+    "Sci-fi",
+    "Open World",
+    "Massively Multiplayer",
+    "Multiplayer",
+    "Sandbox",
+    "Exploration",
+    "Adventure",
+    "Simulation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 688060,
+   "name": "Odd Realm",
+   "tags": [
+    "Colony Sim",
+    "Base Building",
+    "Simulation",
+    "Management",
+    "Resource Management",
+    "Strategy",
+    "Sandbox",
+    "Survival",
+    "Procedural Generation",
+    "Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3555210,
+   "name": "Beekeeper Simulator",
+   "tags": [
+    "Early Access",
+    "Colony Sim",
+    "Sandbox",
+    "Building",
+    "Management",
+    "Nature",
+    "Automation",
+    "Physics",
+    "3D",
+    "Cute"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2836460,
+   "name": "Cozy Marbles",
+   "tags": [
+    "Sandbox",
+    "Building",
+    "Decorating",
+    "Organizing",
+    "Design & Illustration",
+    "Automation",
+    "Racing",
+    "Relaxing",
+    "Cozy",
+    "Cute"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2802710,
+   "name": "Quantum Odyssey",
+   "tags": [
+    "Early Access",
+    "Hardware",
+    "Programming",
+    "Logic",
+    "Puzzle",
+    "Simulation",
+    "Education",
+    "Difficult",
+    "Science",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5132310,
+   "name": "High Voltage",
+   "tags": [
+    "Simulation",
+    "Incremental",
+    "Resource Management",
+    "Building",
+    "First-Person",
+    "Casual",
+    "Sandbox",
+    "Automation",
+    "Crafting",
+    "Relaxing"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 1839060,
+   "name": "Polylithic",
+   "tags": [
+    "Survival",
+    "Open World",
+    "Base Building",
+    "Crafting",
+    "Exploration",
+    "Third Person",
+    "Adventure",
+    "Sandbox",
+    "Colony Sim",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4557490,
+   "name": "DarkStone Restoration",
+   "tags": [
+    "Early Access",
+    "RPG",
+    "Action RPG",
+    "Dungeon Crawler",
+    "Hack and Slash",
+    "CRPG",
+    "3D",
+    "1990's",
+    "Procedural Generation",
+    "Singleplayer"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4634560,
+   "name": "Carpet Cleaning Simulator",
+   "tags": [
+    "Simulation",
+    "Incremental",
+    "Indie",
+    "Immersive Sim",
+    "Realistic",
+    "3D",
+    "Point & Click",
+    "First-Person",
+    "Atmospheric",
+    "Singleplayer"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4362170,
+   "name": "Feed The Forest",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Economy",
+    "Resource Management",
+    "Relaxing",
+    "Automation",
+    "Base Building",
+    "Strategy",
+    "Capitalism",
+    "Simulation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 3469750,
+   "name": "Military Incremental Complex",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Simulation",
+    "Automation",
+    "Capitalism",
+    "Economy",
+    "Management",
+    "Military",
+    "1990's",
+    "Resource Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 2795090,
+   "name": "MR FARMBOY",
+   "tags": [
+    "Farming Sim",
+    "Automation",
+    "Colony Sim",
+    "Resource Management",
+    "Incremental",
+    "Agriculture",
+    "2D",
+    "Pixel Graphics",
+    "Farming",
+    "Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2206140,
+   "name": "GeoDepths",
+   "tags": [
+    "Resource Management",
+    "Mining",
+    "Base Building",
+    "Exploration",
+    "Farming",
+    "Automation",
+    "Crafting",
+    "Sci-fi",
+    "Indie",
+    "Strategy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4353350,
+   "name": "Meeple Incremental",
+   "tags": [
+    "Casual",
+    "Incremental",
+    "Idler",
+    "Arcade",
+    "Relaxing",
+    "Colorful",
+    "Pixel Graphics",
+    "Automation",
+    "Indie",
+    "Simulation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5345040,
+   "name": "Stick A Fork",
+   "tags": [
+    "Incremental",
+    "Destruction",
+    "Physics",
+    "Cute",
+    "Relaxing",
+    "Short",
+    "Pixel Graphics",
+    "Colorful",
+    "Funny",
+    "Casual"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 5001770,
+   "name": "Farmstead Market Simulator",
+   "tags": [
+    "Farming Sim",
+    "Shop Keeper",
+    "Management",
+    "Crafting",
+    "First-Person",
+    "Simulation",
+    "Casual",
+    "Life Sim",
+    "Agriculture",
+    "Economy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1690710,
+   "name": "Incremental Epic Hero 2",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Auto Battler",
+    "Automation",
+    "Hack and Slash",
+    "RPG",
+    "Roguelike",
+    "JRPG",
+    "Cute",
+    "Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 4374670,
+   "name": "Timberworks",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Incremental",
+    "Adventure",
+    "Automation",
+    "Management",
+    "Arcade",
+    "City Builder",
+    "Crafting",
+    "Collectathon"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 671440,
+   "name": "Rise of Industry",
+   "tags": [
+    "Management",
+    "Strategy",
+    "Economy",
+    "Simulation",
+    "City Builder",
+    "Resource Management",
+    "Indie",
+    "Base Building",
+    "Trading",
+    "Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4321920,
+   "name": "Topdeck Automat",
+   "tags": [
+    "Auto Battler",
+    "Strategy",
+    "Roguelike",
+    "Roguelite",
+    "Card Game",
+    "Card Battler",
+    "Deckbuilding",
+    "Combat",
+    "Singleplayer",
+    "PvE"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5165580,
+   "name": "Automotive Tycoon",
+   "tags": [
+    "Simulation",
+    "Strategy",
+    "Turn-Based Strategy",
+    "Turn-Based Tactics",
+    "2D",
+    "Economy",
+    "Historical",
+    "Management",
+    "Organizing",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Turn-Based Strategy"
+   ],
+   "status": "excluded: Turn-Based Strategy in top 5 tags"
+  },
+  {
+   "appid": 3578070,
+   "name": "Shake it Co!",
+   "tags": [
+    "Incremental",
+    "Farming Sim",
+    "2D",
+    "Co-op",
+    "Resource Management",
+    "Casual",
+    "Pixel Graphics",
+    "Cute",
+    "Relaxing",
+    "Colorful"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2103530,
+   "name": "Idle Clans",
+   "tags": [
+    "Massively Multiplayer",
+    "Idler",
+    "RPG",
+    "MMORPG",
+    "Incremental",
+    "Casual",
+    "Multiplayer",
+    "Free to Play",
+    "Crafting",
+    "Indie"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 4324480,
+   "name": "Dirty Business",
+   "tags": [
+    "Simulation",
+    "Management",
+    "Co-op",
+    "Crime",
+    "Crafting",
+    "Multiplayer",
+    "Base Building",
+    "Realistic",
+    "Automation",
+    "Action"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3433610,
+   "name": "Terrafactor",
+   "tags": [
+    "Automation",
+    "Simulation",
+    "Crafting",
+    "Resource Management",
+    "Open World",
+    "Sandbox",
+    "Survival",
+    "Building",
+    "2D",
+    "Base Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 1,
+   "banned": [],
+   "release_date": "2026-04-26",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3433610/785f782295a000ef7165b1938d9f3b1138297770/header.jpg?t=1793449082",
+   "first_review": "2026-04-27",
+   "status": "excluded: only 98 recent reviews"
+  },
+  {
+   "appid": 2942780,
+   "name": "Bloobs Adventure Idle",
+   "tags": [
+    "Casual",
+    "RPG",
+    "Indie",
+    "Adventure",
+    "Idler",
+    "Incremental",
+    "Automation",
+    "Resource Management",
+    "Singleplayer",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 2020710,
+   "name": "Havendock",
+   "tags": [
+    "Singleplayer",
+    "Strategy",
+    "City Builder",
+    "Colony Sim",
+    "Sandbox",
+    "Agriculture",
+    "Automation",
+    "Building",
+    "Crafting",
+    "Base Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5430920,
+   "name": "Kingdom.py",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Strategy",
+    "Singleplayer",
+    "Programming",
+    "Automation",
+    "Education",
+    "Idler",
+    "Logic",
+    "Puzzle"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4901780,
+   "name": "Golfcremental",
+   "tags": [
+    "Casual",
+    "Incremental",
+    "Golf",
+    "Arcade",
+    "Idler",
+    "Cozy",
+    "Building",
+    "3D",
+    "Colorful",
+    "Minimalist"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 4220070,
+   "name": "Comrade, Secrets Escape!",
+   "tags": [
+    "Early Access",
+    "Tower Defense",
+    "Base Building",
+    "Incremental",
+    "Simulation",
+    "World War II",
+    "Military",
+    "War",
+    "Physics",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4683860,
+   "name": "Calmaria: Wild Growth",
+   "tags": [
+    "Base Building",
+    "Automation",
+    "Survival",
+    "Exploration",
+    "Crafting",
+    "Resource Management",
+    "City Builder",
+    "Agriculture",
+    "Sandbox",
+    "Online Co-Op"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-11-10",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4683860/904ba7504fc07d6676ae131079d4a90c7e2e820f/header.jpg?t=1794756321",
+   "first_review": "2026-11-10",
+   "status": "excluded: only 43 recent reviews"
+  },
+  {
+   "appid": 3983860,
+   "name": "Nightwater",
+   "tags": [
+    "Open World",
+    "Automation",
+    "Resource Management",
+    "Incremental",
+    "Idler",
+    "Crafting",
+    "Sandbox",
+    "Relaxing",
+    "Simulation",
+    "Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 3946110,
+   "name": "Fracture Field",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Mining",
+    "Automation",
+    "Resource Management",
+    "Casual",
+    "Relaxing",
+    "Building",
+    "Singleplayer",
+    "Management"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 4823250,
+   "name": "Incremental Pain Profit",
+   "tags": [
+    "Casual",
+    "Singleplayer",
+    "2D",
+    "Automation",
+    "Indie",
+    "Capitalism",
+    "Colorful",
+    "Simulation",
+    "Cute",
+    "Strategy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2026-11-25",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823250/1a8b5a061b0ef0b31d3b76d840e010e6c80fef11/header.jpg?t=1795695031",
+   "first_review": "2026-11-25",
+   "status": "excluded: only 24 recent reviews"
+  },
+  {
+   "appid": 574720,
+   "name": "Little Big Workshop",
+   "tags": [
+    "Simulation",
+    "Strategy",
+    "Management",
+    "Building",
+    "Resource Management",
+    "Economy",
+    "Automation",
+    "Sandbox",
+    "Singleplayer",
+    "Crafting"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4047270,
+   "name": "Orc Incremental",
+   "tags": [
+    "Idler",
+    "Auto Battler",
+    "Incremental",
+    "Dark Fantasy",
+    "RPG",
+    "Strategy",
+    "Pixel Graphics",
+    "2D",
+    "Automation",
+    "Old School"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 2272400,
+   "name": "Station to Station",
+   "tags": [
+    "Puzzle",
+    "Relaxing",
+    "Simulation",
+    "Trains",
+    "Voxel",
+    "Cozy",
+    "Nature",
+    "Wholesome",
+    "Atmospheric",
+    "Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4164900,
+   "name": "Gacha Capsule Shop Simulator - Akihabara",
+   "tags": [
+    "Simulation",
+    "Anime",
+    "Management",
+    "Economy",
+    "Collectathon",
+    "Capitalism",
+    "Casual",
+    "Life Sim",
+    "First-Person",
+    "3D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4794170,
+   "name": "Swarmslam",
+   "tags": [
+    "Incremental",
+    "Strategy",
+    "Idler",
+    "Building",
+    "Economy",
+    "Indie",
+    "Desktop Companion",
+    "Casual",
+    "Simulation",
+    "Pixel Graphics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 4511900,
+   "name": "Sandwich +1",
+   "tags": [
+    "Idler",
+    "Incremental",
+    "Cooking",
+    "Cozy",
+    "Casual",
+    "Short",
+    "Relaxing",
+    "Automation",
+    "Resource Management",
+    "Simulation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 1399720,
+   "name": "Antimatter Dimensions",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Strategy",
+    "Free to Play",
+    "Casual",
+    "Dark Comedy",
+    "Time Manipulation",
+    "Singleplayer",
+    "Indie",
+    "Space"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 4300950,
+   "name": "Around The Core",
+   "tags": [
+    "Incremental",
+    "Shoot 'Em Up",
+    "Arcade",
+    "Shooter",
+    "Space",
+    "Top-Down",
+    "Resource Management",
+    "Casual",
+    "Sci-fi",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4562150,
+   "name": "How To Grow a Black Hole",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Idler",
+    "Colorful",
+    "Realistic",
+    "Space",
+    "Sci-fi",
+    "Automation",
+    "Singleplayer",
+    "Indie"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 5047230,
+   "name": "Combustor",
+   "tags": [
+    "Simulation",
+    "Sandbox",
+    "Education",
+    "Logic",
+    "Science",
+    "Puzzle",
+    "Immersive Sim",
+    "2D",
+    "Pixel Graphics",
+    "Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4243240,
+   "name": "Corefall: Idle Dungeon RPG",
+   "tags": [
+    "RPG",
+    "Hack and Slash",
+    "Adventure",
+    "Singleplayer",
+    "Loot",
+    "Strategy RPG",
+    "Idler",
+    "Dungeon Crawler",
+    "Combat",
+    "PvE"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3098060,
+   "name": "Business Simulator",
+   "tags": [
+    "Economy",
+    "Capitalism",
+    "Management",
+    "Job Simulator",
+    "Simulation",
+    "Strategy",
+    "Time Management",
+    "Immersive Sim",
+    "Life Sim",
+    "Singleplayer"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5451260,
+   "name": "Code Market",
+   "tags": [
+    "Simulation",
+    "Singleplayer",
+    "Programming",
+    "Shop Keeper",
+    "Puzzle",
+    "Job Simulator",
+    "Casual",
+    "Time Management",
+    "3D",
+    "Top-Down"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4204590,
+   "name": "Reincarnated as a Dark Lord Before Taking Over the World with Power 999999999",
+   "tags": [
+    "Strategy",
+    "Exploration",
+    "Puzzle",
+    "Time Management",
+    "Difficult",
+    "Simulation",
+    "RPG",
+    "Automation",
+    "Management",
+    "Text-Based"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3735490,
+   "name": "Mistpaw Ravine",
+   "tags": [
+    "City Builder",
+    "Cozy",
+    "Relaxing",
+    "Building",
+    "Management",
+    "Cute",
+    "Strategy",
+    "Simulation",
+    "Colony Sim",
+    "Farming Sim"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5196980,
+   "name": "ArkSeed Terraformery",
+   "tags": [
+    "Simulation",
+    "Sandbox",
+    "Exploration",
+    "2D",
+    "Pixel Graphics",
+    "Automation",
+    "Building",
+    "Crafting",
+    "Early Access",
+    "Base Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3436030,
+   "name": "IDLE BOSS RUSH",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Building",
+    "Strategy",
+    "Base Building",
+    "Casual",
+    "RPG",
+    "Resource Management",
+    "Economy",
+    "Boss Rush"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5330680,
+   "name": "Crypto in a Haystack",
+   "tags": [
+    "Early Access",
+    "Casual",
+    "Simulation",
+    "Hidden Object",
+    "Organizing",
+    "Sandbox",
+    "Shooter",
+    "Incremental",
+    "Immersive Sim",
+    "3D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3766810,
+   "name": "Transport Tycoon Deluxe",
+   "tags": [
+    "Trains",
+    "Strategy",
+    "Time Management",
+    "City Builder",
+    "Casual",
+    "Automation",
+    "Simulation",
+    "Building",
+    "Capitalism",
+    "Economy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 362620,
+   "name": "Software Inc.",
+   "tags": [
+    "Early Access",
+    "Management",
+    "Economy",
+    "Simulation",
+    "Capitalism",
+    "Building",
+    "Sandbox",
+    "Game Development",
+    "Indie",
+    "Moddable"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5409200,
+   "name": "PAYDIRT: Gold Mining Tycoon",
+   "tags": [
+    "Mining",
+    "Management",
+    "Resource Management",
+    "Strategy",
+    "Building",
+    "Economy",
+    "Simulation",
+    "Sandbox",
+    "Automation",
+    "Nature"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3114410,
+   "name": "Skill Legends Royale",
+   "tags": [
+    "Auto Battler",
+    "Strategy",
+    "PvP",
+    "Card Battler",
+    "Turn-Based Tactics",
+    "Roguelike",
+    "Massively Multiplayer",
+    "Card Game",
+    "2D",
+    "Casual"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4179990,
+   "name": "Agromatic",
+   "tags": [
+    "Simulation",
+    "Strategy",
+    "Colony Sim",
+    "Automation",
+    "Management",
+    "Resource Management",
+    "Sandbox",
+    "Farming Sim",
+    "Capitalism",
+    "Base Building"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [],
+   "release_date": "2026-11-10",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179990/6ffc27a2ff04b5b80ae020dc8bfc8b31d0761a31/header.jpg?t=1794567930",
+   "first_review": "2026-11-11",
+   "status": "excluded: only 53 recent reviews"
+  },
+  {
+   "appid": 2422090,
+   "name": "Treasure Chest Clicker",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Casual",
+    "Collectathon",
+    "2D",
+    "Puzzle",
+    "Physics",
+    "Colorful",
+    "Point & Click",
+    "Cartoon"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 3829620,
+   "name": "Execute",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "1990's",
+    "Dystopian",
+    "Automation",
+    "God Game",
+    "Outbreak Sim",
+    "Strategy",
+    "Horror",
+    "Crafting"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5314720,
+   "name": "101 Circuits",
+   "tags": [
+    "Puzzle",
+    "Science",
+    "Physics",
+    "Education",
+    "Hobby Sim",
+    "Strategy",
+    "Programming",
+    "Crafting",
+    "Hacking",
+    "Singleplayer"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4790660,
+   "name": "Moose Builders",
+   "tags": [
+    "Base Building",
+    "Automation",
+    "Open World Survival Craft",
+    "Strategy",
+    "Multiplayer",
+    "Survival",
+    "Simulation",
+    "Crafting",
+    "Adventure",
+    "Co-op"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2026-11-23",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4790660/4c9b0e79c67388d069e6e157d14549016e73abf3/header.jpg?t=1795427823",
+   "first_review": "2026-11-23",
+   "status": "excluded: only 11 recent reviews"
+  },
+  {
+   "appid": 1541370,
+   "name": "Ultimate Theater Simulator",
+   "tags": [
+    "Simulation",
+    "Life Sim",
+    "Sandbox",
+    "Time Management",
+    "3D",
+    "First-Person",
+    "Stylized",
+    "Automation",
+    "Building",
+    "Economy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2928520,
+   "name": "Recycling Center Simulator",
+   "tags": [
+    "Simulation",
+    "First-Person",
+    "Management",
+    "Life Sim",
+    "Time Management",
+    "Automation",
+    "Immersive Sim",
+    "Economy",
+    "Sandbox",
+    "Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5322590,
+   "name": "Railwright",
+   "tags": [
+    "Trains",
+    "Building",
+    "Sandbox",
+    "Simulation",
+    "Physics",
+    "Automobile Sim",
+    "Open World",
+    "Exploration",
+    "Driving",
+    "Strategy"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4599710,
+   "name": "IDLE_DIRECTIVE",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Exploration",
+    "Trading",
+    "Crafting",
+    "Simulation",
+    "Loot",
+    "Casual",
+    "Indie",
+    "2D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5102300,
+   "name": "STARLINERS",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Colony Sim",
+    "Automation",
+    "Building",
+    "Economy",
+    "Management",
+    "Science",
+    "Space",
+    "Crafting"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 3868320,
+   "name": "Forage Wizard",
+   "tags": [
+    "Simulation",
+    "Incremental",
+    "Casual",
+    "Crafting",
+    "Relaxing",
+    "Sandbox",
+    "Resource Management",
+    "Base Building",
+    "2D",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 2362580,
+   "name": "Typhon: Bot vs Bot",
+   "tags": [
+    "Early Access",
+    "Education",
+    "Sandbox",
+    "Artificial Intelligence",
+    "Automation",
+    "Mechs",
+    "Mining",
+    "Programming",
+    "Robots",
+    "Science"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 5,
+   "banned": [],
+   "release_date": "2025-11-20",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362580/cf7003253c700444501131887f52e50025649f1a/header.jpg?t=1791553249",
+   "first_review": "2025-11-27",
+   "status": "excluded: only 17 recent reviews"
+  },
+  {
+   "appid": 4086760,
+   "name": "Arcane Merchant",
+   "tags": [
+    "Simulation",
+    "Management",
+    "Shop Keeper",
+    "Fantasy",
+    "Casual",
+    "Economy",
+    "Trading",
+    "Automation",
+    "Organizing",
+    "Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3163790,
+   "name": "Toy Shop Simulator",
+   "tags": [
+    "Simulation",
+    "Economy",
+    "Management",
+    "Singleplayer",
+    "Immersive Sim",
+    "Trading",
+    "Capitalism",
+    "First-Person",
+    "Life Sim",
+    "Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1739300,
+   "name": "Smack Studio",
+   "tags": [
+    "Character Customization",
+    "2D Fighter",
+    "Local Multiplayer",
+    "Sandbox",
+    "Design & Illustration",
+    "Pixel Graphics",
+    "Fighting",
+    "2.5D",
+    "Multiplayer",
+    "Level Editor"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5304530,
+   "name": "AUTOMATE DEATH",
+   "tags": [
+    "Action",
+    "Tower Defense",
+    "Idler",
+    "Incremental",
+    "2D",
+    "Military",
+    "Automation",
+    "Strategy",
+    "Simulation",
+    "Indie"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 1044980,
+   "name": "Mech Mechanic Simulator",
+   "tags": [
+    "Mechs",
+    "Crafting",
+    "Sandbox",
+    "Immersive Sim",
+    "Economy",
+    "Sci-fi",
+    "Management",
+    "Capitalism",
+    "Military",
+    "Robots"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3907790,
+   "name": "OxyRail",
+   "tags": [
+    "Early Access",
+    "Sandbox",
+    "Survival",
+    "Building",
+    "Co-op",
+    "Singleplayer",
+    "Trains",
+    "Exploration",
+    "Fishing",
+    "Base Building"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4194800,
+   "name": "Starvester",
+   "tags": [
+    "Incremental",
+    "Idler",
+    "Automation",
+    "Strategy",
+    "Resource Management",
+    "Casual",
+    "Mining",
+    "Simulation",
+    "Building",
+    "Economy"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 92800,
+   "name": "SpaceChem",
+   "tags": [
+    "Puzzle",
+    "Difficult",
+    "Programming",
+    "Indie",
+    "Logic",
+    "Singleplayer",
+    "Automation",
+    "Sci-fi",
+    "Great Soundtrack",
+    "Science"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 1698690,
+   "name": "Automation",
+   "tags": [
+    "Education",
+    "Automation",
+    "Strategy",
+    "Puzzle",
+    "Simulation",
+    "Physics",
+    "Tutorial",
+    "2D",
+    "3D",
+    "Indie"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [],
+   "release_date": "2022-01-24",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1698690/header.jpg?t=1690680906",
+   "first_review": "2022-01-24",
+   "status": "excluded: only 53 recent reviews"
+  },
+  {
+   "appid": 1674200,
+   "name": "Alaska Gold Fever",
+   "tags": [
+    "Mining",
+    "Exploration",
+    "Simulation",
+    "Western",
+    "Historical",
+    "Open World",
+    "First-Person",
+    "Crafting",
+    "Casual",
+    "3D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3780030,
+   "name": "Post Apocalypse Microbe Lab",
+   "tags": [
+    "Idler",
+    "Casual",
+    "Relaxing",
+    "Atmospheric",
+    "Incremental",
+    "Life Sim",
+    "Automation",
+    "Creature Collector",
+    "Cute",
+    "Pixel Graphics"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 4682240,
+   "name": "Monster Hatcher",
+   "tags": [
+    "Incremental",
+    "Auto Battler",
+    "Resource Management",
+    "Casual",
+    "Roguelite",
+    "Roguelike",
+    "Management",
+    "Arcade",
+    "2D",
+    "Cute"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 5040220,
+   "name": "HoloCozy",
+   "tags": [
+    "Desktop Companion",
+    "Pixel Graphics",
+    "Singleplayer",
+    "Casual",
+    "Simulation",
+    "Music",
+    "Idler",
+    "Relaxing",
+    "RPG",
+    "Incremental"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 375820,
+   "name": "Human Resource Machine",
+   "tags": [
+    "Programming",
+    "Puzzle",
+    "Indie",
+    "Casual",
+    "Education",
+    "Simulation",
+    "Singleplayer",
+    "Automation",
+    "Touch-Friendly",
+    "Logic"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 5429590,
+   "name": "Potato Factory",
+   "tags": [
+    "Simulation",
+    "Casual",
+    "Incremental",
+    "First-Person",
+    "Relaxing",
+    "Physics",
+    "Job Simulator",
+    "Dark Humor",
+    "Sandbox",
+    "3D"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4178540,
+   "name": "END US",
+   "tags": [
+    "Early Access",
+    "Tower Defense",
+    "Base Building",
+    "Survival",
+    "Post-apocalyptic",
+    "Zombies",
+    "Open World Survival Craft",
+    "Strategy",
+    "Crafting",
+    "Resource Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3726250,
+   "name": "My Little Cafe Nightmare",
+   "tags": [
+    "Shop Keeper",
+    "Job Simulator",
+    "Capitalism",
+    "Simulation",
+    "Cozy",
+    "Crafting",
+    "Economy",
+    "Management",
+    "Cooking",
+    "Cleaning"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3852250,
+   "name": "Rocky Idle",
+   "tags": [
+    "Idler",
+    "Automation",
+    "Resource Management",
+    "Inventory Management",
+    "Time Management",
+    "Farming",
+    "Mining",
+    "Relaxing",
+    "Incremental",
+    "RPG"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 2864890,
+   "name": "Magic Research 2",
+   "tags": [
+    "Auto Battler",
+    "Idler",
+    "Text-Based",
+    "Automation",
+    "RPG",
+    "Magic",
+    "Fantasy",
+    "Management",
+    "Incremental",
+    "Crafting"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 4,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 5369070,
+   "name": "Lost Luggage",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Incremental",
+    "3D",
+    "First-Person",
+    "Pixel Graphics",
+    "Stylized",
+    "Resource Management",
+    "Singleplayer",
+    "Sandbox"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 3957050,
+   "name": "Ballatory",
+   "tags": [
+    "Idler",
+    "Incremental",
+    "Automation",
+    "Casual",
+    "Indie",
+    "Bullet Heaven",
+    "Relaxing",
+    "2D",
+    "Pinball",
+    "Mining"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Idler",
+    "Incremental"
+   ],
+   "status": "excluded: Idler, Incremental in top 5 tags"
+  },
+  {
+   "appid": 3604560,
+   "name": "Figure Shop Simulator",
+   "tags": [
+    "Casual",
+    "Economy",
+    "Time Management",
+    "Immersive Sim",
+    "Simulation",
+    "Trading",
+    "Resource Management",
+    "Relaxing",
+    "Life Sim",
+    "Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 3597200,
+   "name": "Grail",
+   "tags": [
+    "Auto Battler",
+    "Deckbuilding",
+    "Strategy",
+    "Card Battler",
+    "PvP",
+    "Roguelite",
+    "Card Game",
+    "Roguelike",
+    "Fantasy",
+    "Lore-Rich"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4078110,
+   "name": "Suncraft",
+   "tags": [
+    "Simulation",
+    "Crafting",
+    "Incremental",
+    "Casual",
+    "Relaxing",
+    "Pixel Graphics",
+    "Resource Management",
+    "Cozy",
+    "Building",
+    "Adventure"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4932820,
+   "name": "Bottle Flip Inc",
+   "tags": [
+    "Casual",
+    "Strategy",
+    "Incremental",
+    "Idler",
+    "Simulation",
+    "Relaxing",
+    "Arcade",
+    "Resource Management",
+    "Indie",
+    "Automation"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  },
+  {
+   "appid": 5367590,
+   "name": "Townworks",
+   "tags": [
+    "Casual",
+    "Simulation",
+    "Strategy",
+    "City Builder",
+    "Colony Sim",
+    "Sandbox",
+    "Idler",
+    "2D",
+    "Cartoony",
+    "Colorful"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 2512930,
+   "name": "Guardians of the Sanctree",
+   "tags": [
+    "Base Building",
+    "Online Co-Op",
+    "2D",
+    "Tower Defense",
+    "Colony Sim",
+    "Sandbox",
+    "City Builder",
+    "Resource Management",
+    "Hand-drawn",
+    "Survival"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [],
+   "status": "excluded: no Automation in top 5 tags"
+  },
+  {
+   "appid": 4530230,
+   "name": "Loop One: Done",
+   "tags": [
+    "Early Access",
+    "Automation",
+    "Idler",
+    "Sandbox",
+    "Building",
+    "Crafting",
+    "VR",
+    "Management",
+    "Robots",
+    "Physics"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 2,
+   "banned": [
+    "Idler"
+   ],
+   "status": "excluded: Idler in top 5 tags"
+  },
+  {
+   "appid": 3547880,
+   "name": "FeeBay Simulator",
+   "tags": [
+    "Trading Card Game",
+    "Collectathon",
+    "Immersive Sim",
+    "Incremental",
+    "Shop Keeper",
+    "Sandbox",
+    "Automation",
+    "Capitalism",
+    "Economy",
+    "Management"
+   ],
+   "core_tag": "(hand-picked)",
+   "core_pos": null,
+   "banned": [
+    "Incremental"
+   ],
+   "status": "excluded: Incremental in top 5 tags"
+  },
+  {
+   "appid": 4536900,
+   "name": "Next Reign: Kingdom",
+   "tags": [
+    "Incremental",
+    "Resource Management",
+    "Automation",
+    "Auto Battler",
+    "Idler",
+    "Economy",
+    "Management",
+    "Tactical",
+    "Pixel Graphics",
+    "Medieval"
+   ],
+   "core_tag": "Automation",
+   "core_pos": 3,
+   "banned": [
+    "Incremental",
+    "Idler"
+   ],
+   "status": "excluded: Incremental, Idler in top 5 tags"
+  }
+ ]
+}
