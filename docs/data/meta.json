@@ -1211,7 +1211,7 @@
    "Atmospheric",
    "Transportation"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-01"
  },
  "975370": {
   "name": "Dwarf Fortress",
@@ -3881,7 +3881,7 @@
    "Casual",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-01"
  },
  "4364930": {
   "name": "Birb",
@@ -3993,7 +3993,7 @@
    "Action",
    "Exploration"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-01"
  },
  "2764460": {
   "name": "Sandustry",
@@ -4497,7 +4497,7 @@
    "Underground",
    "Casual"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-01"
  },
  "4170200": {
   "name": "Data Center",
@@ -5393,7 +5393,7 @@
    "Singleplayer",
    "First-Person"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-01"
  },
  "916440": {
   "name": "Anno 1800",
@@ -6662,7 +6662,7 @@
    "Space Sim",
    "3D"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-01"
  },
  "2237970": {
   "name": "Outpath",
@@ -7362,7 +7362,7 @@
    "Survival",
    "Post-apocalyptic"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-12-01"
  },
  "1324130": {
   "name": "Stranded: Alien Dawn",
@@ -8994,7 +8994,7 @@
    "Sandbox",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-01"
  },
  "979110": {
   "name": "Space Haven",
@@ -9778,7 +9778,7 @@
    "Singleplayer",
    "Adventure"
   ],
-  "tags_fetched": "2026-11-02"
+  "tags_fetched": "2026-12-01"
  },
  "3159330": {
   "name": "Assassin’s Creed Shadows",
@@ -13860,7 +13860,7 @@
    "Moddable",
    "Trains"
   ],
-  "tags_fetched": "2026-11-13"
+  "tags_fetched": "2026-12-01"
  },
  "4459590": {
   "name": "Slotbound",
@@ -14869,23 +14869,23 @@
   "fetched": "2026-11-16",
   "first_review": "2025-04-17",
   "steam_tags": [
-   "Early Access",
+   "Management",
    "Colony Sim",
    "Magic",
-   "Management",
    "Base Building",
-   "Fantasy",
+   "Indie",
+   "Strategy",
+   "Building",
    "Simulation",
-   "Economy",
-   "Resource Management",
-   "Education",
-   "Decorating",
    "Singleplayer",
    "3D",
-   "Stylized",
-   "Choices Matter"
+   "Fantasy",
+   "Economy",
+   "Resource Management",
+   "Decorating",
+   "Stylized"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-01"
  },
  "1696810": {
   "name": "Railroads Online",
@@ -21006,5 +21006,593 @@
    "Immersive Sim"
   ],
   "tags_fetched": "2026-11-30"
+ },
+ "768200": {
+  "name": "Smalland: Survive the Wilds",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/768200/67c3d2f6d897225f951655df0efc1b7bb33d9d08/header.jpg?t=1787165670",
+  "release_date": "2024-02-15",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2023-03-29",
+  "steam_tags": [
+   "Survival",
+   "Multiplayer",
+   "Open World Survival Craft",
+   "Base Building",
+   "Online Co-Op",
+   "Open World",
+   "Crafting",
+   "Building",
+   "Co-op",
+   "Exploration",
+   "Singleplayer",
+   "Sandbox",
+   "Adventure",
+   "RPG",
+   "Character Customization"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1857080": {
+  "name": "The Last Starship",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1857080/header.jpg?t=1794568417",
+  "release_date": "2026-02-03",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2023-02-15",
+  "steam_tags": [
+   "Space",
+   "Simulation",
+   "Building",
+   "Strategy",
+   "Sandbox",
+   "Sci-fi",
+   "Base Building",
+   "Singleplayer",
+   "Management",
+   "Colony Sim",
+   "Space Sim",
+   "Combat",
+   "Exploration",
+   "City Builder",
+   "Mining"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "5372890": {
+  "name": "Amberfall: Village Defense",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5372890/e0eb0d7f51d82772a1eb0a6d872c5955413f8bc9/header.jpg?t=1796044140",
+  "release_date": "2026-11-30",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2026-11-30",
+  "steam_tags": [
+   "Strategy",
+   "Casual",
+   "Tower Defense",
+   "Auto Battler",
+   "Idler",
+   "Incremental",
+   "Roguelike",
+   "Colony Sim",
+   "RTS",
+   "Real Time Tactics",
+   "Time Management",
+   "2D",
+   "Pixel Graphics",
+   "Dark Fantasy",
+   "Fantasy"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "858810": {
+  "name": "Dawn of Man",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858810/header.jpg?t=1762552523",
+  "release_date": "2019-03-01",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2019-03-01",
+  "steam_tags": [
+   "City Builder",
+   "Colony Sim",
+   "Survival",
+   "Strategy",
+   "Simulation",
+   "Historical",
+   "Sandbox",
+   "Singleplayer",
+   "Open World",
+   "Economy",
+   "Indie",
+   "Choices Matter",
+   "RTS",
+   "Resource Management",
+   "Destruction"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "5073430": {
+  "name": "Worm Capitalist",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073430/3063753414c72a70206439e6896829a8614dac39/header_alt_assets_1.jpg?t=1796129243",
+  "release_date": "2026-11-30",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2026-11-30",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Automation",
+   "Management",
+   "Casual",
+   "Capitalism",
+   "Simulation",
+   "Pixel Graphics",
+   "Economy",
+   "Funny",
+   "2D",
+   "Animals",
+   "Relaxing",
+   "Colorful",
+   "Cozy"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "4286550": {
+  "name": "Keep on Mining! - Worlds",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4286550/e36af42502acbb36198185e17997aaab8a67d4dd/header.jpg?t=1778249630",
+  "release_date": "2026-03-30",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2026-03-30",
+  "steam_tags": [
+   "Casual",
+   "Incremental",
+   "Relaxing",
+   "Idler",
+   "Mining",
+   "Indie",
+   "Capitalism",
+   "Collectathon",
+   "Singleplayer",
+   "Colorful",
+   "Arcade",
+   "Economy",
+   "Resource Management",
+   "2D",
+   "Strategy"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "3769130": {
+  "name": "Keep on Mining!",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/320ecc31730377d03c319b411fbf9ee95908d3c2/header.jpg?t=1795521294",
+  "release_date": "2025-07-30",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2025-07-30",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Casual",
+   "Relaxing",
+   "Mining",
+   "Indie",
+   "Singleplayer",
+   "Capitalism",
+   "Arcade",
+   "Economy",
+   "Resource Management",
+   "2D",
+   "Strategy",
+   "Collectathon",
+   "Minimalist"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "254200": {
+  "name": "FortressCraft Evolved!",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/254200/header.jpg?t=1730217000",
+  "release_date": "2015-11-09",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2013-12-10",
+  "steam_tags": [
+   "Open World Survival Craft",
+   "Automation",
+   "Sandbox",
+   "Crafting",
+   "Building",
+   "Survival",
+   "Indie",
+   "Strategy",
+   "Base Building",
+   "Adventure",
+   "Simulation",
+   "Open World",
+   "Multiplayer",
+   "Voxel",
+   "RPG"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "300570": {
+  "name": "Infinifactory",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/300570/header.jpg?t=1667071348",
+  "release_date": "2015-06-30",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2015-01-19",
+  "steam_tags": [
+   "Puzzle",
+   "Building",
+   "Automation",
+   "Indie",
+   "Programming",
+   "Sandbox",
+   "Simulation",
+   "Singleplayer",
+   "Difficult",
+   "First-Person",
+   "Sci-fi",
+   "Logic",
+   "Space",
+   "Great Soundtrack",
+   "Strategy"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "344850": {
+  "name": "Big Pharma",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/344850/header.jpg?t=1793616284",
+  "release_date": "2015-08-27",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2015-08-27",
+  "steam_tags": [
+   "Management",
+   "Simulation",
+   "Medical Sim",
+   "Strategy",
+   "Automation",
+   "Indie",
+   "Puzzle",
+   "Economy",
+   "Singleplayer",
+   "Isometric",
+   "Resource Management",
+   "Casual",
+   "Base Building",
+   "2D",
+   "Sandbox"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "574720": {
+  "name": "Little Big Workshop",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574720/4ff5560c7503df436fd54fc6c28296e2c56df826/header.jpg?t=1793707977",
+  "release_date": "2019-10-17",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2019-10-17",
+  "steam_tags": [
+   "Simulation",
+   "Strategy",
+   "Management",
+   "Building",
+   "Resource Management",
+   "Economy",
+   "Automation",
+   "Sandbox",
+   "Singleplayer",
+   "Crafting",
+   "Cute",
+   "Indie",
+   "3D",
+   "Base Building",
+   "Funny"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "591370": {
+  "name": "Production Line : Car factory simulation",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/591370/header.jpg?t=1787433272",
+  "release_date": "2019-03-07",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2017-05-18",
+  "steam_tags": [
+   "Management",
+   "Simulation",
+   "Strategy",
+   "Economy",
+   "Automation",
+   "Building",
+   "Resource Management",
+   "Sandbox",
+   "Indie",
+   "Base Building",
+   "2D",
+   "Singleplayer",
+   "Isometric",
+   "Realistic",
+   "Replay Value"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "732050": {
+  "name": "Voxel Tycoon",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/732050/header.jpg?t=1783208264",
+  "release_date": "2021-04-15",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2021-04-15",
+  "steam_tags": [
+   "Early Access",
+   "Sandbox",
+   "Automation",
+   "Building",
+   "Crafting",
+   "Economy",
+   "Management",
+   "Trains",
+   "Transportation",
+   "City Builder",
+   "Strategy",
+   "3D",
+   "Voxel",
+   "Cute",
+   "Relaxing"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "979120": {
+  "name": "Autonauts",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979120/header.jpg?t=1791470037",
+  "release_date": "2019-10-17",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2019-10-17",
+  "steam_tags": [
+   "Automation",
+   "Programming",
+   "Simulation",
+   "Indie",
+   "Casual",
+   "Base Building",
+   "Colony Sim",
+   "Crafting",
+   "Sandbox",
+   "Cute",
+   "Resource Management",
+   "Building",
+   "Farming Sim",
+   "Management",
+   "Agriculture"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1127400": {
+  "name": "Mindustry",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/98714db25e9ef5a6ea3d39cd0709a60aae41e8dd/header.jpg?t=1784823019",
+  "release_date": "2019-09-26",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2019-09-26",
+  "steam_tags": [
+   "Automation",
+   "Base Building",
+   "Tower Defense",
+   "Resource Management",
+   "RTS",
+   "Strategy",
+   "Building",
+   "Sandbox",
+   "Multiplayer",
+   "Co-op",
+   "2D",
+   "Online Co-Op",
+   "Singleplayer",
+   "PvE",
+   "Sci-fi"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1318690": {
+  "name": "shapez",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/header.jpg?t=1788789036",
+  "release_date": "2020-06-07",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2020-06-07",
+  "steam_tags": [
+   "Automation",
+   "Base Building",
+   "Resource Management",
+   "Sandbox",
+   "Crafting",
+   "Strategy",
+   "Singleplayer",
+   "Management",
+   "Building",
+   "Open World",
+   "2D",
+   "Puzzle",
+   "Casual",
+   "Moddable",
+   "Simulation"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1450900": {
+  "name": "Desynced",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1450900/917f1af87f61fdc2aa66407223bbb802b842fdcc/header.jpg?t=1789395759",
+  "release_date": "2026-03-05",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2023-08-15",
+  "steam_tags": [
+   "Strategy",
+   "Automation",
+   "Programming",
+   "Base Building",
+   "Sandbox",
+   "City Builder",
+   "Sci-fi",
+   "RTS",
+   "Simulation",
+   "Multiplayer",
+   "Survival",
+   "Building",
+   "Management",
+   "Resource Management",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1457320": {
+  "name": "Techtonica",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1457320/header.jpg?t=1734628470",
+  "release_date": "2024-11-07",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2023-07-18",
+  "steam_tags": [
+   "Automation",
+   "Simulation",
+   "Building",
+   "Base Building",
+   "Exploration",
+   "Immersive Sim",
+   "Online Co-Op",
+   "Strategy",
+   "Resource Management",
+   "Sandbox",
+   "City Builder",
+   "Crafting",
+   "Management",
+   "First-Person",
+   "Co-op"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1501610": {
+  "name": "Nova Lands",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501610/header.jpg?t=1769181148",
+  "release_date": "2023-06-22",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2023-06-22",
+  "steam_tags": [
+   "Automation",
+   "Base Building",
+   "Sandbox",
+   "Adventure",
+   "Open World Survival Craft",
+   "Pixel Graphics",
+   "Resource Management",
+   "Survival",
+   "Robots",
+   "Open World",
+   "Crafting",
+   "Strategy",
+   "Singleplayer",
+   "Building",
+   "2D"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1511460": {
+  "name": "InfraSpace",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1511460/header.jpg?t=1773847551",
+  "release_date": "2023-09-22",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2021-10-15",
+  "steam_tags": [
+   "City Builder",
+   "Automation",
+   "Transportation",
+   "Space",
+   "Resource Management",
+   "Sandbox",
+   "Building",
+   "Economy",
+   "Management",
+   "Sci-fi",
+   "Simulation",
+   "Science",
+   "Base Building",
+   "Crafting",
+   "Moddable"
+  ],
+  "tags_fetched": "2026-12-01"
+ },
+ "1817800": {
+  "name": "Oddsparks: An Automation Adventure",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817800/c505cd263cf0cb85f1e69fac24de81b196141212/header.jpg?t=1791461895",
+  "release_date": "2025-05-27",
+  "coming_soon": false,
+  "fetched": "2026-12-01",
+  "first_review": "2024-04-24",
+  "steam_tags": [
+   "Building",
+   "Singleplayer",
+   "Automation",
+   "Co-op",
+   "Procedural Generation",
+   "3D",
+   "Base Building",
+   "Open World",
+   "Resource Management",
+   "Logic",
+   "Exploration",
+   "Sandbox",
+   "Trains",
+   "RTS",
+   "City Builder"
+  ],
+  "tags_fetched": "2026-12-01"
  }
 }
