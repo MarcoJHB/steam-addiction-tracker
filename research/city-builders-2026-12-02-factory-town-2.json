@@ -1,0 +1,104 @@
+{
+ "generated_at": "2026-12-02T11:47:11+00:00",
+ "release_cutoff": "1986-12-02",
+ "reviews_per_game": 500,
+ "pool_tags": [
+  "City Builder",
+  "Colony Sim"
+ ],
+ "core_tags": [
+  "City Builder",
+  "Colony Sim"
+ ],
+ "banned_tags": [
+  "4X",
+  "Clicker",
+  "Idler",
+  "Incremental",
+  "RTS",
+  "Turn-Based Strategy"
+ ],
+ "ranked": [
+  {
+   "appid": 3312130,
+   "name": "Factory Town 2: Paradise",
+   "tags": [
+    "Early Access",
+    "Automation",
+    "City Builder",
+    "Base Building",
+    "Resource Management",
+    "Colony Sim",
+    "Management",
+    "Simulation",
+    "Building",
+    "Economy"
+   ],
+   "core_tag": "City Builder",
+   "core_pos": 3,
+   "banned": [],
+   "release_date": "2026-07-14",
+   "type": "game",
+   "coming_soon": false,
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3312130/438ab64ccf7ac95229f8c4162d1321f5d9e25eef/header.jpg?t=1793029008",
+   "first_review": "2026-07-14",
+   "status": "ranked",
+   "total_reviews": 190,
+   "review_score_desc": "Very Positive",
+   "sample": 190,
+   "avg": 72.4,
+   "median": 34.2,
+   "p90": 177.3,
+   "max": 945.9,
+   "avg_at_review": 40.1,
+   "median_at_review": 9.8,
+   "median_after_review": 10.2,
+   "avg_last_2w": 1.5,
+   "active_pct": 16.3,
+   "heavy_pct": 22.1,
+   "recommended_pct": 90.0,
+   "sample_span_days": 133.6,
+   "score": 19.0,
+   "distribution": [
+    {
+     "label": "0-2",
+     "count": 12
+    },
+    {
+     "label": "2-10",
+     "count": 34
+    },
+    {
+     "label": "10-25",
+     "count": 38
+    },
+    {
+     "label": "25-50",
+     "count": 34
+    },
+    {
+     "label": "50-100",
+     "count": 30
+    },
+    {
+     "label": "100-250",
+     "count": 33
+    },
+    {
+     "label": "250-500",
+     "count": 7
+    },
+    {
+     "label": "500-1000",
+     "count": 2
+    },
+    {
+     "label": "1000+",
+     "count": 0
+    }
+   ],
+   "players_now": 11
+  }
+ ],
+ "excluded": []
+}
