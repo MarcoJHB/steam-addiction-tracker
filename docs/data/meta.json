@@ -1351,7 +1351,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-03"
  },
  "1044720": {
   "name": "Farthest Frontier",
@@ -1479,11 +1479,11 @@
    "Survival Horror",
    "Post-apocalyptic",
    "Horror",
-   "Action",
+   "Nonlinear",
    "Psychological Horror",
    "2.5D",
    "Choices Matter",
-   "Nonlinear",
+   "Action",
    "Multiple Endings",
    "Story Rich",
    "Atmospheric",
@@ -1491,7 +1491,7 @@
    "Crafting",
    "Management"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-03"
  },
  "2763740": {
   "name": "Revolution Idle",
@@ -1939,7 +1939,7 @@
    "Atmospheric",
    "Economy"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-03"
  },
  "2213700": {
   "name": "Sintopia",
@@ -2677,7 +2677,7 @@
    "Difficult",
    "Moddable"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-03"
  },
  "568220": {
   "name": "Lobotomy Corporation | Monster Management Simulation",
@@ -5281,7 +5281,7 @@
    "Massively Multiplayer",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-03"
  },
  "1995520": {
   "name": "Pax Dei",
@@ -7278,7 +7278,7 @@
    "Character Customization",
    "Third Person"
   ],
-  "tags_fetched": "2026-10-28"
+  "tags_fetched": "2026-12-03"
  },
  "4882240": {
   "name": "A Dark Cave",
@@ -8770,7 +8770,7 @@
    "Space Sim",
    "Combat"
   ],
-  "tags_fetched": "2026-11-17"
+  "tags_fetched": "2026-12-03"
  },
  "3556750": {
   "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
@@ -9274,7 +9274,7 @@
    "Life Sim",
    "Indie"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-03"
  },
  "1351210": {
   "name": "Gord",
@@ -9720,9 +9720,9 @@
    "Mars",
    "Minimalist",
    "Crafting",
-   "Strategy"
+   "Procedural Generation"
   ],
-  "tags_fetched": "2026-11-17"
+  "tags_fetched": "2026-12-03"
  },
  "392160": {
   "name": "X4: Foundations",
@@ -11314,7 +11314,7 @@
    "2D",
    "Dungeon Crawler"
   ],
-  "tags_fetched": "2026-11-05"
+  "tags_fetched": "2026-12-03"
  },
  "4572120": {
   "name": "Dirt Clicker",
@@ -15214,7 +15214,7 @@
    "Automation",
    "Resource Management"
   ],
-  "tags_fetched": "2026-11-17"
+  "tags_fetched": "2026-12-03"
  },
  "4321920": {
   "name": "Topdeck Automat",
@@ -15771,7 +15771,7 @@
    "Multiplayer",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-03"
  },
  "4259190": {
   "name": "Kingdom Rush 6: Genesis TD",
@@ -15883,7 +15883,7 @@
    "Psychological Horror",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-03"
  },
  "4672030": {
   "name": "Malignus",
@@ -21650,5 +21650,285 @@
    "Crafting"
   ],
   "tags_fetched": "2026-12-01"
+ },
+ "1355090": {
+  "name": "RAILGRADE",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1355090/419be064f6918b504d5925f4c4811a0e9bd404a8/header_alt_assets_2.jpg?t=1795481253",
+  "release_date": "2023-10-13",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2023-10-13",
+  "steam_tags": [
+   "Trains",
+   "Strategy",
+   "Simulation",
+   "Resource Management",
+   "Automation",
+   "City Builder",
+   "Moddable",
+   "Building",
+   "Management",
+   "Economy",
+   "Real-Time",
+   "Puzzle",
+   "Sandbox",
+   "Crafting",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "4854120": {
+  "name": "Ski Lines: Trail Map",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854120/25fdf514a9cf93f391e3f5c84314b36a7a59e1a3/header.jpg?t=1796166014",
+  "release_date": "2026-12-01",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Strategy",
+   "Casual",
+   "Relaxing",
+   "Puzzle",
+   "Simulation",
+   "Roguelike",
+   "Minimalist",
+   "Skiing",
+   "Sandbox",
+   "Singleplayer",
+   "Procedural Generation",
+   "Transportation",
+   "Real Time Tactics",
+   "Sports",
+   "Abstract"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "3755200": {
+  "name": "Cannon Keep",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/347d55efdc3c110a13db113edcf51c2d6825349b/header_alt_assets_0.jpg?t=1796219930",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Early Access",
+   "Tower Defense",
+   "Roguelite",
+   "Mining",
+   "Strategy",
+   "Base Building",
+   "Combat",
+   "2D",
+   "Tactical",
+   "Auto Battler",
+   "Atmospheric",
+   "Steampunk",
+   "Post-apocalyptic",
+   "Resource Management",
+   "Action"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "5501070": {
+  "name": "Colonials",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501070/d3d906db5564fd9463edcd8696dd4f68fef74fb0/header.jpg?t=1796240126",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Strategy",
+   "Incremental",
+   "Casual",
+   "Auto Battler",
+   "2D",
+   "Minimalist",
+   "Relaxing",
+   "Roguelike",
+   "Action",
+   "Singleplayer",
+   "Arcade",
+   "Pixel Graphics",
+   "Action Roguelike",
+   "Roguelite",
+   "PvE"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "5575420": {
+  "name": "Put Out The Sun",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796260997",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Incremental",
+   "Automation",
+   "Co-op",
+   "Job Simulator",
+   "Simulation",
+   "Online Co-Op",
+   "Indie",
+   "Space",
+   "Funny",
+   "Casual",
+   "Multiplayer",
+   "First-Person",
+   "Strategy",
+   "Base Building",
+   "Physics"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "1970220": {
+  "name": "Walk Hero",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1970220/7aaf27ca458c53c62e8983dbdb5ab5df299a5936/header.jpg?t=1796234677",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Roguelite",
+   "Auto Battler",
+   "Inventory Management",
+   "Dark Fantasy",
+   "Incremental",
+   "Loot",
+   "Relaxing",
+   "Fantasy",
+   "Retro",
+   "Singleplayer",
+   "Top-Down",
+   "Pixel Graphics",
+   "Roguelike",
+   "Base Building",
+   "Bullet Heaven"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "4142520": {
+  "name": "MANIFESTO: The Capitalism Roguelike",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4142520/d7b003d043b3363de0dbcea670c1de2e697cdb88/header.jpg?t=1796233195",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Auto Battler",
+   "Roguelike",
+   "Resource Management",
+   "Incremental",
+   "Management",
+   "Capitalism",
+   "Deckbuilding",
+   "Puzzle",
+   "Economy",
+   "Turn-Based Strategy",
+   "Strategy",
+   "Pixel Graphics",
+   "Roguelite",
+   "Tactical",
+   "Simulation"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "4262480": {
+  "name": "Sneaker Store Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262480/3b21d837fc5f0093e2966c622d9d30dae8767fb2/header.jpg?t=1796233861",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Simulation",
+   "Casual",
+   "Management",
+   "Trading",
+   "First-Person",
+   "Economy",
+   "Life Sim",
+   "Shop Keeper",
+   "Immersive Sim",
+   "Realistic",
+   "Inventory Management",
+   "Resource Management",
+   "Singleplayer",
+   "Building",
+   "Capitalism"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "1209970": {
+  "name": "Blind Descent",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1209970/2a78b2ad9dbc443e4d8df15e49be792e64a01287/header.jpg?t=1796253882",
+  "release_date": "2026-12-02",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2026-12-02",
+  "steam_tags": [
+   "Multiplayer",
+   "Survival",
+   "Horror",
+   "Exploration",
+   "Space Sim",
+   "Action-Adventure",
+   "Immersive Sim",
+   "Co-op",
+   "Open World",
+   "Survival Horror",
+   "First-Person",
+   "Adventure",
+   "Story Rich",
+   "Atmospheric",
+   "RPG"
+  ],
+  "tags_fetched": "2026-12-03"
+ },
+ "1360000": {
+  "name": "The Infected",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1360000/header.jpg?t=1792761441",
+  "release_date": "2020-08-06",
+  "coming_soon": false,
+  "fetched": "2026-12-03",
+  "first_review": "2020-08-07",
+  "steam_tags": [
+   "Singleplayer",
+   "Open World Survival Craft",
+   "Base Building",
+   "Open World",
+   "Early Access",
+   "Survival",
+   "Crafting",
+   "Action",
+   "Building",
+   "Realistic",
+   "Exploration",
+   "Sandbox",
+   "Simulation",
+   "Horror",
+   "3D"
+  ],
+  "tags_fetched": "2026-12-03"
  }
 }
