@@ -809,7 +809,7 @@
    "Co-op",
    "PvP"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-04"
  },
  "1702010": {
   "name": "Sengoku Dynasty",
@@ -837,7 +837,7 @@
    "Online Co-Op",
    "First-Person"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-04"
  },
  "3274580": {
   "name": "Anno 117: Pax Romana",
@@ -1127,7 +1127,7 @@
    "Colorful",
    "Third Person"
   ],
-  "tags_fetched": "2026-11-13"
+  "tags_fetched": "2026-12-04"
  },
  "3215050": {
   "name": "Surviving Mars: Relaunched",
@@ -3483,7 +3483,7 @@
    "Survival Horror",
    "Funny"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "376210": {
   "name": "The Isle",
@@ -4637,7 +4637,7 @@
    "Cartoon",
    "Combat"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-04"
  },
  "1203620": {
   "name": "Enshrouded",
@@ -4945,7 +4945,7 @@
    "Atmospheric",
    "Aliens"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "1962700": {
   "name": "Subnautica 2",
@@ -7323,18 +7323,18 @@
    "Automation",
    "Survival",
    "Physics",
-   "Colony Sim",
    "Logic",
-   "Building",
+   "Colony Sim",
    "Sandbox",
+   "Building",
    "Crafting",
    "Resource Management",
    "Space",
    "Science",
    "Sci-fi",
-   "Mining"
+   "Management"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-12-04"
  },
  "1465470": {
   "name": "The Crust",
@@ -8172,7 +8172,7 @@
    "Simulation",
    "Atmospheric"
   ],
-  "tags_fetched": "2026-10-29"
+  "tags_fetched": "2026-12-04"
  },
  "1787960": {
   "name": "Milling machine simulator",
@@ -8742,7 +8742,7 @@
    "Building",
    "Combat"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "244850": {
   "name": "Space Engineers",
@@ -8798,7 +8798,7 @@
    "Cinematic",
    "Grand Strategy"
   ],
-  "tags_fetched": "2026-10-30"
+  "tags_fetched": "2026-12-04"
  },
  "1342330": {
   "name": "Mad Games Tycoon 2",
@@ -8882,7 +8882,7 @@
    "Tactical",
    "Class-Based"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "4693030": {
   "name": "Congratulations On Your Purchase",
@@ -9009,20 +9009,20 @@
    "Colony Sim",
    "Base Building",
    "Survival",
-   "Strategy",
    "Space",
+   "Strategy",
    "Management",
    "Simulation",
    "Sandbox",
    "Building",
-   "City Builder",
    "Sci-fi",
+   "City Builder",
    "Resource Management",
    "Space Sim",
    "Exploration",
    "Open World"
   ],
-  "tags_fetched": "2026-10-31"
+  "tags_fetched": "2026-12-04"
  },
  "3552140": {
   "name": "Retro Rewind - Video Store Simulator",
@@ -9148,8 +9148,8 @@
   "steam_tags": [
    "Building",
    "Crafting",
-   "Multiplayer",
    "Medieval",
+   "Multiplayer",
    "Survival",
    "Co-op",
    "Open World",
@@ -9162,7 +9162,7 @@
    "Management",
    "Realistic"
   ],
-  "tags_fetched": "2026-10-31"
+  "tags_fetched": "2026-12-04"
  },
  "5077930": {
   "name": "Tire Dealer Simulator",
@@ -10743,10 +10743,10 @@
    "Exploration",
    "Resource Management",
    "Relaxing",
-   "Nature",
    "Idler",
-   "Procedural Generation",
+   "Nature",
    "Pixel Graphics",
+   "Procedural Generation",
    "Management",
    "Strategy",
    "Underground",
@@ -10754,7 +10754,7 @@
    "Simulation",
    "2D"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "3393720": {
   "name": "Ramen Shop Simulator",
@@ -14941,7 +14941,7 @@
    "Strategy",
    "Text-Based"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-04"
  },
  "3354260": {
   "name": "TCG Multiplayer Card Shop Simulator",
@@ -15911,7 +15911,7 @@
    "Underground",
    "Mining"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "2795090": {
   "name": "MR FARMBOY",
@@ -16191,7 +16191,7 @@
    "Medieval",
    "Fantasy"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "1447650": {
   "name": "Space Station Designer",
@@ -16303,7 +16303,7 @@
    "Shooter",
    "Co-op"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "108600": {
   "name": "Project Zomboid",
@@ -16331,7 +16331,7 @@
    "Survival Horror",
    "Realistic"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "440900": {
   "name": "Conan Exiles Enhanced",
@@ -16359,7 +16359,7 @@
    "Exploration",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "105600": {
   "name": "Terraria",
@@ -16387,7 +16387,7 @@
    "Online Co-Op",
    "Action"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "4450600": {
   "name": "Crackheads",
@@ -16443,7 +16443,7 @@
    "Crafting",
    "Space Sim"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "305620": {
   "name": "The Long Dark",
@@ -16471,7 +16471,7 @@
    "Walking Simulator",
    "Co-op"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "1072420": {
   "name": "DRAGON QUEST BUILDERS™ 2",
@@ -16527,7 +16527,7 @@
    "Atmospheric",
    "Simulation"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "1621690": {
   "name": "Core Keeper",
@@ -16555,7 +16555,7 @@
    "Procedural Generation",
    "Open World Survival Craft"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "2218970": {
   "name": "Plains of Pain",
@@ -16611,7 +16611,7 @@
    "PvE",
    "Stealth"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "1259420": {
   "name": "Days Gone",
@@ -16695,7 +16695,7 @@
    "Co-op",
    "Indie"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "513710": {
   "name": "SCUM",
@@ -16723,7 +16723,7 @@
    "PvP",
    "Third Person"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "2436570": {
   "name": "DRAGON QUEST BUILDERS",
@@ -16779,7 +16779,7 @@
    "Shooter",
    "RPG"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "285920": {
   "name": "TerraTech",
@@ -16835,7 +16835,7 @@
    "Survival Horror",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "935490": {
   "name": "AREAZ",
@@ -17535,7 +17535,7 @@
    "Sandbox",
    "Colorful"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-04"
  },
  "290100": {
   "name": "Bulwark: Falconeer Chronicles",
@@ -21930,5 +21930,481 @@
    "3D"
   ],
   "tags_fetched": "2026-12-03"
+ },
+ "3465440": {
+  "name": "CitaDrill",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3465440/db00878b6305c818cf29468d247866d62a935f61/header.jpg?t=1796314575",
+  "release_date": "2026-12-03",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-12-03",
+  "steam_tags": [
+   "Mining",
+   "Roguelite",
+   "Roguelike",
+   "City Builder",
+   "Exploration",
+   "Colony Sim",
+   "Tower Defense",
+   "Strategy",
+   "Resource Management",
+   "Action",
+   "2D",
+   "Base Building",
+   "Sci-fi",
+   "Procedural Generation",
+   "Underground"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "1244460": {
+  "name": "Jurassic World Evolution 2",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
+  "release_date": "2021-11-09",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2021-11-09",
+  "steam_tags": [
+   "Dinosaurs",
+   "Building",
+   "Management",
+   "Simulation",
+   "Sandbox",
+   "Singleplayer",
+   "Strategy",
+   "City Builder",
+   "Economy",
+   "Resource Management",
+   "Open World",
+   "Sci-fi",
+   "Multiplayer",
+   "Violent",
+   "Atmospheric"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "3372710": {
+  "name": "Noble Legacy",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3372710/fa2e9d96efe0f7852308f07e3a0d24d755365c91/header.jpg?t=1788530513",
+  "release_date": "2025-08-12",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2025-08-12",
+  "steam_tags": [
+   "Early Access",
+   "Colony Sim",
+   "City Builder",
+   "Survival",
+   "Simulation",
+   "Sandbox",
+   "Open World",
+   "Resource Management",
+   "Base Building",
+   "Medieval",
+   "Exploration",
+   "Management",
+   "Crafting",
+   "Building",
+   "Economy"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "4461460": {
+  "name": "Fantasy Blacksmith Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461460/5509ea5f4625edc27dd1df98d1c4ff976db53ee9/header.jpg?t=1796313570",
+  "release_date": "2026-12-03",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-12-03",
+  "steam_tags": [
+   "Simulation",
+   "Management",
+   "Life Sim",
+   "Immersive Sim",
+   "Medieval",
+   "Fantasy",
+   "Crafting",
+   "Economy",
+   "Resource Management",
+   "Job Simulator",
+   "Colorful",
+   "Casual",
+   "Building",
+   "Shop Keeper",
+   "Magic"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "433340": {
+  "name": "Slime Rancher",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
+  "release_date": "2017-08-01",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2016-01-14",
+  "steam_tags": [
+   "Cute",
+   "Exploration",
+   "Adventure",
+   "Singleplayer",
+   "Open World",
+   "First-Person",
+   "Colorful",
+   "Funny",
+   "Sandbox",
+   "Simulation",
+   "Casual",
+   "Management",
+   "Fantasy",
+   "Family Friendly",
+   "Indie"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "5152560": {
+  "name": "Quadrillion Carrots",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1796313682",
+  "release_date": "2026-12-03",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-12-03",
+  "steam_tags": [
+   "Incremental",
+   "Collectathon",
+   "First-Person",
+   "Cleaning",
+   "Relaxing",
+   "Simulation",
+   "Casual",
+   "Physics",
+   "Automation",
+   "Cozy",
+   "Exploration",
+   "Economy",
+   "Resource Management",
+   "Robots",
+   "Funny"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "5458160": {
+  "name": "RIP ME!",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458160/386dcfbc040343c812ac68f391903427c4c111be/header.jpg?t=1796326319",
+  "release_date": "2026-12-03",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-12-03",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Collectathon",
+   "Trading Card Game",
+   "Simulation",
+   "Pixel Graphics",
+   "Casual",
+   "Hobby Sim",
+   "Automation",
+   "Economy",
+   "Job Simulator",
+   "2D",
+   "Colorful",
+   "Indie",
+   "Gambling"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "3276050": {
+  "name": "SpaceCraft",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3276050/header.jpg?t=1792570904",
+  "release_date": "2026-06-11",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-06-11",
+  "steam_tags": [
+   "Early Access",
+   "Space",
+   "Sci-fi",
+   "Open World",
+   "Massively Multiplayer",
+   "Multiplayer",
+   "Sandbox",
+   "Exploration",
+   "Adventure",
+   "Simulation",
+   "Space Sim",
+   "Base Building",
+   "Crafting",
+   "First-Person",
+   "Automation"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "2779120": {
+  "name": "Modulus: Factory Automation",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779120/cd1d9540b998a0973113c51e74e0db70d651bad8/header.jpg?t=1785930223",
+  "release_date": "2026-04-02",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-04-02",
+  "steam_tags": [
+   "Automation",
+   "Simulation",
+   "Building",
+   "Strategy",
+   "Management",
+   "Sandbox",
+   "Base Building",
+   "Relaxing",
+   "Resource Management",
+   "City Builder",
+   "Futuristic",
+   "Singleplayer",
+   "Crafting",
+   "Logic",
+   "3D"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "1268750": {
+  "name": "Starship Troopers: Extermination",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+  "release_date": "2024-10-10",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2023-05-17",
+  "steam_tags": [
+   "Online Co-Op",
+   "Action",
+   "Sci-fi",
+   "FPS",
+   "First-Person",
+   "Co-op",
+   "Multiplayer",
+   "Combat",
+   "Aliens",
+   "PvE",
+   "Arcade",
+   "Wargame",
+   "Shooter",
+   "Space",
+   "Base Building"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "5469830": {
+  "name": "Diamond District: Jewelry Shop Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469830/96973c2739bf9bb4431887ddff2f70c3464358bf/header.jpg?t=1796312790",
+  "release_date": "2026-12-03",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-12-03",
+  "steam_tags": [
+   "Simulation",
+   "Shop Keeper",
+   "Online Co-Op",
+   "Management",
+   "Co-op",
+   "Job Simulator",
+   "Economy",
+   "First-Person",
+   "Multiplayer",
+   "Casual",
+   "Trading",
+   "Crafting",
+   "Decorating",
+   "Realistic",
+   "Capitalism"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "4614970": {
+  "name": "Plink Lab",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/1e18a28b65984c75b986fc0726625ece239161e6/header_alt_assets_0.jpg?t=1796285040",
+  "release_date": "2026-12-03",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-12-03",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Economy",
+   "Physics",
+   "Capitalism",
+   "Casual",
+   "Arcade",
+   "Simulation",
+   "Gambling",
+   "Roguelite",
+   "Strategy",
+   "2D",
+   "Roguelike",
+   "Pixel Graphics",
+   "Bullet Heaven"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "382310": {
+  "name": "Eco",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/382310/669bd5d9c8d2469a776d81011670f2889fac86b0/header.jpg?t=1780512554",
+  "release_date": "2018-02-06",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2018-02-06",
+  "steam_tags": [
+   "Early Access",
+   "Base Building",
+   "Crafting",
+   "Resource Management",
+   "Transportation",
+   "Trading",
+   "Multiplayer",
+   "Diplomacy",
+   "Open World",
+   "Open World Survival Craft",
+   "Sandbox",
+   "Survival",
+   "Simulation",
+   "Immersive Sim",
+   "Economy"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "2686630": {
+  "name": "Voyagers of Nera",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686630/4b02eaeef8f05fc7943e20e3e4750bb8a04b608f/header_alt_assets_7.jpg?t=1796361270",
+  "release_date": "2025-09-16",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2025-09-16",
+  "steam_tags": [
+   "Early Access",
+   "Open World Survival Craft",
+   "Sandbox",
+   "Adventure",
+   "Exploration",
+   "Open World",
+   "Cozy",
+   "Singleplayer",
+   "Underwater",
+   "Atmospheric",
+   "Building",
+   "PvE",
+   "Co-op",
+   "Base Building",
+   "Survival"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "265550": {
+  "name": "Dead Rising 3 Apocalypse Edition",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/265550/header.jpg?t=1768869118",
+  "release_date": "2014-09-05",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2014-09-04",
+  "steam_tags": [
+   "Zombies",
+   "Open World",
+   "Action",
+   "Co-op",
+   "Gore",
+   "Survival",
+   "Comedy",
+   "Multiplayer",
+   "Open World Survival Craft",
+   "Third Person",
+   "Funny",
+   "Crafting",
+   "Adventure",
+   "Online Co-Op",
+   "Sandbox"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "1641960": {
+  "name": "Forever Skies",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641960/5afd7a74cd852f48c07294a9a2a1a2801af87aeb/header.jpg?t=1796328973",
+  "release_date": "2025-04-14",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2023-06-22",
+  "steam_tags": [
+   "Singleplayer",
+   "Co-op",
+   "Exploration",
+   "Survival",
+   "Base Building",
+   "Open World",
+   "Crafting",
+   "Open World Survival Craft",
+   "Adventure",
+   "Action",
+   "Atmospheric",
+   "Multiplayer",
+   "Building",
+   "Post-apocalyptic",
+   "First-Person"
+  ],
+  "tags_fetched": "2026-12-04"
+ },
+ "1510440": {
+  "name": "Honeycomb: The World Beyond",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510440/6f377fa8333ebcdc4774f4855f96241019ebacf6/header.jpg?t=1793177907",
+  "release_date": "2026-09-08",
+  "coming_soon": false,
+  "fetched": "2026-12-04",
+  "first_review": "2026-09-08",
+  "steam_tags": [
+   "Exploration",
+   "Casual",
+   "Survival",
+   "Base Building",
+   "Crafting",
+   "Open World Survival Craft",
+   "Sci-fi",
+   "Creature Collector",
+   "Open World",
+   "Female Protagonist",
+   "Science",
+   "Colorful",
+   "Stylized",
+   "Immersive Sim",
+   "Sandbox"
+  ],
+  "tags_fetched": "2026-12-04"
  }
 }
