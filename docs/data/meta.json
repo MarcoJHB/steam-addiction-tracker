@@ -1295,7 +1295,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-05"
  },
  "1273400": {
   "name": "Construction Simulator",
@@ -3812,8 +3812,8 @@
    "Job Simulator",
    "Crafting",
    "Comedy",
-   "First-Person",
    "Relaxing",
+   "First-Person",
    "Exploration",
    "Resource Management",
    "Funny",
@@ -3825,7 +3825,7 @@
    "Immersive Sim",
    "Stylized"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-05"
  },
  "2060160": {
   "name": "The Farmer Was Replaced",
@@ -5025,11 +5025,11 @@
    "Shooter",
    "PvP",
    "Online Co-Op",
-   "RPG",
    "Singleplayer",
-   "Horror"
+   "RPG",
+   "Open World Survival Craft"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-05"
  },
  "1458140": {
   "name": "Pacific Drive",
@@ -6002,14 +6002,14 @@
    "Singleplayer",
    "Life Sim",
    "Trading",
-   "First-Person",
    "Immersive Sim",
+   "First-Person",
    "Building",
    "Capitalism",
    "Sandbox",
    "Resource Management"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-05"
  },
  "4626940": {
   "name": "Scratch the Ticket",
@@ -6204,7 +6204,7 @@
    "3D",
    "First-Person"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-05"
  },
  "4164900": {
   "name": "Gacha Capsule Shop Simulator - Akihabara",
@@ -6718,7 +6718,7 @@
    "Idler",
    "Cute"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-05"
  },
  "3467040": {
   "name": "Bookshop Simulator",
@@ -8326,8 +8326,8 @@
   "steam_tags": [
    "Strategy",
    "Free to Play",
-   "Medieval",
    "Massively Multiplayer",
+   "Medieval",
    "City Builder",
    "Multiplayer",
    "Building",
@@ -8340,7 +8340,7 @@
    "Sandbox",
    "Colony Sim"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-05"
  },
  "673610": {
   "name": "Airport CEO",
@@ -9134,7 +9134,7 @@
    "Management",
    "Simulation"
   ],
-  "tags_fetched": "2026-10-31"
+  "tags_fetched": "2026-12-05"
  },
  "1129580": {
   "name": "Medieval Dynasty",
@@ -9498,7 +9498,7 @@
    "RPG",
    "Turn-Based Tactics"
   ],
-  "tags_fetched": "2026-11-01"
+  "tags_fetched": "2026-12-05"
  },
  "2928520": {
   "name": "Recycling Center Simulator",
@@ -10698,7 +10698,7 @@
    "Third Person",
    "Simulation"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-05"
  },
  "4610100": {
   "name": "Sinner Maker",
@@ -11286,7 +11286,7 @@
    "World War I",
    "Capitalism"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-05"
  },
  "627690": {
   "name": "Idle Champions of the Forgotten Realms",
@@ -11391,14 +11391,14 @@
    "Open World",
    "Looter Shooter",
    "Heist",
-   "Online Co-Op",
-   "Base Building",
    "PvP",
-   "Action",
+   "Base Building",
+   "Online Co-Op",
    "Shooter",
+   "Action",
    "Third-Person Shooter"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-05"
  },
  "1548180": {
   "name": "Worship",
@@ -17855,12 +17855,12 @@
   "fetched": "2026-11-20",
   "first_review": "2026-11-19",
   "steam_tags": [
+   "Gambling",
+   "Incremental",
+   "Fishing",
+   "Simulation",
    "Casual",
    "Relaxing",
-   "Incremental",
-   "Gambling",
-   "Simulation",
-   "Fishing",
    "Capitalism",
    "Arcade",
    "Cartoony",
@@ -17871,7 +17871,7 @@
    "2D",
    "Indie"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-05"
  },
  "2933130": {
   "name": "The Lord of the Rings: Return to Moria™",
@@ -17899,7 +17899,7 @@
    "Sandbox",
    "RPG"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-05"
  },
  "4671660": {
   "name": "战地风暴之第三次世界大战",
@@ -22406,5 +22406,285 @@
    "Sandbox"
   ],
   "tags_fetched": "2026-12-04"
+ },
+ "2379910": {
+  "name": "Dystopika",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379910/3ace3076a7af9add02ad4be8362a71e14041195f/header.jpg?t=1796415420",
+  "release_date": "2024-06-21",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2024-06-21",
+  "steam_tags": [
+   "City Builder",
+   "Sandbox",
+   "Cyberpunk",
+   "Relaxing",
+   "Cozy",
+   "Atmospheric",
+   "Building",
+   "Noir",
+   "Dystopian",
+   "Sci-fi",
+   "Procedural Generation",
+   "Moddable",
+   "Casual",
+   "Simulation",
+   "Futuristic"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "4167640": {
+  "name": "Horde of Distraction",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/bcfd4c3635ab52967490e84b87761f0229e5dc47/header.jpg?t=1796411132",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2026-12-04",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Dark Fantasy",
+   "Old School",
+   "Loot",
+   "Indie",
+   "Relaxing",
+   "Casual",
+   "Collectathon",
+   "Demons",
+   "Gothic",
+   "Medieval",
+   "Dark",
+   "Magic",
+   "Inventory Management"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "726840": {
+  "name": "City Game Studio: Your Game Dev Adventure Begins",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/d0d8ecec10628e5e78f1b96971a4f2ec4e5667bc/header_alt_assets_19.jpg?t=1795510915",
+  "release_date": "2021-08-24",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2019-02-21",
+  "steam_tags": [
+   "Management",
+   "Simulation",
+   "Economy",
+   "Game Development",
+   "Capitalism",
+   "Strategy",
+   "Moddable",
+   "Programming",
+   "Singleplayer",
+   "2D",
+   "Immersive Sim",
+   "Isometric",
+   "Replay Value",
+   "Life Sim",
+   "Casual"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "2740170": {
+  "name": "Horse Racing Manager",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2740170/6dbb0fc80206b0d72a35bf74681db12376fcdb61/header.jpg?t=1796389552",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2025-10-24",
+  "steam_tags": [
+   "Horses",
+   "Simulation",
+   "Management",
+   "Racing",
+   "Strategy",
+   "Sports",
+   "Cute",
+   "Immersive Sim",
+   "Pixel Graphics",
+   "Sandbox",
+   "Grand Strategy",
+   "2D",
+   "Text-Based",
+   "Character Customization",
+   "Tactical"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "2643390": {
+  "name": "Star Trek: Voyager - Across the Unknown",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/966ab60972481545b3556e2b71dbe99307ba7ef7/header.jpg?t=1796415611",
+  "release_date": "2026-02-18",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2026-02-18",
+  "steam_tags": [
+   "Strategy",
+   "Space Sim",
+   "Interactive Fiction",
+   "Management",
+   "Roguelike",
+   "Choose Your Own Adventure",
+   "Sci-fi",
+   "Aliens",
+   "Space",
+   "3D",
+   "Exploration",
+   "Lore-Rich",
+   "Futuristic",
+   "Choices Matter",
+   "Nostalgia"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "5427110": {
+  "name": "Lost Bitcoin",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796397098",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2026-12-04",
+  "steam_tags": [
+   "Simulation",
+   "Mining",
+   "Automation",
+   "First-Person",
+   "Exploration",
+   "Casual",
+   "Artificial Intelligence",
+   "Resource Management",
+   "Loot",
+   "Incremental",
+   "Economy",
+   "Physics",
+   "Indie",
+   "Underground",
+   "Relaxing"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "5022900": {
+  "name": "Group Idlemen",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022900/27a324a5294b2251511f7783ba3fe4a942badfdc/header.jpg?t=1796406942",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2026-12-04",
+  "steam_tags": [
+   "Adventure",
+   "RPG",
+   "Simulation",
+   "PvE",
+   "Auto Battler",
+   "Party-Based RPG",
+   "Idler",
+   "Incremental",
+   "Time Management",
+   "2D",
+   "Top-Down",
+   "Automation",
+   "Crafting",
+   "Loot",
+   "Management"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "5467360": {
+  "name": "University Architect",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467360/1b407f6595b0e9ebd90da3f202ca6eccce309976/header.jpg?t=1796409019",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2026-12-04",
+  "steam_tags": [
+   "Simulation",
+   "Strategy",
+   "Management",
+   "Building",
+   "Multiplayer",
+   "Sandbox",
+   "Education",
+   "Singleplayer",
+   "Economy",
+   "3D",
+   "Isometric",
+   "Minimalist",
+   "Capitalism",
+   "Base Building",
+   "Resource Management"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "4456110": {
+  "name": "Planet No More",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4456110/f285342b959fbaf04a0105e504dc0103a0169520/header.jpg?t=1796451936",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2026-12-04",
+  "steam_tags": [
+   "Incremental",
+   "Destruction",
+   "Idler",
+   "Strategy",
+   "Space",
+   "Relaxing",
+   "Simulation",
+   "Casual",
+   "Pixel Graphics",
+   "Resource Management",
+   "Arcade",
+   "Economy",
+   "Space Sim",
+   "Mining",
+   "Loot"
+  ],
+  "tags_fetched": "2026-12-05"
+ },
+ "2617700": {
+  "name": "Tinkerlands",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2617700/e29be65b460f5b4a7854efe8f94f9483997317c8/header.jpg?t=1796400615",
+  "release_date": "2025-05-23",
+  "coming_soon": false,
+  "fetched": "2026-12-05",
+  "first_review": "2025-05-23",
+  "steam_tags": [
+   "Open World Survival Craft",
+   "Online Co-Op",
+   "Sandbox",
+   "Pixel Graphics",
+   "Survival",
+   "Open World",
+   "Indie",
+   "Multiplayer",
+   "2D",
+   "Adventure",
+   "Crafting",
+   "Co-op",
+   "Building",
+   "Exploration",
+   "RPG"
+  ],
+  "tags_fetched": "2026-12-05"
  }
 }
