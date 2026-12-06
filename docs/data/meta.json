@@ -2192,16 +2192,16 @@
    "Base Building",
    "Colony Sim",
    "RTS",
-   "Difficult",
    "Action RTS",
    "Tower Defense",
-   "Survival",
+   "Difficult",
    "Strategy",
+   "Survival",
    "War",
    "Simulation",
    "PvE"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-06"
  },
  "4356430": {
   "name": "NBA 2K27",
@@ -2593,7 +2593,7 @@
    "Moddable",
    "Nonlinear"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-06"
  },
  "529340": {
   "name": "Victoria 3",
@@ -3097,7 +3097,7 @@
    "Organizing",
    "Management"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-06"
  },
  "3293260": {
   "name": "Waterpark Simulator",
@@ -4439,9 +4439,9 @@
    "Casual",
    "Automation",
    "Job Simulator",
-   "Economy"
+   "Co-op"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-06"
  },
  "3618390": {
   "name": "Gamblers Table",
@@ -5161,15 +5161,15 @@
    "Online Co-Op",
    "Magic",
    "Action-Adventure",
-   "Crafting",
    "Base Building",
+   "Crafting",
    "Open World",
    "Combat",
    "Controller",
    "Inventory Management",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-06"
  },
  "1190970": {
   "name": "House Flipper 2",
@@ -6037,7 +6037,7 @@
    "Capitalism",
    "Logic"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-06"
  },
  "4094120": {
   "name": "Microlandia",
@@ -7194,7 +7194,7 @@
    "Funny",
    "Relaxing"
   ],
-  "tags_fetched": "2026-11-15"
+  "tags_fetched": "2026-12-06"
  },
  "702320": {
   "name": "March of Empires",
@@ -10642,7 +10642,7 @@
    "Top-Down",
    "Competitive"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-06"
  },
  "1330460": {
   "name": "Becastled",
@@ -16639,7 +16639,7 @@
    "Motorbike",
    "Third-Person Shooter"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-06"
  },
  "1062520": {
   "name": "Dinkum",
@@ -18036,10 +18036,10 @@
    "Indie",
    "Atmospheric",
    "Dystopian",
-   "Singleplayer",
-   "Cleaning"
+   "Cleaning",
+   "Singleplayer"
   ],
-  "tags_fetched": "2026-11-21"
+  "tags_fetched": "2026-12-06"
  },
  "5130880": {
   "name": "Digbound",
@@ -18179,7 +18179,7 @@
    "First-Person",
    "Sandbox"
   ],
-  "tags_fetched": "2026-11-21"
+  "tags_fetched": "2026-12-06"
  },
  "1121640": {
   "name": "The Wandering Village",
@@ -22686,5 +22686,89 @@
    "RPG"
   ],
   "tags_fetched": "2026-12-05"
+ },
+ "2133760": {
+  "name": "Tiny Bookshop",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/519031e524f64d61ea58b75df39dccfe31b68834/header.jpg?t=1796490368",
+  "release_date": "2025-08-07",
+  "coming_soon": false,
+  "fetched": "2026-12-06",
+  "first_review": "2025-08-07",
+  "steam_tags": [
+   "Cozy",
+   "Management",
+   "Life Sim",
+   "Relaxing",
+   "Casual",
+   "Collectathon",
+   "Simulation",
+   "Shop Keeper",
+   "Hand-drawn",
+   "Cute",
+   "Story Rich",
+   "Trading",
+   "Inventory Management",
+   "Stylized",
+   "Nature"
+  ],
+  "tags_fetched": "2026-12-06"
+ },
+ "2331280": {
+  "name": "Medieval Crafter: Blacksmith",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2331280/header.jpg?t=1796132948",
+  "release_date": "2026-04-22",
+  "coming_soon": false,
+  "fetched": "2026-12-06",
+  "first_review": "2025-09-22",
+  "steam_tags": [
+   "Time Management",
+   "Crafting",
+   "Simulation",
+   "Management",
+   "Strategy",
+   "Mining",
+   "Resource Management",
+   "Medieval",
+   "Dwarves",
+   "Indie",
+   "Inventory Management",
+   "Life Sim",
+   "Immersive Sim",
+   "Automation",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-06"
+ },
+ "2276980": {
+  "name": "FACEMINER",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2276980/df99cca634df67b6daebbb95e4c90d5e2ce11779/header.jpg?t=1796493773",
+  "release_date": "2025-02-27",
+  "coming_soon": false,
+  "fetched": "2026-12-06",
+  "first_review": "2025-02-27",
+  "steam_tags": [
+   "Incremental",
+   "1990's",
+   "Simulation",
+   "Retro",
+   "Dystopian",
+   "Idler",
+   "Point & Click",
+   "Atmospheric",
+   "Pixel Graphics",
+   "Story Rich",
+   "Surreal",
+   "Economy",
+   "Strategy",
+   "Management",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-06"
  }
 }
