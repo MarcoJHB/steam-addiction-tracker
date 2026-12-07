@@ -2051,7 +2051,7 @@
    "Relaxing",
    "RTS"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-07"
  },
  "1486940": {
   "name": "EarthX 2",
@@ -9653,8 +9653,8 @@
    "Aliens",
    "Text-Based",
    "Sci-fi",
-   "Lore-Rich",
    "Minimalist",
+   "Lore-Rich",
    "Education",
    "Singleplayer",
    "Space",
@@ -9664,9 +9664,9 @@
    "Science",
    "Casual",
    "2D",
-   "Strategy"
+   "Indie"
   ],
-  "tags_fetched": "2026-11-22"
+  "tags_fetched": "2026-12-07"
  },
  "2155180": {
   "name": "Pioneers of Pagonia",
@@ -11734,7 +11734,7 @@
    "Sandbox",
    "Colorful"
   ],
-  "tags_fetched": "2026-11-21"
+  "tags_fetched": "2026-12-07"
  },
  "2904040": {
   "name": "Cheap Car Repair",
@@ -12121,12 +12121,12 @@
    "Sandbox",
    "Economy",
    "Survival",
-   "Open World",
    "Casual",
+   "Open World",
    "Moddable",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-22"
+  "tags_fetched": "2026-12-07"
  },
  "5160800": {
   "name": "Find The Needle",
@@ -12140,8 +12140,8 @@
   "steam_tags": [
    "Early Access",
    "Simulation",
-   "Incremental",
    "Automation",
+   "Incremental",
    "Physics",
    "Base Building",
    "Management",
@@ -12152,9 +12152,9 @@
    "Economy",
    "Indie",
    "Singleplayer",
-   "Farming Sim"
+   "Sandbox"
   ],
-  "tags_fetched": "2026-11-22"
+  "tags_fetched": "2026-12-07"
  },
  "1876930": {
   "name": "Saloon Simulator",
@@ -14292,23 +14292,23 @@
   "fetched": "2026-11-14",
   "first_review": "2014-04-18",
   "steam_tags": [
-   "Free to Play",
    "Strategy",
+   "Simulation",
    "Turn-Based Strategy",
-   "Multiplayer",
-   "Action",
-   "Singleplayer",
-   "Shooter",
-   "War",
+   "City Builder",
+   "PvE",
+   "Story Rich",
+   "Base Building",
+   "PvP",
    "RPG",
-   "RTS",
-   "Sandbox",
-   "Funny",
-   "Zombies",
    "2D",
-   "Base Building"
+   "Isometric",
+   "Funny",
+   "Turn-Based Combat",
+   "Turn-Based Tactics",
+   "Military"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-12-07"
  },
  "2718320": {
   "name": "Green Again",
@@ -18515,7 +18515,7 @@
    "Sports",
    "Economy"
   ],
-  "tags_fetched": "2026-11-22"
+  "tags_fetched": "2026-12-07"
  },
  "897450": {
   "name": "The Survivalists",
@@ -22770,5 +22770,171 @@
    "Singleplayer"
   ],
   "tags_fetched": "2026-12-06"
+ },
+ "4158870": {
+  "name": "Japanese Rural Life Adventure",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4158870/bb30499b46f71b0793bdabcf644eb06b7c921174/header.jpg?t=1780156232",
+  "release_date": "2026-03-03",
+  "coming_soon": false,
+  "fetched": "2026-12-07",
+  "first_review": "2026-03-03",
+  "steam_tags": [
+   "Life Sim",
+   "Farming Sim",
+   "Simulation",
+   "Pixel Graphics",
+   "City Builder",
+   "Immersive Sim",
+   "Nature",
+   "Agriculture",
+   "Adventure",
+   "Story Rich",
+   "Singleplayer",
+   "RPG",
+   "Casual",
+   "Relaxing",
+   "Job Simulator"
+  ],
+  "tags_fetched": "2026-12-07"
+ },
+ "2536720": {
+  "name": "U.V.S. Nirmana",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536720/c7e5cf80d61e96bcc308f529dc87b9f3d52b9fd6/header.jpg?t=1789059870",
+  "release_date": "2026-05-04",
+  "coming_soon": false,
+  "fetched": "2026-12-07",
+  "first_review": "2026-05-04",
+  "steam_tags": [
+   "Programming",
+   "Puzzle",
+   "Singleplayer",
+   "Logic",
+   "Strategy",
+   "Solitaire",
+   "2D",
+   "Abstract",
+   "Minimalist",
+   "Pixel Graphics",
+   "Stylized",
+   "Indie",
+   "Automation",
+   "Simulation",
+   "Philosophical"
+  ],
+  "tags_fetched": "2026-12-07"
+ },
+ "5524610": {
+  "name": "Goblin Must Clean",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524610/72086d8390dbf9dcbc314f522452a963f53003a1/header.jpg?t=1796595618",
+  "release_date": "2026-12-06",
+  "coming_soon": false,
+  "fetched": "2026-12-07",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Casual",
+   "Simulation",
+   "Singleplayer",
+   "Automation",
+   "Cleaning",
+   "Economy",
+   "First-Person",
+   "Idler",
+   "Incremental",
+   "Magic",
+   "Management",
+   "Physics",
+   "Resource Management"
+  ],
+  "tags_fetched": "2026-12-07"
+ },
+ "4139890": {
+  "name": "TROLLHEIM: GNOMES",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796652202",
+  "release_date": "2026-12-07",
+  "coming_soon": false,
+  "fetched": "2026-12-07",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Survival",
+   "Multiplayer",
+   "Base Building",
+   "Open World Survival Craft",
+   "Adventure",
+   "Early Access",
+   "Co-op",
+   "Crafting",
+   "Open World",
+   "Exploration",
+   "Atmospheric",
+   "Indie",
+   "Building",
+   "Nature",
+   "Mystery"
+  ],
+  "tags_fetched": "2026-12-07"
+ },
+ "4696280": {
+  "name": "Death by Taxes",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696280/adee56eaab9baa356fde88f7ecba5bb923e5eabb/header.jpg?t=1796639489",
+  "release_date": "2026-12-07",
+  "coming_soon": false,
+  "fetched": "2026-12-07",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Casual",
+   "Incremental",
+   "Automation",
+   "Satire",
+   "Pixel Graphics",
+   "Point & Click",
+   "3D",
+   "Mouse Only",
+   "Comic Book",
+   "Capitalism",
+   "Physics",
+   "Indie",
+   "Tabletop",
+   "Simulation",
+   "Idler"
+  ],
+  "tags_fetched": "2026-12-07"
+ },
+ "2271930": {
+  "name": "IfSunSets",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2271930/c16dc15bab496429f958328280c1ce1b70a963ac/header.jpg?t=1796633132",
+  "release_date": "2024-11-04",
+  "coming_soon": false,
+  "fetched": "2026-12-07",
+  "first_review": "2024-11-05",
+  "steam_tags": [
+   "Early Access",
+   "Open World",
+   "Open World Survival Craft",
+   "Base Building",
+   "Co-op",
+   "Action RPG",
+   "Action",
+   "Post-apocalyptic",
+   "Survival Horror",
+   "Zombies",
+   "Sandbox",
+   "Action-Adventure",
+   "Souls-like",
+   "Hunting",
+   "Underwater"
+  ],
+  "tags_fetched": "2026-12-07"
  }
 }
