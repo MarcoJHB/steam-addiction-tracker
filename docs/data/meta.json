@@ -1267,7 +1267,7 @@
    "Dragons",
    "Base Building"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-08"
  },
  "2001070": {
   "name": "Heart of the Machine",
@@ -1715,7 +1715,7 @@
    "Management",
    "Side Scroller"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-08"
  },
  "1270580": {
   "name": "Mind Over Magic",
@@ -2089,7 +2089,25 @@
   "release_date": "2026-04-09",
   "coming_soon": false,
   "fetched": "2026-10-27",
-  "first_review": "2026-04-09"
+  "first_review": "2026-04-09",
+  "steam_tags": [
+   "City Builder",
+   "Colony Sim",
+   "Building",
+   "Economy",
+   "Management",
+   "Survival",
+   "Base Building",
+   "Difficult",
+   "Horror",
+   "Choices Matter",
+   "Story Rich",
+   "Simulation",
+   "Strategy",
+   "Dark Fantasy",
+   "Atmospheric"
+  ],
+  "tags_fetched": "2026-12-08"
  },
  "644930": {
   "name": "They Are Billions",
@@ -4764,9 +4782,9 @@
    "Building",
    "Character Customization",
    "Indie",
+   "Exploration",
    "Singleplayer",
    "Magic",
-   "Exploration",
    "Crafting",
    "Atmospheric",
    "Dark Fantasy",
@@ -4777,7 +4795,7 @@
    "Casual",
    "Story Rich"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-08"
  },
  "1374490": {
   "name": "RuneScape: Dragonwilds",
@@ -5785,7 +5803,7 @@
    "Fishing",
    "Family Friendly"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-08"
  },
  "2749950": {
   "name": "Esports Manager 2026",
@@ -9358,7 +9376,7 @@
    "Colony Sim",
    "City Builder"
   ],
-  "tags_fetched": "2026-11-01"
+  "tags_fetched": "2026-12-08"
  },
  "2760580": {
   "name": "Mars Attracts",
@@ -9376,8 +9394,8 @@
    "Sandbox",
    "City Builder",
    "Strategy",
-   "Horror",
    "Management",
+   "Horror",
    "Resource Management",
    "Time Management",
    "Base Building",
@@ -9386,7 +9404,7 @@
    "Colony Sim",
    "Cartoony"
   ],
-  "tags_fetched": "2026-11-01"
+  "tags_fetched": "2026-12-08"
  },
  "955900": {
   "name": "Amazing Cultivation Simulator",
@@ -9442,7 +9460,7 @@
    "Atmospheric",
    "PvP"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-08"
  },
  "5251070": {
   "name": "Want a Bomb?",
@@ -9890,7 +9908,7 @@
    "Nonlinear",
    "Procedural Generation"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-08"
  },
  "1733110": {
   "name": "Of Life and Land",
@@ -22936,5 +22954,341 @@
    "Underwater"
   ],
   "tags_fetched": "2026-12-07"
+ },
+ "648350": {
+  "name": "Jurassic World Evolution",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
+  "release_date": "2018-06-11",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2018-06-12",
+  "steam_tags": [
+   "Building",
+   "Dinosaurs",
+   "Simulation",
+   "Management",
+   "Strategy",
+   "Sandbox",
+   "Singleplayer",
+   "City Builder",
+   "Economy",
+   "Sci-fi",
+   "Resource Management",
+   "Open World",
+   "Atmospheric",
+   "Violent",
+   "Action"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "895620": {
+  "name": "Spellcaster University",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/895620/header.jpg?t=1796648454",
+  "release_date": "2021-06-15",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2019-09-24",
+  "steam_tags": [
+   "Magic",
+   "Simulation",
+   "Colony Sim",
+   "Base Building",
+   "Management",
+   "Immersive Sim",
+   "Singleplayer",
+   "Economy",
+   "Choices Matter",
+   "3D",
+   "Dark Fantasy",
+   "Colorful",
+   "Indie",
+   "Supernatural",
+   "Nonlinear"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "638510": {
+  "name": "dotAGE",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638510/header.jpg?t=1794841793",
+  "release_date": "2023-10-04",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2023-10-04",
+  "steam_tags": [
+   "Resource Management",
+   "Turn-Based",
+   "Roguelite",
+   "City Builder",
+   "Pixel Graphics",
+   "Turn-Based Strategy",
+   "Board Game",
+   "Tabletop",
+   "Colony Sim",
+   "Survival",
+   "Funny",
+   "Dark Humor",
+   "Building",
+   "Difficult",
+   "Cute"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "5112150": {
+  "name": "Steel Wolverines: Modern Armored Combat",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112150/8cb81c6ce71ac89384bb56f9a0336cc79562bbd9/header.jpg?t=1796666105",
+  "release_date": "2026-12-07",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Turn-Based Tactics",
+   "Wargame",
+   "Strategy",
+   "Military",
+   "Tactical",
+   "Turn-Based Strategy",
+   "2D",
+   "Top-Down",
+   "Turn-Based Combat",
+   "Singleplayer",
+   "Early Access",
+   "War",
+   "Management",
+   "Resource Management",
+   "Artificial Intelligence"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "3749760": {
+  "name": "Sushi On Wheels",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/e758ec66e442289742e2395f75ea519c6dceb364/header.jpg?t=1796727307",
+  "release_date": "2026-12-07",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Cooking",
+   "Job Simulator",
+   "Cozy",
+   "Simulation",
+   "Management",
+   "Casual",
+   "Cats",
+   "Cute",
+   "Relaxing",
+   "Character Customization",
+   "Time Management",
+   "Life Sim",
+   "3D",
+   "Resource Management",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "5598620": {
+  "name": "Line Up and Wait",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598620/c2829e77565bc5affa7cbe943ad91d9a779b7307/header.jpg?t=1796661037",
+  "release_date": "2026-12-07",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Flight",
+   "Strategy",
+   "Time Management",
+   "Job Simulator",
+   "Simulation",
+   "Real Time Tactics",
+   "Education",
+   "Management",
+   "2D",
+   "Top-Down",
+   "Minimalist",
+   "Realistic",
+   "Co-op",
+   "Multiplayer",
+   "Online Co-Op"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "2139330": {
+  "name": "Auto Immune",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139330/0a5962e6ac4675326019aa2f72de887d71b6c5cc/header.jpg?t=1796666466",
+  "release_date": "2026-12-07",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2026-12-07",
+  "steam_tags": [
+   "Auto Battler",
+   "Physics",
+   "Strategy",
+   "Tower Defense",
+   "Asynchronous Multiplayer",
+   "Multiplayer",
+   "Automation",
+   "2D",
+   "Top-Down",
+   "Deckbuilding",
+   "Tactical",
+   "Roguelike Deckbuilder",
+   "PvP",
+   "Singleplayer",
+   "Roguelike"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "2103530": {
+  "name": "Idle Clans",
+  "type": "game",
+  "is_free": true,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103530/header.jpg?t=1792238953",
+  "release_date": "2023-04-07",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2023-04-07",
+  "steam_tags": [
+   "Massively Multiplayer",
+   "Idler",
+   "RPG",
+   "MMORPG",
+   "Incremental",
+   "Casual",
+   "Multiplayer",
+   "Free to Play",
+   "Crafting",
+   "Indie",
+   "Early Access",
+   "Combat",
+   "PvE",
+   "Fantasy",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "505460": {
+  "name": "Foxhole",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/3b4805691c442e4bd87a8437ee9e8e486274c29c/header_alt_assets_0.jpg?t=1793798545",
+  "release_date": "2022-09-28",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2017-07-27",
+  "steam_tags": [
+   "Massively Multiplayer",
+   "Wargame",
+   "Military",
+   "Base Building",
+   "Sandbox",
+   "Open World",
+   "World War II",
+   "War",
+   "Top-Down",
+   "Strategy",
+   "Tactical",
+   "PvP",
+   "Multiplayer",
+   "Team-Based",
+   "Top-Down Shooter"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "1364210": {
+  "name": "City Bus Manager",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364210/4eb36974c707e5ad0325d0953edaeef3d2c96312/header_alt_assets_0.jpg?t=1789545711",
+  "release_date": "2024-06-25",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2022-11-10",
+  "steam_tags": [
+   "Simulation",
+   "Management",
+   "Singleplayer",
+   "Economy",
+   "Automobile Sim",
+   "Capitalism",
+   "Casual",
+   "Logic",
+   "Strategy",
+   "Sandbox",
+   "Grand Strategy",
+   "Time Management",
+   "Colorful",
+   "Relaxing",
+   "Family Friendly"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "5353020": {
+  "name": "3D Printing Store Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353020/2f9b2d95eec86ff8063d805e2fb753cded083135/header.jpg?t=1796565529",
+  "release_date": "2026-12-06",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2026-12-06",
+  "steam_tags": [
+   "Shop Keeper",
+   "Simulation",
+   "Job Simulator",
+   "Management",
+   "Economy",
+   "Crafting",
+   "First-Person",
+   "Inventory Management",
+   "Resource Management",
+   "Sandbox",
+   "Relaxing",
+   "Indie",
+   "Singleplayer",
+   "Capitalism",
+   "Family Friendly"
+  ],
+  "tags_fetched": "2026-12-08"
+ },
+ "2059530": {
+  "name": "Dawn of Defiance",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059530/111702aeef1d1642b3f1b0e956fcb23645167aaf/header.jpg?t=1791494982",
+  "release_date": "2024-08-15",
+  "coming_soon": false,
+  "fetched": "2026-12-08",
+  "first_review": "2024-08-15",
+  "steam_tags": [
+   "Early Access",
+   "Open World Survival Craft",
+   "Survival",
+   "Mythology",
+   "Exploration",
+   "Open World",
+   "Crafting",
+   "Adventure",
+   "Base Building",
+   "Online Co-Op",
+   "Sandbox",
+   "Action-Adventure",
+   "PvE",
+   "Building",
+   "Combat"
+  ],
+  "tags_fetched": "2026-12-08"
  }
 }
