@@ -753,7 +753,7 @@
    "Real-Time with Pause",
    "Space"
   ],
-  "tags_fetched": "2026-11-17"
+  "tags_fetched": "2026-12-09"
  },
  "690830": {
   "name": "Foundation",
@@ -1183,7 +1183,7 @@
    "Simulation",
    "Resource Management"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-09"
  },
  "24010": {
   "name": "Train Simulator Classic",
@@ -1575,7 +1575,7 @@
    "Open World",
    "Simulation"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-09"
  },
  "457140": {
   "name": "Oxygen Not Included",
@@ -3153,7 +3153,25 @@
   "release_date": "2023-06-28",
   "coming_soon": false,
   "fetched": "2026-10-27",
-  "first_review": "2022-10-27"
+  "first_review": "2022-10-27",
+  "steam_tags": [
+   "Pixel Graphics",
+   "Management",
+   "Casual",
+   "Adventure",
+   "Relaxing",
+   "Exploration",
+   "Singleplayer",
+   "Fishing",
+   "Underwater",
+   "RPG",
+   "Simulation",
+   "Farming Sim",
+   "Story Rich",
+   "Roguelite",
+   "2D"
+  ],
+  "tags_fetched": "2026-12-09"
  },
  "5335510": {
   "name": "Moon Sweepers",
@@ -13346,7 +13364,7 @@
    "Procedural Generation",
    "PvE"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-09"
  },
  "4610360": {
   "name": "Billion Egg Farm",
@@ -13389,8 +13407,8 @@
    "Colony Sim",
    "Base Building",
    "Strategy",
-   "Survival",
    "Tower Defense",
+   "Survival",
    "Resource Management",
    "Building",
    "Management",
@@ -13402,7 +13420,7 @@
    "Sci-fi",
    "Sandbox"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-12-09"
  },
  "2239150": {
   "name": "Thronefall",
@@ -18158,18 +18176,18 @@
    "Open World Survival Craft",
    "Post-apocalyptic",
    "Survival Horror",
-   "Sandbox",
    "Multiplayer",
+   "Sandbox",
    "Horror",
    "Open World",
    "Co-op",
    "PvE",
-   "Crafting",
    "Base Building",
+   "Crafting",
    "Exploration",
    "Procedural Generation"
   ],
-  "tags_fetched": "2026-11-21"
+  "tags_fetched": "2026-12-09"
  },
  "815370": {
   "name": "Green Hell",
@@ -18225,7 +18243,7 @@
    "Roguelike",
    "Farming Sim"
   ],
-  "tags_fetched": "2026-11-22"
+  "tags_fetched": "2026-12-09"
  },
  "1857090": {
   "name": "Norland",
@@ -18774,8 +18792,8 @@
    "Simulation",
    "Resource Management",
    "Automation",
-   "Idler",
    "Colony Sim",
+   "Idler",
    "Casual",
    "Funny",
    "Minimalist",
@@ -18785,7 +18803,7 @@
    "Pixel Graphics",
    "2D"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-09"
  },
  "1651560": {
   "name": "Fabledom",
@@ -19009,7 +19027,7 @@
    "Adventure",
    "Voxel"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-09"
  },
  "3656500": {
   "name": "Jaden Industries: Cozy Automation Puzzler",
@@ -19205,7 +19223,7 @@
    "Satire",
    "Casual"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-09"
  },
  "1731270": {
   "name": "Global City",
@@ -23290,5 +23308,369 @@
    "Combat"
   ],
   "tags_fetched": "2026-12-08"
+ },
+ "2753900": {
+  "name": "The King is Watching",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/3d41e14b5828e9a58de17ca4d752c085b46dfcc2/header_alt_assets_5.jpg?t=1796814808",
+  "release_date": "2025-07-21",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2025-07-21",
+  "steam_tags": [
+   "Roguelike",
+   "Base Building",
+   "Tower Defense",
+   "RTS",
+   "Dark Fantasy",
+   "Fantasy",
+   "Strategy",
+   "Resource Management",
+   "City Builder",
+   "Roguelite",
+   "Pixel Graphics",
+   "Medieval",
+   "Tactical",
+   "Real Time Tactics",
+   "Auto Battler"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "2481240": {
+  "name": "HavenCraft",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2481240/2023335bb4b98b06cb62f1ec702f98278a02a717/header.jpg?t=1796824817",
+  "release_date": "2026-12-09",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-09",
+  "steam_tags": [
+   "Simulation",
+   "Colony Sim",
+   "Sandbox",
+   "Third Person",
+   "Automation",
+   "Management",
+   "Building",
+   "Base Building",
+   "Crafting",
+   "Co-op",
+   "Online Co-Op",
+   "3D",
+   "Stylized",
+   "Economy",
+   "Fantasy"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "5167550": {
+  "name": "MAR: Millions Are Rising",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167550/b85de99b473a45766735eafe94d181434c57bc5d/header.jpg?t=1796821134",
+  "release_date": "2026-12-09",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-09",
+  "steam_tags": [
+   "Tower Defense",
+   "Incremental",
+   "Strategy",
+   "Roguelite",
+   "War",
+   "Simulation",
+   "Military",
+   "Management",
+   "Action",
+   "Idler",
+   "Casual",
+   "Zombies",
+   "Auto Battler",
+   "Base Building",
+   "PvE"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "4842990": {
+  "name": "Barnburners",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4842990/9742823e75f5d3b9d17669b43e3bd722022531a9/header.jpg?t=1796749224",
+  "release_date": "2026-12-08",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-08",
+  "steam_tags": [
+   "Action",
+   "Hockey",
+   "Sports",
+   "Arcade",
+   "Management",
+   "PvP",
+   "Local Multiplayer",
+   "Fighting",
+   "PvE",
+   "Retro",
+   "3D",
+   "Controller",
+   "Colorful",
+   "Stylized",
+   "4 Player Local"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "588430": {
+  "name": "Fallout Shelter",
+  "type": "game",
+  "is_free": true,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588430/c672068e9934f33c743d4b2fd33814f08adb52e6/header.jpg?t=1795553532",
+  "release_date": "2017-03-29",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2017-03-29",
+  "steam_tags": [
+   "Free to Play",
+   "Base Building",
+   "Survival",
+   "Post-apocalyptic",
+   "Singleplayer",
+   "Management",
+   "Simulation",
+   "Strategy",
+   "2D",
+   "Building",
+   "Casual",
+   "Crafting",
+   "Adventure",
+   "Multiplayer",
+   "Sandbox"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "5053270": {
+  "name": "Mithril",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053270/3efed093fc491aad24e460d0bcb16c91bbb8f4e1/header.jpg?t=1796816047",
+  "release_date": "2026-12-08",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-08",
+  "steam_tags": [
+   "Automation",
+   "Mining",
+   "Base Building",
+   "Open World Survival Craft",
+   "Survival",
+   "Sandbox",
+   "Crafting",
+   "Building",
+   "Open World",
+   "Exploration",
+   "Simulation",
+   "Singleplayer",
+   "Adventure",
+   "Resource Management",
+   "Indie"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "3422660": {
+  "name": "FlowerBots",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3422660/ab394cca7b1ae7577940ab6891b1eb62745f20df/header.jpg?t=1796749526",
+  "release_date": "2026-12-08",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-08",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Physics",
+   "Economy",
+   "Strategy",
+   "Management",
+   "Roguelite",
+   "2D",
+   "Nature",
+   "Space",
+   "Arcade",
+   "Roguelike",
+   "Top-Down",
+   "Relaxing",
+   "Linear"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "4010050": {
+  "name": "Rule of Iron: Dark Age",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4010050/e433452c895848994da3d2601044e070372a1646/header.jpg?t=1796799661",
+  "release_date": "2026-12-08",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-08",
+  "steam_tags": [
+   "Turn-Based Strategy",
+   "Real Time Tactics",
+   "Medieval",
+   "Strategy",
+   "RTS",
+   "Sandbox",
+   "Diplomacy",
+   "3D",
+   "Turn-Based Tactics",
+   "4X",
+   "Grand Strategy",
+   "Base Building",
+   "Historical",
+   "Exploration",
+   "Choices Matter"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "3008740": {
+  "name": "Winter Burrow",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008740/087d5aacaa07d370106b26d4e42cb6798c10a818/header.jpg?t=1796830285",
+  "release_date": "2025-11-12",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2025-11-12",
+  "steam_tags": [
+   "Cozy",
+   "Exploration",
+   "Crafting",
+   "Survival",
+   "Cute",
+   "Nature",
+   "Building",
+   "Base Building",
+   "Life Sim",
+   "2D",
+   "Relaxing",
+   "Hand-drawn",
+   "Cooking",
+   "Casual",
+   "Simulation"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "4231210": {
+  "name": "Inn Over Your Head",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231210/450c154e896f301b207c81903d618149f0d116bf/header.jpg?t=1796835632",
+  "release_date": "2026-12-09",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-09",
+  "steam_tags": [
+   "Idler",
+   "Incremental",
+   "Management",
+   "Dark Comedy",
+   "Auto Battler",
+   "Building",
+   "Pixel Graphics",
+   "Resource Management",
+   "Minimalist",
+   "Strategy",
+   "Fantasy",
+   "Base Building",
+   "Dystopian",
+   "Economy",
+   "Capitalism"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "3694460": {
+  "name": "The Rift Machine",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694460/449b4480f56bd8f193bbd548e219d14c4e034c59/header.jpg?t=1796754335",
+  "release_date": "2026-12-08",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-08",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "Management",
+   "Simulation",
+   "Resource Management",
+   "Automation",
+   "Strategy",
+   "Economy",
+   "2D",
+   "Singleplayer",
+   "Minimalist",
+   "Casual",
+   "Colorful",
+   "Building",
+   "Experimental"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "5178270": {
+  "name": "AI Startup Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178270/f647e4d767063f43688d2ec8311e3c396458dc5c/header.jpg?t=1796392850",
+  "release_date": "2026-12-04",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2026-12-04",
+  "steam_tags": [
+   "Simulation",
+   "Management",
+   "First-Person",
+   "Economy",
+   "Automation",
+   "Hardware",
+   "Co-op",
+   "Job Simulator",
+   "Shop Keeper",
+   "Building",
+   "Base Building",
+   "Resource Management",
+   "Multiplayer",
+   "Artificial Intelligence",
+   "Capitalism"
+  ],
+  "tags_fetched": "2026-12-09"
+ },
+ "536270": {
+  "name": "Ancestors: The Humankind Odyssey",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/header.jpg?t=1796772814",
+  "release_date": "2020-08-27",
+  "coming_soon": false,
+  "fetched": "2026-12-09",
+  "first_review": "2020-08-27",
+  "steam_tags": [
+   "Open World Survival Craft",
+   "Survival",
+   "Open World",
+   "Exploration",
+   "Singleplayer",
+   "Simulation",
+   "Adventure",
+   "Crafting",
+   "Nature",
+   "Atmospheric",
+   "Third Person",
+   "Action",
+   "RPG",
+   "Immersive Sim",
+   "Choices Matter"
+  ],
+  "tags_fetched": "2026-12-09"
  }
 }
