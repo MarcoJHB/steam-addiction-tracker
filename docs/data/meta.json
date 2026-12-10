@@ -6964,8 +6964,8 @@
   "steam_tags": [
    "Roguelike Deckbuilder",
    "Roguelike",
-   "Strategy",
    "Card Game",
+   "Strategy",
    "Deckbuilding",
    "Card Battler",
    "Roguelite",
@@ -6978,7 +6978,7 @@
    "Gambling",
    "Fantasy"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-10"
  },
  "1617400": {
   "name": "The Bazaar",
@@ -7426,7 +7426,7 @@
    "Inventory Management",
    "Choices Matter"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-10"
  },
  "2223980": {
   "name": "Nomad Drive",
@@ -9618,7 +9618,7 @@
    "Top-Down",
    "Beautiful"
   ],
-  "tags_fetched": "2026-11-02"
+  "tags_fetched": "2026-12-10"
  },
  "1823950": {
   "name": "Laysara: Summit Kingdom",
@@ -9829,8 +9829,8 @@
    "Action-Adventure",
    "Open World",
    "Ninja",
-   "Stealth",
    "Samurai",
+   "Stealth",
    "Assassins",
    "Combat",
    "3D",
@@ -9842,7 +9842,7 @@
    "Base Building",
    "Swordplay"
   ],
-  "tags_fetched": "2026-11-02"
+  "tags_fetched": "2026-12-10"
  },
  "1934680": {
   "name": "Age of Mythology: Retold",
@@ -11938,7 +11938,7 @@
    "Action",
    "Medieval"
   ],
-  "tags_fetched": "2026-11-06"
+  "tags_fetched": "2026-12-10"
  },
  "4914970": {
   "name": "The Winery - Winemaking Simulator",
@@ -12834,7 +12834,7 @@
    "Indie",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-10"
  },
  "5118500": {
   "name": "Safari-TV",
@@ -14588,7 +14588,7 @@
    "RPG",
    "Character Customization"
   ],
-  "tags_fetched": "2026-11-14"
+  "tags_fetched": "2026-12-10"
  },
  "231430": {
   "name": "Company of Heroes 2",
@@ -19431,23 +19431,23 @@
   "fetched": "2026-11-25",
   "first_review": "2026-11-24",
   "steam_tags": [
-   "Casual",
    "Incremental",
+   "Casual",
    "Idler",
    "Co-op",
    "First-Person",
    "Simulation",
-   "Online Co-Op",
    "Indie",
+   "Online Co-Op",
    "Automation",
-   "Capitalism",
-   "Collectathon",
    "Relaxing",
+   "Collectathon",
+   "Capitalism",
+   "Cleaning",
    "Cozy",
-   "Cartoony",
-   "Cleaning"
+   "Cartoony"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-10"
  },
  "4990940": {
   "name": "PC Store Together",
@@ -19461,21 +19461,21 @@
   "steam_tags": [
    "Simulation",
    "Casual",
-   "Life Sim",
    "Sandbox",
+   "Life Sim",
+   "Multiplayer",
    "Immersive Sim",
    "3D",
-   "First-Person",
+   "Co-op",
    "Management",
+   "First-Person",
    "Relaxing",
    "Hardware",
    "Indie",
    "Realistic",
-   "Co-op",
-   "Atmospheric",
-   "Multiplayer"
+   "Atmospheric"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-10"
  },
  "1520340": {
   "name": "Astario",
@@ -19738,22 +19738,22 @@
   "first_review": "2026-11-24",
   "steam_tags": [
    "Incremental",
-   "Mining",
+   "Artificial Intelligence",
    "Co-op",
+   "Mining",
    "Destruction",
    "Space",
-   "Online Co-Op",
    "Job Simulator",
+   "Online Co-Op",
    "Simulation",
    "Physics",
    "Voxel",
    "Satire",
+   "Multiplayer",
    "Dark Humor",
-   "Capitalism",
-   "Artificial Intelligence",
-   "Multiplayer"
+   "Capitalism"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-10"
  },
  "1507780": {
   "name": "Space Warlord Organ Trading Simulator",
@@ -23672,5 +23672,491 @@
    "Choices Matter"
   ],
   "tags_fetched": "2026-12-09"
+ },
+ "2828020": {
+  "name": "Citystate Metropolis",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796920160",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Simulation",
+   "City Builder",
+   "Building",
+   "Sandbox",
+   "Singleplayer",
+   "Strategy",
+   "Management",
+   "Casual",
+   "Economy",
+   "Realistic",
+   "Transportation",
+   "Open World",
+   "Atmospheric",
+   "Capitalism",
+   "Futuristic"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "248390": {
+  "name": "Craft The World",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248390/header.jpg?t=1796891374",
+  "release_date": "2014-11-24",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2013-11-20",
+  "steam_tags": [
+   "Dwarves",
+   "Colony Sim",
+   "Crafting",
+   "Sandbox",
+   "Building",
+   "Survival",
+   "Open World",
+   "Strategy",
+   "Indie",
+   "Simulation",
+   "City Builder",
+   "Multiplayer",
+   "RPG",
+   "2D",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "5637240": {
+  "name": "Basileia",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637240/c913ea8c19abf19c39a3ba62577a06353aca419b/header.jpg?t=1796918412",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Strategy",
+   "Simulation",
+   "City Builder",
+   "Historical",
+   "Resource Management",
+   "Economy",
+   "Rome",
+   "Colony Sim",
+   "Building",
+   "Management",
+   "Isometric",
+   "3D",
+   "Singleplayer",
+   "Old School",
+   "Trading"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "4462830": {
+  "name": "One Billion Ducks",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4462830/ac33b1ef73333668fdfa9491a11564205cb82042/header.jpg?t=1796900475",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "FPS",
+   "Incremental",
+   "Creature Collector",
+   "Idler",
+   "Economy",
+   "Management",
+   "Nature",
+   "Hunting",
+   "Shooter",
+   "Arcade",
+   "Strategy",
+   "Simulation",
+   "3D",
+   "Cute",
+   "First-Person"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "3764730": {
+  "name": "Winter Resort Simulator 3",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764730/f9da7b53b865133b4d98bf5a1f4b84fcf57be43f/header.jpg?t=1796907604",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Simulation",
+   "Realistic",
+   "Snow",
+   "Driving",
+   "Exploration",
+   "Sandbox",
+   "Management",
+   "Family Friendly",
+   "Skiing"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "5458740": {
+  "name": "DataCenter Tycoon",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796921985",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Job Simulator",
+   "Management",
+   "Incremental",
+   "Building",
+   "Simulation",
+   "Hobby Sim",
+   "Automation",
+   "Online Co-Op",
+   "Economy",
+   "First-Person",
+   "Resource Management",
+   "Co-op",
+   "Indie",
+   "Casual",
+   "Multiplayer"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "3168560": {
+  "name": "Dragon's Brew",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168560/769f0bf356512c9a6557cd1501454048f1e3b54c/header.jpg?t=1796932647",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Early Access",
+   "Management",
+   "Pixel Graphics",
+   "Simulation",
+   "RPG",
+   "Crafting",
+   "Life Sim",
+   "Casual",
+   "Immersive Sim",
+   "Cute",
+   "Family Friendly",
+   "Relaxing",
+   "Building",
+   "Cooking",
+   "Resource Management"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "1386780": {
+  "name": "City of Gangsters",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386780/header.jpg?t=1733140127",
+  "release_date": "2021-08-09",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2021-08-09",
+  "steam_tags": [
+   "Crime",
+   "Resource Management",
+   "Strategy",
+   "Management",
+   "Economy",
+   "Procedural Generation",
+   "Turn-Based",
+   "Turn-Based Strategy",
+   "Historical",
+   "Grand Strategy",
+   "Sandbox",
+   "Simulation",
+   "Noir",
+   "Dialogue Heavy",
+   "Capitalism"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "2453660": {
+  "name": "Hoop Land",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453660/header.jpg?t=1796925619",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2025-10-21",
+  "steam_tags": [
+   "Sports",
+   "Simulation",
+   "Basketball",
+   "2D",
+   "Retro",
+   "Old School",
+   "Pixel Graphics",
+   "Arcade",
+   "Management",
+   "Character Customization",
+   "Singleplayer",
+   "Controller",
+   "Local Multiplayer",
+   "Physics",
+   "Early Access"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "4411580": {
+  "name": "Geareo",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4411580/eac1d0d946dd2bef3964f97d43970c086ae0e381/header.jpg?t=1796927296",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Early Access",
+   "Physics",
+   "Sandbox",
+   "Simulation",
+   "Building",
+   "Moddable",
+   "Puzzle",
+   "Steampunk",
+   "Science",
+   "Destruction",
+   "Education",
+   "Logic",
+   "Replay Value",
+   "Singleplayer",
+   "Level Editor"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "5353570": {
+  "name": "PAPERWORKS",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353570/5eea0a7bc76ea77d0426c1e6055afe4f88f17692/header.jpg?t=1796896797",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Incremental",
+   "Simulation",
+   "Physics",
+   "Atmospheric",
+   "First-Person",
+   "3D",
+   "Singleplayer",
+   "Indie",
+   "Relaxing",
+   "Sandbox",
+   "Capitalism",
+   "Casual",
+   "Psychological Horror",
+   "Strategy",
+   "Automation"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "4976010": {
+  "name": "MineMergeMatic",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4976010/739a4a8328fa7de061a07dd43ad39fa3d0380b84/header.jpg?t=1796914835",
+  "release_date": "2026-12-10",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Idler",
+   "Incremental",
+   "Automation",
+   "Logic",
+   "Crafting",
+   "Mining",
+   "Casual"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "5230100": {
+  "name": "PATTY STATE",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230100/9f6cb11b62ab0cf55795ebad76a98aa81c41d223/header.jpg?t=1796877773",
+  "release_date": "2026-12-09",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-10",
+  "steam_tags": [
+   "Economy",
+   "Simulation",
+   "Capitalism",
+   "Strategy",
+   "Shop Keeper",
+   "Management",
+   "2D",
+   "Modern",
+   "Indie",
+   "Resource Management",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "4768660": {
+  "name": "Slice To Meet You",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768660/a8d3dd92a1c57a0d993f6da7c1cfee338f32c250/header.jpg?t=1796600195",
+  "release_date": "2026-06-24",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-06-24",
+  "steam_tags": [
+   "Idler",
+   "Incremental",
+   "Cozy",
+   "Management",
+   "Cooking",
+   "Economy",
+   "Relaxing",
+   "Capitalism",
+   "Casual",
+   "Decorating",
+   "Crafting",
+   "Simulation",
+   "Indie",
+   "Atmospheric",
+   "Resource Management"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "797400": {
+  "name": "Railroad Corporation",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/797400/header.jpg?t=1732033436",
+  "release_date": "2019-11-18",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2019-05-27",
+  "steam_tags": [
+   "Strategy",
+   "Trains",
+   "Management",
+   "Simulation",
+   "Historical",
+   "Transportation",
+   "Economy",
+   "Multiplayer",
+   "Real-Time with Pause",
+   "Sandbox",
+   "Building",
+   "Competitive",
+   "Singleplayer",
+   "Western",
+   "Realistic"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "5165580": {
+  "name": "Automotive Tycoon",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165580/0ee5df5088d043b068f0879685b8590c62fdfe71/header.jpg?t=1796397086",
+  "release_date": "2026-11-25",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-11-26",
+  "steam_tags": [
+   "Simulation",
+   "Strategy",
+   "Turn-Based Strategy",
+   "Turn-Based Tactics",
+   "2D",
+   "Economy",
+   "Historical",
+   "Management",
+   "Organizing",
+   "Automation",
+   "Choices Matter",
+   "Indie",
+   "Racing",
+   "Inventory Management",
+   "Resource Management"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "2484890": {
+  "name": "Deeper Still",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2484890/8aa2bbf73d7c56aaa98ddf7003e2284fe741b1e9/header.jpg?t=1796835647",
+  "release_date": "2026-12-09",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2026-12-09",
+  "steam_tags": [
+   "Violent",
+   "Action",
+   "Gore",
+   "Surreal",
+   "Immersive Sim",
+   "Indie",
+   "FPS",
+   "Psychological Horror",
+   "Psychedelic",
+   "Fast-Paced",
+   "Shooter",
+   "First-Person",
+   "Dystopian",
+   "Retro",
+   "Post-apocalyptic"
+  ],
+  "tags_fetched": "2026-12-10"
+ },
+ "1584090": {
+  "name": "Touhou Mystia's Izakaya",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584090/header.jpg?t=1788596587",
+  "release_date": "2021-10-01",
+  "coming_soon": false,
+  "fetched": "2026-12-10",
+  "first_review": "2021-06-16",
+  "steam_tags": [
+   "Pixel Graphics",
+   "Casual",
+   "Simulation",
+   "RPG",
+   "Time Management",
+   "Faith",
+   "Cooking",
+   "Anime",
+   "Comedy",
+   "JRPG",
+   "2D",
+   "Capitalism",
+   "Incremental",
+   "Female Protagonist",
+   "Story Rich"
+  ],
+  "tags_fetched": "2026-12-10"
  }
 }
