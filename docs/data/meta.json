@@ -514,8 +514,8 @@
   "first_review": "2017-12-01",
   "steam_tags": [
    "Strategy",
-   "Base Building",
    "Simulation",
+   "Base Building",
    "City Builder",
    "Grand Strategy",
    "Colony Sim",
@@ -529,7 +529,7 @@
    "Open World",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-12"
  },
  "1162750": {
   "name": "Songs of Syx",
@@ -987,7 +987,7 @@
    "Indie",
    "Transportation"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "2934220": {
   "name": "Monsters are Coming!",
@@ -1967,7 +1967,7 @@
    "Funny",
    "Colorful"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "701160": {
   "name": "Kingdom Two Crowns",
@@ -2019,11 +2019,11 @@
    "Historical",
    "Sandbox",
    "Open World",
-   "Survival",
    "Roguelite",
+   "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-12"
  },
  "2438680": {
   "name": "Airborne Empire",
@@ -2155,15 +2155,15 @@
    "Building",
    "War",
    "Sandbox",
-   "Tower Defense",
    "RTS",
+   "Tower Defense",
    "Base Building",
    "Economy",
    "PvP",
    "2D",
    "Historical"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "1368140": {
   "name": "Corsair Cove",
@@ -5093,7 +5093,7 @@
    "Transportation",
    "3D"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-12"
  },
  "1172710": {
   "name": "Dune: Awakening",
@@ -5174,10 +5174,10 @@
    "PvE",
    "First-Person",
    "Space",
-   "Realistic",
-   "Sandbox"
+   "Sandbox",
+   "Realistic"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "2679100": {
   "name": "Witchspire",
@@ -5793,7 +5793,7 @@
    "Adventure",
    "Management"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "600480": {
   "name": "Megaquarium",
@@ -5961,7 +5961,7 @@
    "Arcade",
    "Cute"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-12"
  },
  "3547270": {
   "name": "Worming from Home",
@@ -6184,7 +6184,7 @@
    "Capitalism",
    "Management"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "4381180": {
   "name": "Coin Harvest",
@@ -8862,7 +8862,7 @@
    "Character Customization",
    "PvP"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-12"
  },
  "2928410": {
   "name": "Under Par Golf Architect",
@@ -9254,7 +9254,7 @@
    "Tutorial",
    "Time Management"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-12"
  },
  "4917510": {
   "name": "Click&Fix",
@@ -20325,23 +20325,23 @@
   "fetched": "2026-11-27",
   "first_review": "2022-11-15",
   "steam_tags": [
+   "Online Co-Op",
    "Extraction Shooter",
-   "Survival",
-   "Post-apocalyptic",
-   "Looter Shooter",
-   "Pixel Graphics",
-   "Top-Down",
-   "Shooter",
-   "Open World",
-   "Singleplayer",
-   "Action",
-   "Indie",
    "Adventure",
-   "Loot",
+   "Action",
+   "Looter Shooter",
+   "Top-Down Shooter",
+   "Shooter",
+   "Survival",
    "Exploration",
-   "Simulation"
+   "Gun Customization",
+   "Base Building",
+   "Funny",
+   "Action-Adventure",
+   "Sandbox",
+   "Post-apocalyptic"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "1705140": {
   "name": "Final Profit: A Shop RPG",
@@ -20425,7 +20425,7 @@
    "Moddable",
    "Indie"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-12"
  },
  "2789460": {
   "name": "Ale Abbey - Monastery Brewery Tycoon",
