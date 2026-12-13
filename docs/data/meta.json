@@ -1402,12 +1402,12 @@
    "Singleplayer",
    "Sandbox",
    "Adventure",
-   "Action-Adventure",
    "Automation",
+   "Action-Adventure",
    "Co-op",
    "Exploration"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "1313140": {
   "name": "Cult of the Lamb",
@@ -5277,19 +5277,19 @@
    "Survival",
    "Open World Survival Craft",
    "Online Co-Op",
-   "Crafting",
-   "Exploration",
    "Multiplayer",
+   "Exploration",
+   "Crafting",
+   "Co-op",
    "Building",
    "Post-apocalyptic",
-   "Co-op",
    "Open World",
    "Action",
    "Third Person",
    "Action-Adventure",
    "Adventure"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "346110": {
   "name": "ARK: Survival Evolved",
@@ -5457,7 +5457,7 @@
    "Building",
    "Choose Your Own Adventure"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-13"
  },
  "2295060": {
   "name": "Beyond These Stars",
@@ -5877,7 +5877,7 @@
    "Simulation",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-13"
  },
  "4173620": {
   "name": "I Know a Guy: Shady Life Simulator",
@@ -6946,11 +6946,11 @@
    "Casual",
    "Family Friendly",
    "MMORPG",
-   "Capitalism",
    "Female Protagonist",
+   "Capitalism",
    "Story Rich"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-13"
  },
  "2400510": {
   "name": "Dungeons & Degenerate Gamblers",
@@ -7078,8 +7078,8 @@
    "3D Fighter",
    "Action-Adventure",
    "Beat 'em up",
-   "Interactive Fiction",
    "Shooter",
+   "Interactive Fiction",
    "Collectathon",
    "Exploration",
    "Shoot 'Em Up",
@@ -7090,7 +7090,7 @@
    "Third Person",
    "Assassins"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-13"
  },
  "481510": {
   "name": "Night in the Woods",
@@ -8008,13 +8008,13 @@
    "Economy",
    "Job Simulator",
    "Choices Matter",
-   "Story Rich",
    "Resource Management",
+   "Story Rich",
    "Sci-fi",
    "RPG",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "940230": {
   "name": "Geoplanetical",
@@ -8028,19 +8028,19 @@
   "steam_tags": [
    "Political Sim",
    "Simulation",
-   "Sandbox",
    "Capitalism",
+   "Sandbox",
    "Management",
    "Economy",
    "3D",
+   "Singleplayer",
    "Tactical",
    "Indie",
    "Early Access",
-   "Singleplayer",
    "Artificial Intelligence",
    "Grand Strategy"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "1167820": {
   "name": "Airport Contraband",
@@ -8460,7 +8460,7 @@
    "Real Time Tactics",
    "Space"
   ],
-  "tags_fetched": "2026-10-30"
+  "tags_fetched": "2026-12-13"
  },
  "3133060": {
   "name": "Gnomes",
@@ -9674,7 +9674,7 @@
    "Medieval",
    "Tactical RPG"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-13"
  },
  "1858720": {
   "name": "Message From Aliens",
@@ -11294,7 +11294,7 @@
    "Realistic",
    "Resource Management"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-13"
  },
  "4904200": {
   "name": "Civitas: World Simulator",
@@ -13722,13 +13722,13 @@
    "Sandbox",
    "Indie",
    "Isometric",
-   "Comedy",
    "Economy",
+   "Comedy",
    "Top-Down",
    "City Builder",
    "Cozy"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "2860490": {
   "name": "Warota: I Live Next to The Demon King's Castle LOL",
@@ -13868,7 +13868,7 @@
    "Top-Down",
    "3D"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "860890": {
   "name": "Factory Town",
@@ -13952,7 +13952,7 @@
    "Driving",
    "Economy"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "4943970": {
   "name": "Franchise Hockey Manager 13",
@@ -14064,7 +14064,7 @@
    "PvE",
    "Open World"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "4932820": {
   "name": "Bottle Flip Inc",
@@ -14232,7 +14232,7 @@
    "Automation",
    "Family Friendly"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "3124550": {
   "name": "Liquor Store Simulator",
@@ -20785,11 +20785,11 @@
    "Exploration",
    "Economy",
    "Immersive Sim",
-   "Time Management",
+   "Pixel Graphics",
    "3D",
-   "Pixel Graphics"
+   "Time Management"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-13"
  },
  "2431590": {
   "name": "Starship Crafter",
@@ -24464,5 +24464,33 @@
    "Investigation"
   ],
   "tags_fetched": "2026-12-11"
+ },
+ "3591010": {
+  "name": "Sea Drillers",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3591010/03be5863e3791cbdf75bc9d13bca27e012a687f4/header.jpg?t=1797018851",
+  "release_date": "2026-12-11",
+  "coming_soon": false,
+  "fetched": "2026-12-13",
+  "first_review": "2026-12-12",
+  "steam_tags": [
+   "Simulation",
+   "Strategy",
+   "City Builder",
+   "Colony Sim",
+   "RTS",
+   "Sandbox",
+   "Shooter",
+   "Immersive Sim",
+   "Real Time Tactics",
+   "3D",
+   "Cartoony",
+   "Isometric",
+   "Building",
+   "Capitalism",
+   "Destruction"
+  ],
+  "tags_fetched": "2026-12-13"
  }
 }
