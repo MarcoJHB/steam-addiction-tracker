@@ -1239,7 +1239,7 @@
    "Resource Management",
    "Fantasy"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-14"
  },
  "1588530": {
   "name": "Dungeon Alchemist",
@@ -2443,7 +2443,7 @@
    "Casual",
    "Simulation"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-14"
  },
  "3024130": {
   "name": "PAO PAO",
@@ -6128,7 +6128,7 @@
    "Isometric",
    "City Builder"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-14"
  },
  "4356780": {
   "name": "Screen Stocks",
@@ -6782,7 +6782,7 @@
    "First-Person",
    "Colorful"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-14"
  },
  "3180150": {
   "name": "Mall Simulator",
@@ -7447,14 +7447,14 @@
    "Realistic",
    "Simulation",
    "Post-apocalyptic",
-   "Procedural Generation",
    "Adventure",
+   "Procedural Generation",
    "Crafting",
    "Sandbox",
    "Choose Your Own Adventure",
    "Base Building"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-14"
  },
  "4984870": {
   "name": "Selkie's Salvage&Co.",
@@ -10010,7 +10010,7 @@
    "Action",
    "Science"
   ],
-  "tags_fetched": "2026-11-03"
+  "tags_fetched": "2026-12-14"
  },
  "4362170": {
   "name": "Feed The Forest",
@@ -10458,7 +10458,7 @@
    "Time Management",
    "Cute"
   ],
-  "tags_fetched": "2026-11-18"
+  "tags_fetched": "2026-12-14"
  },
  "1454970": {
   "name": "New Tales from the Borderlands",
@@ -14442,8 +14442,8 @@
   "steam_tags": [
    "Strategy",
    "Tower Defense",
-   "Outbreak Sim",
    "Zombies",
+   "Outbreak Sim",
    "Top-Down",
    "2D",
    "Singleplayer",
@@ -14451,12 +14451,12 @@
    "Military",
    "Simulation",
    "Management",
+   "Artificial Intelligence",
    "Early Access",
    "War",
-   "Artificial Intelligence",
    "Co-op"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-14"
  },
  "2174510": {
   "name": "Backseat Champions",
@@ -14497,8 +14497,9 @@
   "first_review": "2026-11-13",
   "steam_tags": [
    "Online Co-Op",
-   "Building",
    "Automation",
+   "Building",
+   "Incremental",
    "Simulation",
    "Base Building",
    "Funny",
@@ -14509,10 +14510,9 @@
    "First-Person",
    "Management",
    "3D",
-   "Indie",
    "Historical"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-14"
  },
  "4599880": {
   "name": "Grandma Left Me A Building",
@@ -18159,7 +18159,7 @@
    "Tutorial",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-21"
+  "tags_fetched": "2026-12-14"
  },
  "2119830": {
   "name": "MISERY",
@@ -24492,5 +24492,199 @@
    "Destruction"
   ],
   "tags_fetched": "2026-12-13"
+ },
+ "5497770": {
+  "name": "Slimetopia",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497770/34ec961015794927d61c90d05231df33d01d3a18/header.jpg?t=1797261749",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Casual",
+   "Incremental",
+   "City Builder",
+   "Management",
+   "Idler",
+   "Simulation",
+   "Building",
+   "Cute",
+   "Tower Defense",
+   "Crafting",
+   "Base Building",
+   "Resource Management",
+   "Cozy",
+   "Family Friendly",
+   "Fantasy"
+  ],
+  "tags_fetched": "2026-12-14"
+ },
+ "5533400": {
+  "name": "Dropnauts",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797271287",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Strategy",
+   "Colony Sim",
+   "Space Sim",
+   "RTS",
+   "Tactical RPG",
+   "Sci-fi",
+   "Real Time Tactics",
+   "Roguelike",
+   "2.5D",
+   "Isometric",
+   "Pixel Graphics",
+   "Top-Down",
+   "Voxel",
+   "Aliens",
+   "Building"
+  ],
+  "tags_fetched": "2026-12-14"
+ },
+ "4551060": {
+  "name": "Salt and Soil: A Frontier Family Sim",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4551060/032845633bfbead3cdca6e61e29e8b9622e2ae65/header.jpg?t=1797265446",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Early Access",
+   "Colony Sim",
+   "Base Building",
+   "Immersive Sim",
+   "Survival",
+   "Pixel Graphics",
+   "Simulation",
+   "Strategy",
+   "Open World",
+   "2D",
+   "Turn-Based Strategy",
+   "Historical",
+   "Roguelite",
+   "PvE",
+   "Western"
+  ],
+  "tags_fetched": "2026-12-14"
+ },
+ "2413370": {
+  "name": "Tribes of the Ridge",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2413370/0c1aeefbe29abc2e753b659753997f9449867c2a/header.jpg?t=1797242431",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Colony Sim",
+   "City Builder",
+   "Survival",
+   "2D",
+   "Base Building",
+   "Minimalist",
+   "Indie",
+   "Economy",
+   "Strategy",
+   "Building",
+   "Crafting",
+   "Resource Management",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-14"
+ },
+ "3447800": {
+  "name": "Recycle Rivals",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447800/f17227803f57281d2746ec12b5231d2eb74f49b2/header.jpg?t=1797271075",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Hobby Sim",
+   "Job Simulator",
+   "Design & Illustration",
+   "Sandbox",
+   "Automation",
+   "Building",
+   "Crafting",
+   "Driving",
+   "Management",
+   "Economy",
+   "Simulation",
+   "PvP",
+   "Character Customization",
+   "3D",
+   "First-Person"
+  ],
+  "tags_fetched": "2026-12-14"
+ },
+ "590830": {
+  "name": "s&box",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/950e1a6fc78471d0e622e7f1c41ef2532b0e4ec3/header.jpg?t=1797267852",
+  "release_date": "2026-04-28",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-04-28",
+  "steam_tags": [
+   "Sandbox",
+   "Game Development",
+   "Building",
+   "Casual",
+   "Action",
+   "Shooter",
+   "3D Platformer",
+   "FPS",
+   "3D",
+   "Third-Person Shooter",
+   "First-Person",
+   "Stylized",
+   "Third Person",
+   "Funny",
+   "PvP"
+  ],
+  "tags_fetched": "2026-12-14"
+ },
+ "4986850": {
+  "name": "Click Clock",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986850/202fa64d742e70721f737cfbc97cce20382836aa/header.jpg?t=1797271672",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-14",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Incremental",
+   "Idler",
+   "3D",
+   "First-Person",
+   "Psychological Horror",
+   "Horror",
+   "Atmospheric",
+   "Surreal",
+   "Dark Humor",
+   "Multiple Endings",
+   "Simulation",
+   "Sandbox",
+   "Casual",
+   "Singleplayer",
+   "Relaxing"
+  ],
+  "tags_fetched": "2026-12-14"
  }
 }
