@@ -1211,7 +1211,7 @@
    "Atmospheric",
    "Transportation"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "975370": {
   "name": "Dwarf Fortress",
@@ -1687,7 +1687,7 @@
    "Tactical RPG",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-11-13"
+  "tags_fetched": "2026-12-16"
  },
  "3590290": {
   "name": "DIVE or DIE - Children of Rain",
@@ -1799,7 +1799,7 @@
    "Resource Management",
    "3D"
   ],
-  "tags_fetched": "2026-11-30"
+  "tags_fetched": "2026-12-16"
  },
  "1029780": {
   "name": "Going Medieval",
@@ -3917,7 +3917,7 @@
    "Casual",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "4364930": {
   "name": "Birb",
@@ -4045,8 +4045,8 @@
    "Automation",
    "Crafting",
    "Open World",
-   "Open World Survival Craft",
    "Building",
+   "Open World Survival Craft",
    "Exploration",
    "Survival",
    "Adventure",
@@ -4057,7 +4057,7 @@
    "RPG",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-30"
+  "tags_fetched": "2026-12-16"
  },
  "293760": {
   "name": "Automation - The Car Company Tycoon Game",
@@ -4212,8 +4212,8 @@
    "Incremental",
    "Idler",
    "Automation",
-   "Pixel Graphics",
    "Economy",
+   "Pixel Graphics",
    "Simulation",
    "Resource Management",
    "Gambling",
@@ -4225,7 +4225,7 @@
    "2D",
    "Sandbox"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-16"
  },
  "4614210": {
   "name": "Crack the Pack",
@@ -4505,7 +4505,7 @@
    "Relaxing",
    "Strategy"
   ],
-  "tags_fetched": "2026-11-30"
+  "tags_fetched": "2026-12-16"
  },
  "3846120": {
   "name": "MineMogul",
@@ -4533,7 +4533,7 @@
    "Underground",
    "Casual"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "4170200": {
   "name": "Data Center",
@@ -5429,7 +5429,7 @@
    "Singleplayer",
    "First-Person"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "916440": {
   "name": "Anno 1800",
@@ -6698,7 +6698,7 @@
    "Space Sim",
    "3D"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "2237970": {
   "name": "Outpath",
@@ -7118,7 +7118,7 @@
    "Mystery",
    "Platformer"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1449110": {
   "name": "The Outer Worlds 2",
@@ -7398,7 +7398,7 @@
    "Survival",
    "Post-apocalyptic"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1324130": {
   "name": "Stranded: Alien Dawn",
@@ -7818,7 +7818,7 @@
    "2D",
    "Minimalist"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-12-16"
  },
  "2276930": {
   "name": "Chillquarium",
@@ -9030,7 +9030,7 @@
    "Sandbox",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "979110": {
   "name": "Space Haven",
@@ -9107,14 +9107,14 @@
    "Indie",
    "3D",
    "Atmospheric",
-   "Casual",
    "Creature Collector",
+   "Casual",
    "Economy",
    "First-Person",
    "Funny",
    "Hand-drawn"
   ],
-  "tags_fetched": "2026-11-30"
+  "tags_fetched": "2026-12-16"
  },
  "5304530": {
   "name": "AUTOMATE DEATH",
@@ -9814,7 +9814,7 @@
    "Singleplayer",
    "Adventure"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "3159330": {
   "name": "Assassin’s Creed Shadows",
@@ -10542,7 +10542,7 @@
    "Singleplayer",
    "Soundtrack"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-16"
  },
  "569480": {
   "name": "Kingdoms and Castles",
@@ -10930,7 +10930,7 @@
    "Colorful",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-11-04"
+  "tags_fetched": "2026-12-16"
  },
  "4779470": {
   "name": "Walkers",
@@ -12118,23 +12118,23 @@
   "fetched": "2026-11-07",
   "first_review": "2024-04-02",
   "steam_tags": [
+   "Early Access",
    "Strategy",
    "RTS",
    "Base Building",
+   "Action RTS",
    "Tower Defense",
    "Zombies",
-   "Real-Time with Pause",
-   "City Builder",
-   "Action RTS",
+   "Real Time Tactics",
+   "Old School",
    "Colony Sim",
+   "City Builder",
    "Resource Management",
+   "Tactical",
    "Survival",
-   "Sandbox",
-   "War",
-   "Post-apocalyptic",
-   "Procedural Generation"
+   "War"
   ],
-  "tags_fetched": "2026-11-07"
+  "tags_fetched": "2026-12-16"
  },
  "2292800": {
   "name": "Blacksmith Master",
@@ -13170,7 +13170,7 @@
    "Multiplayer",
    "Controller"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-16"
  },
  "4335460": {
   "name": "BOXROOM",
@@ -13896,7 +13896,7 @@
    "Moddable",
    "Trains"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "4459590": {
   "name": "Slotbound",
@@ -20700,12 +20700,12 @@
    "Science",
    "Resource Management",
    "Sci-fi",
-   "Open World",
    "Zoo",
+   "Open World",
    "City Builder",
    "3D"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-16"
  },
  "2553040": {
   "name": "Nested Lands",
@@ -21265,7 +21265,7 @@
    "Voxel",
    "RPG"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "300570": {
   "name": "Infinifactory",
@@ -21293,7 +21293,7 @@
    "Great Soundtrack",
    "Strategy"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "344850": {
   "name": "Big Pharma",
@@ -21321,7 +21321,7 @@
    "2D",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "574720": {
   "name": "Little Big Workshop",
@@ -21349,7 +21349,7 @@
    "Base Building",
    "Funny"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "591370": {
   "name": "Production Line : Car factory simulation",
@@ -21377,7 +21377,7 @@
    "Realistic",
    "Replay Value"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "732050": {
   "name": "Voxel Tycoon",
@@ -21405,7 +21405,7 @@
    "Cute",
    "Relaxing"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "979120": {
   "name": "Autonauts",
@@ -21433,7 +21433,7 @@
    "Management",
    "Agriculture"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1127400": {
   "name": "Mindustry",
@@ -21461,7 +21461,7 @@
    "PvE",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1318690": {
   "name": "shapez",
@@ -21489,7 +21489,7 @@
    "Moddable",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1450900": {
   "name": "Desynced",
@@ -21509,15 +21509,15 @@
    "City Builder",
    "Sci-fi",
    "RTS",
-   "Simulation",
    "Multiplayer",
+   "Simulation",
    "Survival",
    "Building",
    "Management",
    "Resource Management",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1457320": {
   "name": "Techtonica",
@@ -21545,7 +21545,7 @@
    "First-Person",
    "Co-op"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1501610": {
   "name": "Nova Lands",
@@ -21573,7 +21573,7 @@
    "Building",
    "2D"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1511460": {
   "name": "InfraSpace",
@@ -21601,7 +21601,7 @@
    "Crafting",
    "Moddable"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "1817800": {
   "name": "Oddsparks: An Automation Adventure",
@@ -21629,7 +21629,7 @@
    "RTS",
    "City Builder"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "5279840": {
   "name": "SCRAPSCRAP",
@@ -21642,22 +21642,22 @@
   "first_review": "2026-12-01",
   "steam_tags": [
    "Simulation",
-   "Action-Adventure",
    "Incremental",
    "Exploration",
+   "Action-Adventure",
    "3D",
    "First-Person",
-   "Futuristic",
    "Post-apocalyptic",
+   "Futuristic",
    "Automation",
-   "Controller",
    "Physics",
    "Singleplayer",
+   "Cleaning",
+   "Controller",
    "Collectathon",
-   "Immersive Sim",
    "Job Simulator"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-16"
  },
  "2464880": {
   "name": "Terracards",
@@ -24686,5 +24686,313 @@
    "Relaxing"
   ],
   "tags_fetched": "2026-12-14"
+ },
+ "3216520": {
+  "name": "Sandcastle",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1797358769",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Sandbox",
+   "Casual",
+   "Simulation",
+   "Relaxing",
+   "Physics",
+   "Hidden Object",
+   "Top-Down",
+   "Indie",
+   "Building",
+   "Colorful",
+   "City Builder",
+   "Decorating",
+   "Cozy",
+   "3D",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "5578780": {
+  "name": "DYNASTY: Silk & Blood",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578780/130c6b953043cd6c5183efea3d70613f9abee056/header.jpg?t=1797356442",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Simulation",
+   "Strategy",
+   "Dating Sim",
+   "Job Simulator",
+   "Life Sim",
+   "City Builder",
+   "Time Management",
+   "2.5D",
+   "1980s",
+   "Building",
+   "Capitalism",
+   "Crafting",
+   "Character Customization",
+   "Resource Management",
+   "Choices Matter"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "3474890": {
+  "name": "SuperCitycon",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3474890/97abcdb56994be77943907711b9519a2e1a3d11e/header.jpg?t=1797350176",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Early Access",
+   "City Builder",
+   "Building",
+   "Sandbox",
+   "Simulation",
+   "Management",
+   "Voxel",
+   "Strategy",
+   "Resource Management",
+   "Economy",
+   "Relaxing",
+   "Transportation",
+   "Isometric",
+   "Stylized",
+   "3D"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "3710840": {
+  "name": "House Flipper Remastered Collection",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710840/7ac08c1fea320a93dfb9c834e89cc35a11975466/header.jpg?t=1797244164",
+  "release_date": "2026-06-04",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-06-04",
+  "steam_tags": [
+   "Simulation",
+   "Design & Illustration",
+   "Decorating",
+   "Cleaning",
+   "Building",
+   "Casual",
+   "Sandbox",
+   "Immersive Sim",
+   "Economy",
+   "3D",
+   "Management",
+   "Family Friendly",
+   "Realistic",
+   "Moddable",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "5499680": {
+  "name": "Beer Thirty",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499680/cd83d4c236a8fc90523550d294cc66a55fc32bb1/header.jpg?t=1797256719",
+  "release_date": "2026-12-14",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-14",
+  "steam_tags": [
+   "Online Co-Op",
+   "Comedy",
+   "Simulation",
+   "Crime",
+   "Sandbox",
+   "Funny",
+   "Economy",
+   "Time Management",
+   "Action",
+   "Shop Keeper",
+   "Resource Management",
+   "Exploration",
+   "3D",
+   "Stylized",
+   "Combat"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "5511320": {
+  "name": "Hay in a Needlestack",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511320/7dc73be07fe179d5e7bb9fcc64e7cc9731130c20/header.jpg?t=1797362946",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Early Access",
+   "Co-op",
+   "Job Simulator",
+   "Online Co-Op",
+   "Gore",
+   "Comedy",
+   "Simulation",
+   "Casual",
+   "Automation",
+   "First-Person",
+   "Crafting",
+   "Sandbox",
+   "Multiplayer",
+   "Dark Humor",
+   "Resource Management"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "5246700": {
+  "name": "Defilade",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Strategy",
+   "RTS",
+   "Action RTS",
+   "Tactical",
+   "War",
+   "Old School",
+   "Base Building",
+   "Artificial Intelligence",
+   "Resource Management",
+   "Isometric",
+   "Singleplayer",
+   "Real Time Tactics",
+   "Modern",
+   "Early Access",
+   "Violent"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "4806510": {
+  "name": "Island Miner",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806510/bc5b56b9c164def40f8588e20f58c4084fb079b0/header.jpg?t=1797348766",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Simulation",
+   "Automation",
+   "Strategy",
+   "Economy",
+   "Mining",
+   "Capitalism",
+   "Procedural Generation",
+   "Puzzle",
+   "Management",
+   "Cozy",
+   "Relaxing",
+   "Colorful",
+   "Stylized",
+   "Nature",
+   "Atmospheric"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "2896570": {
+  "name": "Empire Builder",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2896570/cb8e474d8e141c7c768a75ca33bf0a94ebbcf3a9/header.jpg?t=1797355121",
+  "release_date": "2025-11-20",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2025-11-20",
+  "steam_tags": [
+   "Board Game",
+   "Strategy",
+   "Tabletop",
+   "Trains",
+   "Economy",
+   "Management",
+   "Capitalism",
+   "Multiplayer",
+   "2D",
+   "Top-Down",
+   "Casual",
+   "Building",
+   "Transportation",
+   "Choices Matter",
+   "Hex Grid"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "3339330": {
+  "name": "Junkyard Builder",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3339330/6f59b3bf4f3bc9ea8dcb6ed90e6ca6b57abe9cd8/header_alt_assets_4.jpg?t=1797363985",
+  "release_date": "2026-04-08",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2025-04-08",
+  "steam_tags": [
+   "Simulation",
+   "Management",
+   "First-Person",
+   "Casual",
+   "Life Sim",
+   "Family Friendly",
+   "Immersive Sim",
+   "Relaxing",
+   "Sandbox",
+   "Economy",
+   "Resource Management",
+   "Automation",
+   "Realistic",
+   "3D",
+   "Capitalism"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "5522710": {
+  "name": "Shield Line: Riot Police Tactics",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522710/3f305c539b8fcd924ec8c2303023ac50071bd833/header.jpg?t=1797335996",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "RTS",
+   "Strategy",
+   "Real Time Tactics",
+   "Tactical",
+   "Simulation",
+   "3D",
+   "Top-Down",
+   "Realistic",
+   "Choices Matter",
+   "Action",
+   "Modern",
+   "Indie",
+   "Resource Management",
+   "Singleplayer",
+   "Management"
+  ],
+  "tags_fetched": "2026-12-16"
  }
 }
