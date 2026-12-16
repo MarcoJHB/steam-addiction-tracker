@@ -6268,7 +6268,7 @@
    "Shop Keeper",
    "Automation"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-16"
  },
  "1602000": {
   "name": "Hotel Architect",
@@ -7258,7 +7258,7 @@
    "Co-op",
    "Real Time Tactics"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-16"
  },
  "4911050": {
   "name": "The Horde of Gorak",
@@ -15438,15 +15438,15 @@
    "Crafting",
    "Mars",
    "Exploration",
-   "Sci-fi",
    "Space",
+   "Sci-fi",
    "Simulation",
    "Resource Management",
    "First-Person",
    "Realistic",
-   "Atmospheric"
+   "Adventure"
   ],
-  "tags_fetched": "2026-11-17"
+  "tags_fetched": "2026-12-16"
  },
  "1258080": {
   "name": "Shop Titans",
@@ -17851,7 +17851,7 @@
    "Co-op",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-16"
  },
  "1162860": {
   "name": "Keepsake County",
@@ -24992,6 +24992,90 @@
    "Resource Management",
    "Singleplayer",
    "Management"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "4910350": {
+  "name": "Antopolis: The Ant Colony Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4910350/b3cc4a66416b3a4809b4f56e50d63fb8c116f005/header.jpg?t=1797428092",
+  "release_date": "2026-12-16",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-16",
+  "steam_tags": [
+   "Strategy",
+   "Simulation",
+   "Indie",
+   "Singleplayer",
+   "Sandbox",
+   "Underground",
+   "Colony Sim",
+   "Base Building",
+   "Management",
+   "Resource Management",
+   "Real-Time",
+   "Early Access",
+   "RTS",
+   "Grand Strategy",
+   "Nature"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "5285190": {
+  "name": "That's My Life",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5285190/89e8b8ef47574a9abd32762227dd02a990893b50/header.jpg?t=1797389740",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2026-12-16",
+  "steam_tags": [
+   "Simulation",
+   "Life Sim",
+   "RPG",
+   "Sandbox",
+   "Choices Matter",
+   "Economy",
+   "Management",
+   "Resource Management",
+   "Nonlinear",
+   "Political Sim",
+   "2D",
+   "Trading",
+   "Text-Based",
+   "Top-Down",
+   "Indie"
+  ],
+  "tags_fetched": "2026-12-16"
+ },
+ "418030": {
+  "name": "Subsistence",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418030/51ca75935cb38a5c893a756ebac206e7a23f47b8/header_alt_assets_19.jpg?t=1792259683",
+  "release_date": "2016-10-25",
+  "coming_soon": false,
+  "fetched": "2026-12-16",
+  "first_review": "2016-10-25",
+  "steam_tags": [
+   "Open World Survival Craft",
+   "Survival",
+   "Multiplayer",
+   "Crafting",
+   "Open World",
+   "Building",
+   "Base Building",
+   "Sandbox",
+   "Co-op",
+   "Singleplayer",
+   "Early Access",
+   "Action",
+   "First-Person",
+   "Adventure",
+   "Online Co-Op"
   ],
   "tags_fetched": "2026-12-16"
  }
