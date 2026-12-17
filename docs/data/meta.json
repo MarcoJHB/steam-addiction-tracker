@@ -2135,7 +2135,7 @@
    "Real-Time with Pause",
    "Difficult"
   ],
-  "tags_fetched": "2026-11-30"
+  "tags_fetched": "2026-12-17"
  },
  "3024040": {
   "name": "Stronghold Crusader: Definitive Edition",
@@ -5373,7 +5373,7 @@
    "Survival Horror",
    "Action"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-17"
  },
  "3041230": {
   "name": "Windrose",
@@ -6408,7 +6408,7 @@
    "Romance",
    "Time Management"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-17"
  },
  "2085660": {
   "name": "Devices Tycoon",
@@ -8292,7 +8292,7 @@
    "Singleplayer",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-10-29"
+  "tags_fetched": "2026-12-17"
  },
  "4225400": {
   "name": "I.T. Never Ends",
@@ -11644,8 +11644,8 @@
   "steam_tags": [
    "Early Access",
    "Strategy",
-   "Simulation",
    "City Builder",
+   "Simulation",
    "Economy",
    "Building",
    "Medieval",
@@ -11658,7 +11658,7 @@
    "Stylized",
    "Colorful"
   ],
-  "tags_fetched": "2026-11-06"
+  "tags_fetched": "2026-12-17"
  },
  "16810": {
   "name": "Sid Meier's Civilization IV: Colonization",
@@ -18271,7 +18271,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-22"
+  "tags_fetched": "2026-12-17"
  },
  "1422440": {
   "name": "Cataclismo",
@@ -19697,7 +19697,7 @@
    "War",
    "Economy"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-17"
  },
  "4971710": {
   "name": "Fruit Store Simulator",
@@ -25078,5 +25078,285 @@
    "Online Co-Op"
   ],
   "tags_fetched": "2026-12-16"
+ },
+ "4262310": {
+  "name": " All Hail the Orb",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262310/a0d4db3b46f4ce530f3235dc06411c1c40aadde3/header.jpg?t=1797273786",
+  "release_date": "2026-04-20",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-04-20",
+  "steam_tags": [
+   "Exploration",
+   "Incremental",
+   "Simulation",
+   "Automation",
+   "Colony Sim",
+   "Idler",
+   "2D",
+   "Relaxing",
+   "Casual",
+   "Choices Matter",
+   "Pixel Graphics",
+   "Atmospheric",
+   "Comedy",
+   "Singleplayer",
+   "Indie"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "5460910": {
+  "name": "Mayday Airways",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460910/4e159bfcfbb59cd9cd86d1d1b7a2ed2a85713e1b/header.jpg?t=1796561085",
+  "release_date": "2026-12-01",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-01",
+  "steam_tags": [
+   "Multiplayer",
+   "Online Co-Op",
+   "Action",
+   "Co-op",
+   "Adventure",
+   "Funny",
+   "Casual",
+   "Comedy",
+   "Flight",
+   "Indie",
+   "Physics",
+   "First-Person",
+   "Party Game",
+   "3D",
+   "Simulation"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "5589520": {
+  "name": "50 Trillion Grains Of Sand",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589520/1ccbf518d8d5b1df15b5103c9ddb54ea6f134756/header.jpg?t=1797443514",
+  "release_date": "2026-12-16",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-16",
+  "steam_tags": [
+   "Incremental",
+   "Simulation",
+   "Mining",
+   "Online Co-Op",
+   "Co-op",
+   "Physics",
+   "Casual",
+   "Automation",
+   "First-Person",
+   "Resource Management",
+   "Mythology",
+   "Relaxing",
+   "Character Customization",
+   "Job Simulator",
+   "Multiplayer"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "1459800": {
+  "name": "Fakutori",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459800/3a1453dd76373b162be19af64150865c3c7dfc27/header_alt_assets_1.jpg?t=1797444367",
+  "release_date": "2026-12-16",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-16",
+  "steam_tags": [
+   "Simulation",
+   "Automation",
+   "Sandbox",
+   "Building",
+   "Resource Management",
+   "Crafting",
+   "2D",
+   "Cute",
+   "Space",
+   "Relaxing",
+   "Singleplayer",
+   "Colorful",
+   "Idler",
+   "Comic Book",
+   "Funny"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "5628850": {
+  "name": "The Misprint: One in a Million Words",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628850/54b06adbe6ced91ccc3cda0ee58a828bc4cef4f2/header.jpg?t=1797442878",
+  "release_date": "2026-12-16",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-16",
+  "steam_tags": [
+   "Casual",
+   "Simulation",
+   "Hidden Object",
+   "Organizing",
+   "Automation",
+   "Cozy",
+   "Relaxing",
+   "Incremental",
+   "Puzzle",
+   "Collectathon",
+   "Idler",
+   "3D",
+   "Indie",
+   "First-Person",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "5609150": {
+  "name": "Earth-ish",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609150/d66e99bce31e1a04110d464d40b6b68953ae64fb/header.jpg?t=1797444137",
+  "release_date": "2026-12-16",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-16",
+  "steam_tags": [
+   "Online Co-Op",
+   "Building",
+   "Automation",
+   "Sandbox",
+   "Funny",
+   "Simulation",
+   "Casual",
+   "Co-op",
+   "Multiplayer",
+   "First-Person",
+   "Exploration",
+   "Open World",
+   "Third Person",
+   "God Game",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "3054690": {
+  "name": "NORSE: Oath of Blood",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3054690/6407826c28554564b7eeb8f1b65789310b261c95/header.jpg?t=1784206121",
+  "release_date": "2026-02-17",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-02-17",
+  "steam_tags": [
+   "Turn-Based Tactics",
+   "Turn-Based Strategy",
+   "Character Customization",
+   "Tactical RPG",
+   "Turn-Based Combat",
+   "RPG",
+   "Atmospheric",
+   "Strategy",
+   "Historical",
+   "Top-Down",
+   "Lore-Rich",
+   "Swordplay",
+   "3D",
+   "Story Rich",
+   "Base Building"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "5735060": {
+  "name": "Auto Supply Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/8d8a1eaceb61a27c27bf726e6aa1b7bbe5f466ab/header.jpg?t=1797495240",
+  "release_date": "2026-12-17",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-17",
+  "steam_tags": [
+   "Immersive Sim",
+   "Job Simulator",
+   "Shop Keeper",
+   "Sandbox",
+   "Casual",
+   "Simulation",
+   "Capitalism",
+   "Management",
+   "Economy",
+   "Trading",
+   "First-Person",
+   "Indie",
+   "3D",
+   "Relaxing",
+   "Realistic"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "5044940": {
+  "name": "Aqua Factory Simulator",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044940/b0ed86bbd5626775a58f0bb0147dd8418039e74b/header.jpg?t=1797503593",
+  "release_date": "2026-12-17",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-12-17",
+  "steam_tags": [
+   "Early Access",
+   "Automation",
+   "Job Simulator",
+   "Online Co-Op",
+   "Farming",
+   "Sandbox",
+   "Casual",
+   "Shop Keeper",
+   "Simulation",
+   "Indie",
+   "Singleplayer",
+   "Multiplayer",
+   "Time Management",
+   "Relaxing",
+   "3D"
+  ],
+  "tags_fetched": "2026-12-17"
+ },
+ "4134600": {
+  "name": "EverRail",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134600/4db9cdb9d574696eb44aade88fd485fbccb8b439/header_alt_assets_0.jpg?t=1797344399",
+  "release_date": "2026-07-20",
+  "coming_soon": false,
+  "fetched": "2026-12-17",
+  "first_review": "2026-07-20",
+  "steam_tags": [
+   "Early Access",
+   "Open World Survival Craft",
+   "Survival",
+   "Online Co-Op",
+   "Open World",
+   "Multiplayer",
+   "Building",
+   "Crafting",
+   "Base Building",
+   "Exploration",
+   "Co-op",
+   "Adventure",
+   "Difficult",
+   "Sci-fi",
+   "Sandbox"
+  ],
+  "tags_fetched": "2026-12-17"
  }
 }
