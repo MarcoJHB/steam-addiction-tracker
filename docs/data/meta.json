@@ -1099,7 +1099,7 @@
    "Capitalism",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-30"
+  "tags_fetched": "2026-12-18"
  },
  "493340": {
   "name": "Planet Coaster",
@@ -1336,8 +1336,8 @@
   "first_review": "2025-11-06",
   "steam_tags": [
    "Strategy",
-   "Simulation",
    "City Builder",
+   "Simulation",
    "Base Building",
    "Colony Sim",
    "Grand Strategy",
@@ -1351,7 +1351,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "1044720": {
   "name": "Farthest Frontier",
@@ -1491,7 +1491,7 @@
    "Crafting",
    "Management"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "2763740": {
   "name": "Revolution Idle",
@@ -1840,8 +1840,8 @@
   "first_review": "2026-03-26",
   "steam_tags": [
    "Strategy",
-   "Simulation",
    "City Builder",
+   "Simulation",
    "Base Building",
    "Grand Strategy",
    "Historical",
@@ -1855,7 +1855,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-18"
  },
  "2768380": {
   "name": "Repterra",
@@ -1939,7 +1939,7 @@
    "Atmospheric",
    "Economy"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "2213700": {
   "name": "Sintopia",
@@ -2695,7 +2695,7 @@
    "Difficult",
    "Moddable"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "568220": {
   "name": "Lobotomy Corporation | Monster Management Simulation",
@@ -2723,7 +2723,7 @@
    "Lovecraftian",
    "Anime"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-18"
  },
  "4421010": {
   "name": "Bills Must Be Paid",
@@ -4029,7 +4029,7 @@
    "Action",
    "Exploration"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-18"
  },
  "2764460": {
   "name": "Sandustry",
@@ -4917,15 +4917,15 @@
    "Crafting",
    "Online Co-Op",
    "PvE",
-   "Building",
    "Character Customization",
-   "PvP",
+   "Building",
    "Sandbox",
+   "PvP",
    "Exploration",
    "Action-Adventure",
    "Dark Fantasy"
   ],
-  "tags_fetched": "2026-10-27"
+  "tags_fetched": "2026-12-18"
  },
  "892970": {
   "name": "Valheim",
@@ -5317,7 +5317,7 @@
    "Massively Multiplayer",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "1995520": {
   "name": "Pax Dei",
@@ -7650,7 +7650,7 @@
    "Capitalism",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-11-29"
+  "tags_fetched": "2026-12-18"
  },
  "5312160": {
   "name": "Ocean Dynasty Tycoon",
@@ -7734,7 +7734,7 @@
    "Funny",
    "Dating Sim"
   ],
-  "tags_fetched": "2026-10-28"
+  "tags_fetched": "2026-12-18"
  },
  "4610080": {
   "name": "Bering Tonnage",
@@ -9086,7 +9086,7 @@
    "Retro",
    "Trading"
   ],
-  "tags_fetched": "2026-11-16"
+  "tags_fetched": "2026-12-18"
  },
  "5088440": {
   "name": "Rip It! Card Collector",
@@ -9758,7 +9758,7 @@
    "Crafting",
    "Procedural Generation"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "392160": {
   "name": "X4: Foundations",
@@ -9775,8 +9775,8 @@
    "Open World",
    "Space Sim",
    "Exploration",
-   "Sandbox",
    "4X",
+   "Sandbox",
    "Sci-fi",
    "Strategy",
    "Economy",
@@ -9786,7 +9786,7 @@
    "Singleplayer",
    "3D"
   ],
-  "tags_fetched": "2026-11-02"
+  "tags_fetched": "2026-12-18"
  },
  "1106840": {
   "name": "Hydroneer",
@@ -10143,14 +10143,14 @@
    "Singleplayer",
    "Steampunk",
    "Great Soundtrack",
-   "2D",
    "Difficult",
+   "2D",
    "Building",
    "Sandbox",
    "Hex Grid",
    "Casual"
   ],
-  "tags_fetched": "2026-11-03"
+  "tags_fetched": "2026-12-18"
  },
  "3116870": {
   "name": "Deus Mantle",
@@ -10486,7 +10486,7 @@
    "Character Customization",
    "Episodic"
   ],
-  "tags_fetched": "2026-11-03"
+  "tags_fetched": "2026-12-18"
  },
  "274500": {
   "name": "Brigador: Up-Armored Edition",
@@ -12722,7 +12722,7 @@
    "Replay Value",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-18"
  },
  "5019800": {
   "name": "System Arrival",
@@ -13448,7 +13448,7 @@
    "Fantasy",
    "Auto Battler"
   ],
-  "tags_fetched": "2026-11-12"
+  "tags_fetched": "2026-12-18"
  },
  "4683860": {
   "name": "Calmaria: Wild Growth",
@@ -15807,7 +15807,7 @@
    "Multiplayer",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "4259190": {
   "name": "Kingdom Rush 6: Genesis TD",
@@ -17696,9 +17696,9 @@
   "first_review": "2026-08-06",
   "steam_tags": [
    "Choices Matter",
+   "Visual Novel",
    "Medieval",
    "Choose Your Own Adventure",
-   "Visual Novel",
    "Indie",
    "Management",
    "Dialogue Heavy",
@@ -17709,9 +17709,9 @@
    "2D",
    "Fantasy",
    "Simulation",
-   "Point & Click"
+   "Romance"
   ],
-  "tags_fetched": "2026-11-20"
+  "tags_fetched": "2026-12-18"
  },
  "3314070": {
   "name": "The Sims™ 2 Legacy Collection",
@@ -20117,7 +20117,7 @@
    "Singleplayer",
    "Dark"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-18"
  },
  "1593030": {
   "name": "Terra Nil",
@@ -20509,7 +20509,7 @@
    "Stylized",
    "Action"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-18"
  },
  "1907590": {
   "name": "Psycho Patrol R",
@@ -20533,11 +20533,11 @@
    "Stylized",
    "Nonlinear",
    "First-Person",
-   "Character Customization",
    "3D",
+   "Character Customization",
    "RPG"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-18"
  },
  "1179680": {
   "name": "Wurm Online",
@@ -21825,7 +21825,7 @@
    "Base Building",
    "Physics"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-18"
  },
  "1970220": {
   "name": "Walk Hero",
@@ -25358,5 +25358,117 @@
    "Sandbox"
   ],
   "tags_fetched": "2026-12-17"
+ },
+ "2993780": {
+  "name": "FANTASY LIFE i: The Girl Who Steals Time",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/header.jpg?t=1749900924",
+  "release_date": "2025-05-21",
+  "coming_soon": false,
+  "fetched": "2026-12-18",
+  "first_review": "2025-05-18",
+  "steam_tags": [
+   "RPG",
+   "Casual",
+   "JRPG",
+   "City Builder",
+   "Action",
+   "Action-Adventure",
+   "Exploration",
+   "Cute",
+   "Party-Based RPG",
+   "3D",
+   "Character Customization",
+   "Fantasy",
+   "Open World",
+   "Third Person",
+   "PvE"
+  ],
+  "tags_fetched": "2026-12-18"
+ },
+ "3560110": {
+  "name": "Fracture Point",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3560110/07a9684731a23039f2d8cbe80679ff0310ce34b4/header.jpg?t=1795051686",
+  "release_date": "2026-09-04",
+  "coming_soon": false,
+  "fetched": "2026-12-18",
+  "first_review": "2026-09-04",
+  "steam_tags": [
+   "Action Roguelike",
+   "Looter Shooter",
+   "Roguelite",
+   "Exploration",
+   "FPS",
+   "Perma Death",
+   "PvE",
+   "Shooter",
+   "War",
+   "Inventory Management",
+   "Roguelike",
+   "3D",
+   "First-Person",
+   "Action",
+   "Procedural Generation"
+  ],
+  "tags_fetched": "2026-12-18"
+ },
+ "2201940": {
+  "name": "Ship Graveyard Simulator 2",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2201940/770d77fb6d857326303cca56531d8c2f52aa3271/header.jpg?t=1797521065",
+  "release_date": "2023-08-16",
+  "coming_soon": false,
+  "fetched": "2026-12-18",
+  "first_review": "2023-08-16",
+  "steam_tags": [
+   "Simulation",
+   "Destruction",
+   "Multiplayer",
+   "Online Co-Op",
+   "Exploration",
+   "Management",
+   "Building",
+   "Realistic",
+   "First-Person",
+   "Relaxing",
+   "Indie",
+   "Action",
+   "Casual",
+   "Sandbox",
+   "Inventory Management"
+  ],
+  "tags_fetched": "2026-12-18"
+ },
+ "70400": {
+  "name": "Recettear: An Item Shop's Tale",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/70400/header.jpg?t=1447353479",
+  "release_date": "2010-10-15",
+  "coming_soon": false,
+  "fetched": "2026-12-18",
+  "first_review": "2010-10-17",
+  "steam_tags": [
+   "Capitalism",
+   "Anime",
+   "RPG",
+   "Dungeon Crawler",
+   "JRPG",
+   "Indie",
+   "Singleplayer",
+   "Cute",
+   "Simulation",
+   "Female Protagonist",
+   "Management",
+   "Comedy",
+   "Action RPG",
+   "Fantasy",
+   "Strategy"
+  ],
+  "tags_fetched": "2026-12-18"
  }
 }
