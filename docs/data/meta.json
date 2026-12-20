@@ -1295,7 +1295,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-20"
  },
  "1273400": {
   "name": "Construction Simulator",
@@ -5065,7 +5065,7 @@
    "RPG",
    "Open World Survival Craft"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-20"
  },
  "1458140": {
   "name": "Pacific Drive",
@@ -8802,11 +8802,11 @@
    "Singleplayer",
    "Co-op",
    "Moddable",
-   "PvP",
    "Space Sim",
+   "PvP",
    "Combat"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-20"
  },
  "3556750": {
   "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
@@ -11428,13 +11428,13 @@
    "Looter Shooter",
    "Heist",
    "PvP",
-   "Base Building",
    "Online Co-Op",
    "Shooter",
+   "Base Building",
    "Action",
    "Third-Person Shooter"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-20"
  },
  "1548180": {
   "name": "Worship",
@@ -17907,7 +17907,7 @@
    "2D",
    "Indie"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-20"
  },
  "2933130": {
   "name": "The Lord of the Rings: Return to Moria™",
@@ -17919,10 +17919,10 @@
   "fetched": "2026-11-20",
   "first_review": "2024-08-27",
   "steam_tags": [
-   "Dwarves",
    "Base Building",
-   "Open World Survival Craft",
+   "Dwarves",
    "Survival",
+   "Open World Survival Craft",
    "Online Co-Op",
    "Exploration",
    "Crafting",
@@ -17935,7 +17935,7 @@
    "Sandbox",
    "RPG"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-20"
  },
  "4671660": {
   "name": "战地风暴之第三次世界大战",
@@ -22594,22 +22594,22 @@
   "first_review": "2026-12-04",
   "steam_tags": [
    "Simulation",
-   "Mining",
-   "Automation",
-   "First-Person",
-   "Exploration",
-   "Casual",
    "Artificial Intelligence",
-   "Resource Management",
-   "Loot",
    "Incremental",
+   "Automation",
+   "Mining",
+   "First-Person",
+   "Casual",
+   "Resource Management",
+   "Exploration",
+   "Loot",
    "Economy",
-   "Physics",
    "Indie",
-   "Underground",
-   "Relaxing"
+   "Relaxing",
+   "Physics",
+   "Underground"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-20"
  },
  "5022900": {
   "name": "Group Idlemen",
