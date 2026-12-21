@@ -809,7 +809,7 @@
    "Co-op",
    "PvP"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-21"
  },
  "1702010": {
   "name": "Sengoku Dynasty",
@@ -2203,23 +2203,23 @@
   "fetched": "2026-10-27",
   "first_review": "2022-02-09",
   "steam_tags": [
-   "Resource Management",
-   "Medieval",
-   "Historical",
-   "Zombies",
-   "Base Building",
-   "Colony Sim",
    "RTS",
-   "Action RTS",
+   "Base Building",
+   "City Builder",
    "Tower Defense",
-   "Difficult",
-   "Strategy",
+   "Medieval",
+   "Resource Management",
+   "Colony Sim",
    "Survival",
-   "War",
+   "Strategy",
+   "Management",
+   "Building",
+   "Economy",
+   "Sandbox",
    "Simulation",
-   "PvE"
+   "Action RTS"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "4356430": {
   "name": "NBA 2K27",
@@ -2611,7 +2611,7 @@
    "Moddable",
    "Nonlinear"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "529340": {
   "name": "Victoria 3",
@@ -4477,7 +4477,7 @@
    "Job Simulator",
    "Co-op"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "3618390": {
   "name": "Gamblers Table",
@@ -5205,7 +5205,7 @@
    "Inventory Management",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "1190970": {
   "name": "House Flipper 2",
@@ -5765,7 +5765,7 @@
    "Simulation",
    "Procedural Generation"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-21"
  },
  "2350790": {
   "name": "Moonlighter 2: The Endless Vault",
@@ -9870,7 +9870,7 @@
    "Multiplayer",
    "Moddable"
   ],
-  "tags_fetched": "2026-11-21"
+  "tags_fetched": "2026-12-21"
  },
  "3732960": {
   "name": "Rest Area Simulator",
@@ -11306,23 +11306,23 @@
   "fetched": "2026-11-05",
   "first_review": "2026-11-04",
   "steam_tags": [
-   "Sandbox",
-   "Strategy",
-   "Historical",
-   "War",
    "Grand Strategy",
-   "Political Sim",
    "Real Time Tactics",
-   "Simulation",
-   "Diplomacy",
+   "Military",
+   "War",
+   "Political Sim",
+   "Economy",
    "Wargame",
+   "Simulation",
+   "Strategy",
+   "Sandbox",
+   "Historical",
+   "Diplomacy",
    "God Game",
-   "World War II",
-   "Cold War",
-   "World War I",
-   "Capitalism"
+   "Management",
+   "World War II"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-21"
  },
  "627690": {
   "name": "Idle Champions of the Forgotten Realms",
@@ -16675,7 +16675,7 @@
    "Motorbike",
    "Third-Person Shooter"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "1062520": {
   "name": "Dinkum",
@@ -18072,10 +18072,10 @@
    "Indie",
    "Atmospheric",
    "Dystopian",
-   "Cleaning",
-   "Singleplayer"
+   "Singleplayer",
+   "Cleaning"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "5130880": {
   "name": "Digbound",
@@ -20621,7 +20621,7 @@
    "Atmospheric",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-21"
  },
  "1335830": {
   "name": "Len's Island",
@@ -22329,7 +22329,7 @@
    "Immersive Sim",
    "Economy"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-21"
  },
  "2686630": {
   "name": "Voyagers of Nera",
@@ -22665,7 +22665,7 @@
    "Base Building",
    "Resource Management"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-21"
  },
  "4456110": {
   "name": "Planet No More",
@@ -22741,15 +22741,15 @@
    "Collectathon",
    "Simulation",
    "Shop Keeper",
-   "Hand-drawn",
    "Cute",
+   "Hand-drawn",
    "Story Rich",
    "Trading",
    "Inventory Management",
    "Stylized",
    "Nature"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-21"
  },
  "2331280": {
   "name": "Medieval Crafter: Blacksmith",
@@ -25554,5 +25554,33 @@
    "Sandbox"
   ],
   "tags_fetched": "2026-12-19"
+ },
+ "1038080": {
+  "name": "FortressCraft : Phoenix",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038080/bdb6a1cda6aedd7b02329dd5542212dfb1ab3b57/header.jpg?t=1797767521",
+  "release_date": "2026-12-20",
+  "coming_soon": false,
+  "fetched": "2026-12-21",
+  "first_review": "2026-12-20",
+  "steam_tags": [
+   "Early Access",
+   "Strategy",
+   "Colony Sim",
+   "Sandbox",
+   "3D",
+   "Colorful",
+   "First-Person",
+   "Voxel",
+   "Atmospheric",
+   "Building",
+   "Crafting",
+   "Fantasy",
+   "Futuristic",
+   "Relaxing",
+   "Sci-fi"
+  ],
+  "tags_fetched": "2026-12-21"
  }
 }
