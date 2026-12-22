@@ -822,8 +822,8 @@
   "first_review": "2023-08-10",
   "steam_tags": [
    "City Builder",
-   "Survival",
    "Open World",
+   "Survival",
    "Base Building",
    "Medieval",
    "Life Sim",
@@ -837,7 +837,7 @@
    "Online Co-Op",
    "First-Person"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-22"
  },
  "3274580": {
   "name": "Anno 117: Pax Romana",
@@ -9702,7 +9702,7 @@
    "2D",
    "Indie"
   ],
-  "tags_fetched": "2026-12-07"
+  "tags_fetched": "2026-12-22"
  },
  "2155180": {
   "name": "Pioneers of Pagonia",
@@ -12182,15 +12182,15 @@
    "Base Building",
    "Management",
    "Casual",
-   "Agriculture",
    "Resource Management",
+   "Agriculture",
    "First-Person",
    "Economy",
    "Indie",
    "Singleplayer",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-07"
+  "tags_fetched": "2026-12-22"
  },
  "1876930": {
   "name": "Saloon Simulator",
@@ -22899,23 +22899,23 @@
   "fetched": "2026-12-07",
   "first_review": "2026-12-07",
   "steam_tags": [
-   "Survival",
-   "Multiplayer",
-   "Base Building",
-   "Open World Survival Craft",
-   "Adventure",
    "Early Access",
-   "Co-op",
-   "Crafting",
-   "Open World",
    "Exploration",
-   "Atmospheric",
-   "Indie",
+   "Sandbox",
+   "PvE",
+   "Action-Adventure",
+   "Character Customization",
+   "Third Person",
+   "Cozy",
+   "Base Building",
+   "Narrative",
+   "Open World",
+   "Story Rich",
+   "Realistic",
    "Building",
-   "Nature",
-   "Mystery"
+   "Open World Survival Craft"
   ],
-  "tags_fetched": "2026-12-07"
+  "tags_fetched": "2026-12-22"
  },
  "4696280": {
   "name": "Death by Taxes",
@@ -25582,5 +25582,117 @@
    "Sci-fi"
   ],
   "tags_fetched": "2026-12-21"
+ },
+ "5497210": {
+  "name": "Leaf Sorter Revolution",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/4aabc18aa8c8d46d1724ac2ce7531366a6c5f9b2/header.jpg?t=1797861410",
+  "release_date": "2026-12-21",
+  "coming_soon": false,
+  "fetched": "2026-12-22",
+  "first_review": "2026-12-21",
+  "steam_tags": [
+   "Incremental",
+   "Casual",
+   "Cleaning",
+   "Simulation",
+   "Collectathon",
+   "Crafting",
+   "Idler",
+   "Relaxing",
+   "Cozy",
+   "Automation",
+   "Cute",
+   "Colorful",
+   "Funny",
+   "Indie",
+   "Voxel"
+  ],
+  "tags_fetched": "2026-12-22"
+ },
+ "5624970": {
+  "name": "Worm Harvest",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624970/ba86bb16d08d216cdd2cb820ba415938909cc509/header.jpg?t=1797681524",
+  "release_date": "2026-12-18",
+  "coming_soon": false,
+  "fetched": "2026-12-22",
+  "first_review": "2026-12-18",
+  "steam_tags": [
+   "Action",
+   "Incremental",
+   "Simulation",
+   "Online Co-Op",
+   "Automation",
+   "First-Person",
+   "Job Simulator",
+   "3D",
+   "Driving",
+   "Economy",
+   "Mystery",
+   "Co-op",
+   "Multiplayer",
+   "Indie",
+   "Cleaning"
+  ],
+  "tags_fetched": "2026-12-22"
+ },
+ "4634150": {
+  "name": "Grape Stomper",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634150/4fd259b12b7445cf174fc484d697501273d227ea/header.jpg?t=1797890831",
+  "release_date": "2026-12-21",
+  "coming_soon": false,
+  "fetched": "2026-12-22",
+  "first_review": "2026-12-22",
+  "steam_tags": [
+   "Simulation",
+   "Incremental",
+   "Casual",
+   "Relaxing",
+   "First-Person",
+   "Physics",
+   "Farming Sim",
+   "3D",
+   "Job Simulator",
+   "Automation",
+   "Idler",
+   "Colorful",
+   "Funny",
+   "Atmospheric",
+   "Singleplayer"
+  ],
+  "tags_fetched": "2026-12-22"
+ },
+ "2080690": {
+  "name": "Sunkenland",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2080690/header.jpg?t=1748457033",
+  "release_date": "2023-08-25",
+  "coming_soon": false,
+  "fetched": "2026-12-22",
+  "first_review": "2023-08-26",
+  "steam_tags": [
+   "Early Access",
+   "Open World Survival Craft",
+   "Co-op",
+   "Survival",
+   "Underwater",
+   "Multiplayer",
+   "Base Building",
+   "Crafting",
+   "Open World",
+   "Exploration",
+   "Adventure",
+   "Sandbox",
+   "FPS",
+   "PvE",
+   "Post-apocalyptic"
+  ],
+  "tags_fetched": "2026-12-22"
  }
 }
