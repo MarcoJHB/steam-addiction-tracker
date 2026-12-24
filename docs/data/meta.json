@@ -1183,7 +1183,7 @@
    "Simulation",
    "Resource Management"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "24010": {
   "name": "Train Simulator Classic",
@@ -1575,7 +1575,7 @@
    "Open World",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "457140": {
   "name": "Oxygen Not Included",
@@ -3171,7 +3171,7 @@
    "Roguelite",
    "2D"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "5335510": {
   "name": "Moon Sweepers",
@@ -7230,7 +7230,7 @@
    "Funny",
    "Relaxing"
   ],
-  "tags_fetched": "2026-12-06"
+  "tags_fetched": "2026-12-24"
  },
  "702320": {
   "name": "March of Empires",
@@ -7482,7 +7482,7 @@
    "Cartoony",
    "Cute"
   ],
-  "tags_fetched": "2026-11-27"
+  "tags_fetched": "2026-12-24"
  },
  "3337380": {
   "name": "Tabletop Tavern",
@@ -12162,7 +12162,7 @@
    "Moddable",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-07"
+  "tags_fetched": "2026-12-24"
  },
  "5160800": {
   "name": "Find The Needle",
@@ -13357,14 +13357,14 @@
    "Tactical",
    "Top-Down",
    "Relaxing",
-   "Combat",
    "Spelling",
+   "Combat",
    "Casual",
    "Family Friendly",
    "Procedural Generation",
    "PvE"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "4610360": {
   "name": "Billion Egg Farm",
@@ -18173,8 +18173,8 @@
   "steam_tags": [
    "Survival",
    "Online Co-Op",
-   "Open World Survival Craft",
    "Post-apocalyptic",
+   "Open World Survival Craft",
    "Survival Horror",
    "Multiplayer",
    "Sandbox",
@@ -18187,7 +18187,7 @@
    "Exploration",
    "Procedural Generation"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "815370": {
   "name": "Green Hell",
@@ -19027,7 +19027,7 @@
    "Adventure",
    "Voxel"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "3656500": {
   "name": "Jaden Industries: Cozy Automation Puzzler",
@@ -19613,7 +19613,7 @@
    "Base Building",
    "RTS"
   ],
-  "tags_fetched": "2026-11-25"
+  "tags_fetched": "2026-12-24"
  },
  "3098060": {
   "name": "Business Simulator",
@@ -23335,7 +23335,7 @@
    "Real Time Tactics",
    "Auto Battler"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-24"
  },
  "2481240": {
   "name": "HavenCraft",
