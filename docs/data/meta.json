@@ -4813,7 +4813,7 @@
    "Casual",
    "Story Rich"
   ],
-  "tags_fetched": "2026-12-08"
+  "tags_fetched": "2026-12-25"
  },
  "1374490": {
   "name": "RuneScape: Dragonwilds",
@@ -6978,7 +6978,7 @@
    "Gambling",
    "Fantasy"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "1617400": {
   "name": "The Bazaar",
@@ -7421,12 +7421,12 @@
    "Management",
    "Hunting",
    "Destruction",
-   "Cooking",
    "Resource Management",
+   "Cooking",
    "Inventory Management",
    "Choices Matter"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "2223980": {
   "name": "Nomad Drive",
@@ -9170,7 +9170,7 @@
    "Management",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-25"
  },
  "1129580": {
   "name": "Medieval Dynasty",
@@ -9833,8 +9833,8 @@
    "Stealth",
    "Assassins",
    "Combat",
-   "3D",
    "Action",
+   "3D",
    "Historical",
    "Adventure",
    "RPG",
@@ -9842,7 +9842,7 @@
    "Base Building",
    "Swordplay"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "1934680": {
   "name": "Age of Mythology: Retold",
@@ -10430,7 +10430,7 @@
    "Building",
    "Open World Survival Craft"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2026-12-25"
  },
  "2274620": {
   "name": "Discounty",
@@ -11923,22 +11923,22 @@
   "first_review": "2022-12-06",
   "steam_tags": [
    "Open World",
-   "Action-Adventure",
    "Vikings",
+   "Action-Adventure",
    "RPG",
+   "Mythology",
    "Naval",
    "Exploration",
-   "Mythology",
    "Historical",
+   "Singleplayer",
    "Multiple Endings",
    "Assassins",
-   "Singleplayer",
    "Third Person",
    "Base Building",
    "Action",
    "Medieval"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "4914970": {
   "name": "The Winery - Winemaking Simulator",
@@ -12834,7 +12834,7 @@
    "Indie",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "5118500": {
   "name": "Safari-TV",
@@ -18240,10 +18240,10 @@
    "RTS",
    "Life Sim",
    "Sandbox",
-   "Roguelike",
-   "Farming Sim"
+   "Base Building",
+   "Roguelike"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-25"
  },
  "1857090": {
   "name": "Norland",
@@ -19435,19 +19435,19 @@
    "Casual",
    "Idler",
    "Co-op",
-   "First-Person",
    "Simulation",
+   "First-Person",
    "Indie",
    "Online Co-Op",
    "Automation",
-   "Relaxing",
    "Collectathon",
+   "Relaxing",
    "Capitalism",
    "Cleaning",
    "Cozy",
-   "Cartoony"
+   "Artificial Intelligence"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "4990940": {
   "name": "PC Store Together",
@@ -19748,12 +19748,12 @@
    "Simulation",
    "Physics",
    "Voxel",
-   "Satire",
    "Multiplayer",
+   "Satire",
    "Dark Humor",
    "Capitalism"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "1507780": {
   "name": "Space Warlord Organ Trading Simulator",
@@ -22189,7 +22189,7 @@
    "First-Person",
    "Automation"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-25"
  },
  "2779120": {
   "name": "Modulus: Factory Automation",
@@ -23699,7 +23699,7 @@
    "Capitalism",
    "Futuristic"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "248390": {
   "name": "Craft The World",
@@ -23822,18 +23822,18 @@
    "Incremental",
    "Building",
    "Simulation",
-   "Hobby Sim",
-   "Automation",
    "Online Co-Op",
-   "Economy",
+   "Automation",
+   "Hobby Sim",
    "First-Person",
-   "Resource Management",
+   "Economy",
+   "Artificial Intelligence",
    "Co-op",
-   "Indie",
-   "Casual",
-   "Multiplayer"
+   "Resource Management",
+   "Multiplayer",
+   "Indie"
   ],
-  "tags_fetched": "2026-12-10"
+  "tags_fetched": "2026-12-25"
  },
  "3168560": {
   "name": "Dragon's Brew",
@@ -25750,5 +25750,61 @@
    "Cleaning"
   ],
   "tags_fetched": "2026-12-23"
+ },
+ "3226140": {
+  "name": "Coffee Please",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3226140/header.jpg?t=1780615149",
+  "release_date": "2024-11-01",
+  "coming_soon": false,
+  "fetched": "2026-12-25",
+  "first_review": "2024-11-02",
+  "steam_tags": [
+   "Early Access",
+   "Casual",
+   "Simulation",
+   "Life Sim",
+   "Sandbox",
+   "Immersive Sim",
+   "3D",
+   "Isometric",
+   "Minimalist",
+   "Realistic",
+   "Third Person",
+   "Atmospheric",
+   "Building",
+   "Capitalism",
+   "Economy"
+  ],
+  "tags_fetched": "2026-12-25"
+ },
+ "4986590": {
+  "name": "CAPITALIUM",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986590/094a4fbb51c8094899fa43c32ca437d223698f83/header.jpg?t=1798107750",
+  "release_date": "2026-12-24",
+  "coming_soon": false,
+  "fetched": "2026-12-25",
+  "first_review": "2026-12-24",
+  "steam_tags": [
+   "Economy",
+   "Management",
+   "Political Sim",
+   "Capitalism",
+   "Resource Management",
+   "Simulation",
+   "Turn-Based Strategy",
+   "Strategy",
+   "Shop Keeper",
+   "City Builder",
+   "Trading",
+   "Inventory Management",
+   "Choices Matter",
+   "Choose Your Own Adventure",
+   "Alternate History"
+  ],
+  "tags_fetched": "2026-12-25"
  }
 }
