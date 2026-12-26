@@ -12,10 +12,10 @@
    "Simulation",
    "Strategy",
    "Sandbox",
-   "Zoo",
    "Casual",
-   "Animals",
+   "Zoo",
    "City Builder",
+   "Animals",
    "Building",
    "Management",
    "Cute",
@@ -25,7 +25,7 @@
    "Multiplayer",
    "Family Friendly"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "294100": {
   "name": "RimWorld",
@@ -53,7 +53,7 @@
    "2D",
    "Procedural Generation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2688950": {
   "name": "Planet Coaster 2",
@@ -81,7 +81,7 @@
    "Family Friendly",
    "Atmospheric"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1466860": {
   "name": "Age of Empires IV: Anniversary Edition",
@@ -96,8 +96,8 @@
    "Strategy",
    "RTS",
    "Base Building",
-   "Multiplayer",
    "War",
+   "Multiplayer",
    "Medieval",
    "Resource Management",
    "Singleplayer",
@@ -109,7 +109,7 @@
    "Co-op",
    "3D"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1295660": {
   "name": "Sid Meier's Civilization VII",
@@ -124,8 +124,8 @@
    "Grand Strategy",
    "Strategy",
    "City Builder",
-   "Historical",
    "4X",
+   "Historical",
    "Military",
    "Multiplayer",
    "Simulation",
@@ -137,7 +137,7 @@
    "Tactical",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "427520": {
   "name": "Factorio",
@@ -165,7 +165,7 @@
    "Moddable",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "949230": {
   "name": "Cities: Skylines II",
@@ -193,7 +193,7 @@
    "Casual",
    "Atmospheric"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4025700": {
   "name": "Heartopia",
@@ -211,8 +211,8 @@
    "Cute",
    "Artificial Intelligence",
    "Casual",
-   "Relaxing",
    "Character Customization",
+   "Relaxing",
    "Simulation",
    "City Builder",
    "Cozy",
@@ -221,7 +221,7 @@
    "3D Platformer",
    "Immersive Sim"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "813780": {
   "name": "Age of Empires II: Definitive Edition",
@@ -247,9 +247,9 @@
    "Real-Time",
    "Co-op",
    "Remake",
-   "Isometric"
+   "2D"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3010170": {
   "name": "Fangtopia",
@@ -305,7 +305,7 @@
    "3D",
    "Grand Strategy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3905010": {
   "name": "ONE PIECE: Grand Gourmet",
@@ -331,9 +331,9 @@
    "Cute",
    "Fantasy",
    "Economy",
-   "Gothic"
+   "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "255710": {
   "name": "Cities: Skylines",
@@ -361,7 +361,7 @@
    "Casual",
    "Modern"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2958130": {
   "name": "Jurassic World Evolution 3",
@@ -389,7 +389,7 @@
    "Base Building",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2456740": {
   "name": "inZOI",
@@ -417,7 +417,7 @@
    "Cats",
    "City Builder"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "289070": {
   "name": "Sid Meier’s Civilization® VI",
@@ -445,7 +445,7 @@
    "Building",
    "Online Co-Op"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1643310": {
   "name": "Dungeons 4",
@@ -490,8 +490,8 @@
    "Isometric",
    "Capitalism",
    "Simulation",
-   "Automobile Sim",
    "Retro",
+   "Automobile Sim",
    "1990's",
    "2.5D",
    "Pixel Graphics",
@@ -501,7 +501,7 @@
    "Management",
    "Economy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "463530": {
   "name": "Empires of the Undergrowth",
@@ -557,7 +557,7 @@
    "Survival",
    "Moddable"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1363080": {
   "name": "Manor Lords",
@@ -585,7 +585,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "492720": {
   "name": "Tropico 6",
@@ -613,7 +613,7 @@
    "Diplomacy",
    "Destruction"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4075620": {
   "name": "Combolands: Roguelike Citybuilder",
@@ -627,8 +627,8 @@
   "steam_tags": [
    "Strategy",
    "City Builder",
-   "Roguelike",
    "Roguelite",
+   "Roguelike",
    "Roguelike Deckbuilder",
    "Pixel Graphics",
    "Deckbuilding",
@@ -641,7 +641,7 @@
    "Replay Value",
    "Casual"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1062090": {
   "name": "Timberborn",
@@ -669,7 +669,7 @@
    "Science",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "703080": {
   "name": "Planet Zoo",
@@ -697,7 +697,7 @@
    "Resource Management",
    "Strategy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2185060": {
   "name": "Two Point Museum",
@@ -725,7 +725,7 @@
    "Comedy",
    "Family Friendly"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3469910": {
   "name": "Star Trek: Outposts Unknown",
@@ -781,7 +781,7 @@
    "Base Building",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "466560": {
   "name": "Northgard: Definitive Edition",
@@ -865,7 +865,7 @@
    "Choices Matter",
    "Rome"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1853440": {
   "name": "Tropico 7",
@@ -897,13 +897,13 @@
    "Steampunk",
    "Management",
    "Base Building",
-   "Atmospheric",
    "Choices Matter",
+   "Atmospheric",
    "Sequel",
    "Political Sim",
    "Colony Sim"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "933110": {
   "name": "Age of Empires III: Definitive Edition",
@@ -931,7 +931,7 @@
    "3D",
    "Online Co-Op"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1465460": {
   "name": "Infection Free Zone",
@@ -959,7 +959,7 @@
    "Post-apocalyptic",
    "City Builder"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1594320": {
   "name": "Captain of Industry",
@@ -1043,7 +1043,7 @@
    "Exploration",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3222640": {
   "name": "Wild West Pioneers",
@@ -1155,7 +1155,7 @@
    "Trains",
    "Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3115220": {
   "name": "Town to City",
@@ -1372,14 +1372,14 @@
    "Economy",
    "Colony Sim",
    "Historical",
-   "4X",
    "Base Building",
+   "4X",
    "RTS",
    "Immersive Sim",
    "Farming",
    "Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2646460": {
   "name": "Soulmask",
@@ -1435,7 +1435,7 @@
    "Action",
    "Faith"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1206560": {
   "name": "WorldBox - God Simulator",
@@ -1463,7 +1463,7 @@
    "Relaxing",
    "Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2239710": {
   "name": "Into the Dead: Our Darkest Days",
@@ -1547,7 +1547,7 @@
    "Relaxing",
    "Music"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1898300": {
   "name": "ASKA",
@@ -1603,7 +1603,7 @@
    "Sci-fi",
    "Difficult"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "17390": {
   "name": "SPORE™",
@@ -1631,7 +1631,7 @@
    "Adventure",
    "Cartoony"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1067360": {
   "name": "Pax Autocratica",
@@ -1649,8 +1649,8 @@
    "Colony Sim",
    "Crafting",
    "Vehicular Combat",
-   "Automation",
    "Mechs",
+   "Automation",
    "Military",
    "Survival",
    "Cult",
@@ -1659,7 +1659,7 @@
    "PvE",
    "Building"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2798330": {
   "name": "Dungeon Settlers",
@@ -1771,7 +1771,7 @@
    "Singleplayer",
    "Moddable"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2570210": {
   "name": "Eden Crafters",
@@ -1827,7 +1827,7 @@
    "Historical",
    "Real Time Tactics"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2426530": {
   "name": "Nova Roma",
@@ -1995,7 +1995,7 @@
    "Controller",
    "Adventure"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1336490": {
   "name": "Against the Storm",
@@ -2191,7 +2191,7 @@
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1272320": {
   "name": "Diplomacy is Not an Option",
@@ -2233,9 +2233,8 @@
   "steam_tags": [
    "Sports",
    "Simulation",
-   "3D",
    "Basketball",
-   "Gambling",
+   "3D",
    "PvP",
    "Character Customization",
    "Co-op",
@@ -2245,9 +2244,10 @@
    "Local Multiplayer",
    "Online Co-Op",
    "Controller",
-   "eSports"
+   "eSports",
+   "Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4019220": {
   "name": "Dressmaker",
@@ -2263,8 +2263,8 @@
    "Design & Illustration",
    "Cozy",
    "Job Simulator",
-   "Simulation",
    "Relaxing",
+   "Simulation",
    "Singleplayer",
    "Casual",
    "Cute",
@@ -2275,7 +2275,7 @@
    "Shop Keeper",
    "LGBTQ+"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "5228920": {
   "name": "Brick by Brick: Tidy Up the Small Town!",
@@ -2296,14 +2296,14 @@
    "Relaxing",
    "Cleaning",
    "Multiplayer",
-   "3D",
    "Co-op",
+   "3D",
    "First-Person",
    "Singleplayer",
-   "Management",
-   "Cozy"
+   "Building",
+   "Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "281990": {
   "name": "Stellaris",
@@ -2323,15 +2323,15 @@
    "Exploration",
    "Sandbox",
    "Simulation",
-   "Multiplayer",
    "Real-Time with Pause",
-   "Singleplayer",
-   "Moddable",
-   "Management",
    "Diplomacy",
-   "Military"
+   "Futuristic",
+   "Military",
+   "Procedural Generation",
+   "Moddable",
+   "Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1158310": {
   "name": "Crusader Kings III",
@@ -2359,7 +2359,7 @@
    "Singleplayer",
    "Economy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "270880": {
   "name": "American Truck Simulator",
@@ -2374,8 +2374,8 @@
    "Automobile Sim",
    "Driving",
    "Open World",
-   "Transportation",
    "Simulation",
+   "Transportation",
    "Realistic",
    "Moddable",
    "Relaxing",
@@ -2387,7 +2387,7 @@
    "Multiplayer",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2300320": {
   "name": "Farming Simulator 25",
@@ -2415,7 +2415,7 @@
    "Online Co-Op",
    "Atmospheric"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1476970": {
   "name": "IdleOn - The Incremental MMO",
@@ -2499,7 +2499,7 @@
    "Strategy",
    "Character Customization"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3965430": {
   "name": "The Mailroom",
@@ -2555,7 +2555,7 @@
    "Story Rich",
    "3D"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "784080": {
   "name": "MechWarrior 5: Mercenaries",
@@ -2583,7 +2583,7 @@
    "Combat",
    "Futuristic"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "236850": {
   "name": "Europa Universalis IV",
@@ -2740,8 +2740,8 @@
    "Capitalism",
    "Gambling",
    "Strategy",
-   "Idler",
    "Relaxing",
+   "Idler",
    "Indie",
    "Casual",
    "Management",
@@ -2751,7 +2751,7 @@
    "3D",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1488490": {
   "name": "Nivalis Nights",
@@ -2779,7 +2779,7 @@
    "Inventory Management",
    "Time Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3812600": {
   "name": "ReStory: Chill Electronics Repairs",
@@ -2796,8 +2796,8 @@
    "Management",
    "Singleplayer",
    "Economy",
-   "Indie",
    "Relaxing",
+   "Indie",
    "Building",
    "Shop Keeper",
    "Simulation",
@@ -2807,7 +2807,7 @@
    "3D",
    "Multiple Endings"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3740090": {
   "name": "Bruisers 2D Boxing",
@@ -2891,7 +2891,7 @@
    "First-Person",
    "Early Access"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4380490": {
   "name": "Cat Mail Co.",
@@ -2904,11 +2904,11 @@
   "first_review": "2026-07-09",
   "steam_tags": [
    "Relaxing",
-   "Management",
    "Simulation",
+   "Management",
    "Cozy",
-   "Cats",
    "Online Co-Op",
+   "Cats",
    "Multiplayer",
    "Cute",
    "Co-op",
@@ -2919,7 +2919,7 @@
    "Singleplayer",
    "First-Person"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1783560": {
   "name": "The Last Caretaker",
@@ -2947,7 +2947,7 @@
    "Simulation",
    "Post-apocalyptic"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4594150": {
   "name": "Sir, We Have an Orc Problem",
@@ -3087,7 +3087,7 @@
    "Sandbox",
    "Inventory Management"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "613100": {
   "name": "House Flipper",
@@ -3143,7 +3143,7 @@
    "Crafting",
    "Comedy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1868140": {
   "name": "DAVE THE DIVER",
@@ -3184,22 +3184,22 @@
   "first_review": "2026-10-23",
   "steam_tags": [
    "Automation",
+   "Artificial Intelligence",
    "Incremental",
    "Co-op",
-   "Artificial Intelligence",
    "Indie",
-   "Job Simulator",
    "Simulation",
+   "Job Simulator",
    "Cleaning",
-   "Base Building",
    "Multiplayer",
    "Relaxing",
+   "Base Building",
    "Space",
    "Open World",
    "Exploration",
-   "Driving"
+   "Physics"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "730": {
   "name": "Counter-Strike 2",
@@ -3318,7 +3318,7 @@
    "Simulation",
    "Horror"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1086940": {
   "name": "Baldur's Gate 3",
@@ -3648,7 +3648,7 @@
    "First-Person",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3219630": {
   "name": "Halloween: The Game",
@@ -3721,7 +3721,7 @@
    "Building",
    "RPG"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4732690": {
   "name": "Arknights: Endfield",
@@ -3749,7 +3749,7 @@
    "Action RPG",
    "Third Person"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1284190": {
   "name": "The Planet Crafter",
@@ -3777,7 +3777,7 @@
    "Sci-fi",
    "First-Person"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "5258340": {
   "name": "One Million Coins",
@@ -3829,11 +3829,11 @@
    "2.5D",
    "Dark Humor",
    "Simulation",
-   "Zombies",
    "Dark Comedy",
+   "Zombies",
    "Adventure"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4369130": {
   "name": "Chop Chop Inc.",
@@ -3889,7 +3889,7 @@
    "Sandbox",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2162800": {
   "name": "shapez 2 - Factory",
@@ -3973,7 +3973,7 @@
    "Resource Management",
    "Co-op"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4557380": {
   "name": "Batomon Showdown",
@@ -4085,7 +4085,7 @@
    "Indie",
    "Economy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1805110": {
   "name": "Solarpunk™",
@@ -4113,7 +4113,7 @@
    "Simulation",
    "Automation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "573090": {
   "name": "Stormworks: Build and Rescue",
@@ -4141,7 +4141,7 @@
    "Trains",
    "Survival"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4364730": {
   "name": "IGTAP: an Incremental Game That's Also a Platformer",
@@ -4160,8 +4160,8 @@
    "Automation",
    "Management",
    "Economy",
-   "Exploration",
    "Platformer",
+   "Exploration",
    "2D",
    "Controller",
    "Simulation",
@@ -4169,7 +4169,7 @@
    "Singleplayer",
    "Resource Management"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-26"
  },
  "5085740": {
   "name": "Needle In A Haystack",
@@ -4281,7 +4281,7 @@
    "Crafting",
    "Atmospheric"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2104890": {
   "name": "RoadCraft",
@@ -4309,7 +4309,7 @@
    "Transportation",
    "Immersive Sim"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "361420": {
   "name": "ASTRONEER",
@@ -4337,7 +4337,7 @@
    "Sci-fi",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2488370": {
   "name": "Cash Cleaner Simulator",
@@ -4393,7 +4393,7 @@
    "Singleplayer",
    "Action"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1677110": {
   "name": "Lightyear Frontier",
@@ -4421,7 +4421,7 @@
    "Singleplayer",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2938460": {
   "name": "Police Chief Simulator",
@@ -4617,7 +4617,7 @@
    "Relaxing",
    "Action"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4338180": {
   "name": "Dearbnb",
@@ -4701,7 +4701,7 @@
    "Sandbox",
    "Character Customization"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1151340": {
   "name": "Fallout 76",
@@ -4729,7 +4729,7 @@
    "Exploration",
    "FPS"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1867240": {
   "name": "WARDOGS",
@@ -4753,11 +4753,11 @@
    "Combat",
    "Wargame",
    "Simulation",
-   "Team-Based",
    "Massively Multiplayer",
+   "Team-Based",
    "Modern"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2139460": {
   "name": "Once Human",
@@ -4777,15 +4777,15 @@
    "Open World Survival Craft",
    "Action",
    "Building",
-   "Exploration",
    "Base Building",
+   "Exploration",
    "Crafting",
    "Adventure",
    "Shooter",
    "First-Person",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1737870": {
   "name": "REKA",
@@ -4841,7 +4841,7 @@
    "Action",
    "Fantasy"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1326470": {
   "name": "Sons Of The Forest",
@@ -4869,7 +4869,7 @@
    "Atmospheric",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2399830": {
   "name": "ARK: Survival Ascended",
@@ -4897,7 +4897,7 @@
    "PvP",
    "Massively Multiplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1604030": {
   "name": "V Rising",
@@ -4953,7 +4953,7 @@
    "Sandbox",
    "PvE"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "264710": {
   "name": "Subnautica",
@@ -5009,7 +5009,7 @@
    "Sci-fi",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2661300": {
   "name": "Grounded 2",
@@ -5027,8 +5027,8 @@
    "Open World",
    "Adventure",
    "Co-op",
-   "Action",
    "Open World Survival Craft",
+   "Action",
    "Exploration",
    "Crafting",
    "Early Access",
@@ -5037,7 +5037,7 @@
    "First-Person",
    "Third Person"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1766060": {
   "name": "HumanitZ",
@@ -5108,11 +5108,11 @@
    "Open World Survival Craft",
    "Survival",
    "Exploration",
-   "Story Rich",
    "Base Building",
+   "Story Rich",
    "Adventure",
-   "Sandbox",
    "PvE",
+   "Sandbox",
    "Singleplayer",
    "Multiplayer",
    "Open World",
@@ -5121,7 +5121,7 @@
    "Sci-fi",
    "Character Customization"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "427410": {
   "name": "Abiotic Factor",
@@ -5149,7 +5149,7 @@
    "Building",
    "Immersive Sim"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1149460": {
   "name": "ICARUS",
@@ -5221,8 +5221,8 @@
    "Relaxing",
    "Decorating",
    "Casual",
-   "Immersive Sim",
    "Simulation",
+   "Immersive Sim",
    "Design & Illustration",
    "Building",
    "First-Person",
@@ -5233,7 +5233,7 @@
    "Online Co-Op",
    "Organizing"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "648800": {
   "name": "Raft",
@@ -5261,7 +5261,7 @@
    "Underwater",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2254990": {
   "name": "Permafrost",
@@ -5401,7 +5401,7 @@
    "Massively Multiplayer",
    "Adventure"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "962130": {
   "name": "Grounded",
@@ -5513,7 +5513,7 @@
    "Third Person",
    "Artificial Intelligence"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-26"
  },
  "4450620": {
   "name": "GRAIN ROT",
@@ -5559,8 +5559,8 @@
    "Resource Management",
    "Roguelite",
    "Arcade",
-   "Relaxing",
    "Simulation",
+   "Relaxing",
    "Management",
    "Economy",
    "Capitalism",
@@ -5569,7 +5569,7 @@
    "Casual",
    "Old School"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1331550": {
   "name": "Big Ambitions",
@@ -5597,7 +5597,7 @@
    "Third Person",
    "Open World"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3355800": {
   "name": "Bank Simulator",
@@ -5653,7 +5653,7 @@
    "Economy",
    "3D"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3819640": {
   "name": "Megastore Simulator",
@@ -5681,7 +5681,7 @@
    "Casual",
    "3D"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3602570": {
   "name": "Horsey Game",
@@ -5701,15 +5701,15 @@
    "Colorful",
    "Pixel Graphics",
    "Horses",
-   "Agriculture",
    "Gambling",
+   "Agriculture",
    "Capitalism",
    "Management",
    "Nature",
    "Science",
    "Transhumanism"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1210320": {
   "name": "Potion Craft: Alchemist Simulator",
@@ -5732,12 +5732,12 @@
    "Resource Management",
    "Sandbox",
    "Casual",
-   "RPG",
    "Life Sim",
+   "RPG",
    "Hand-drawn",
    "Trading"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3361510": {
   "name": "Coal LLC",
@@ -5849,7 +5849,7 @@
    "Colorful",
    "2D"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1442430": {
   "name": "Storage Hunter Simulator",
@@ -5905,7 +5905,7 @@
    "Comedy",
    "Trading"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2977260": {
   "name": "The Guild 1 Remake: Europa 1410",
@@ -5933,7 +5933,7 @@
    "Realistic",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4304930": {
   "name": "Chef Knight",
@@ -5989,7 +5989,7 @@
    "Capitalism",
    "Exploration"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3398110": {
   "name": "The Walking Trade",
@@ -6296,7 +6296,7 @@
    "Family Friendly",
    "Funny"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3726250": {
   "name": "My Little Cafe Nightmare",
@@ -6579,14 +6579,14 @@
    "Building",
    "Management",
    "Economy",
-   "Colony Sim",
    "Sandbox",
+   "Colony Sim",
    "Resource Management",
    "Open World",
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1509510": {
   "name": "Settlement Survival",
@@ -6866,7 +6866,7 @@
    "Gore",
    "Great Soundtrack"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "1659040": {
   "name": "HITMAN World of Assassination",
@@ -6886,15 +6886,15 @@
    "Sandbox",
    "Multiplayer",
    "Violent",
-   "Shooter",
    "Third Person",
-   "Third-Person Shooter",
+   "Shooter",
    "Open World",
+   "Third-Person Shooter",
    "Puzzle",
    "Realistic",
    "Adventure"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2399420": {
   "name": "Le Mans Ultimate",
@@ -7006,7 +7006,7 @@
    "Adventure",
    "Family Friendly"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3946950": {
   "name": "Click the Button",
@@ -7134,8 +7134,8 @@
    "Singleplayer",
    "Open World",
    "Action RPG",
-   "Exploration",
    "First-Person",
+   "Exploration",
    "Sci-fi",
    "Adventure",
    "Character Customization",
@@ -7146,7 +7146,7 @@
    "Third Person",
    "Capitalism"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "2259310": {
   "name": "ORDER 13",
@@ -7902,7 +7902,7 @@
    "Strategy",
    "RPG"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3052730": {
   "name": "Here Comes The Swarm",
@@ -19865,7 +19865,7 @@
    "First-Person",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3109590": {
   "name": "Cat Cafe Manager 2: Big City Bliss",
@@ -23660,8 +23660,8 @@
    "Open World",
    "Exploration",
    "Singleplayer",
-   "Simulation",
    "Adventure",
+   "Simulation",
    "Crafting",
    "Nature",
    "Atmospheric",
@@ -23669,9 +23669,9 @@
    "Action",
    "RPG",
    "Immersive Sim",
-   "Choices Matter"
+   "Historical"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-26"
  },
  "2828020": {
   "name": "Citystate Metropolis",
@@ -24261,13 +24261,13 @@
    "Atmospheric",
    "Relaxing",
    "Colony Sim",
-   "Capitalism",
    "3D",
-   "Cute",
+   "Capitalism",
+   "Artificial Intelligence",
    "Minimalist",
-   "Wholesome"
+   "Cute"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "3498670": {
   "name": "Drink the Ocean",
@@ -24309,21 +24309,21 @@
   "steam_tags": [
    "Early Access",
    "Management",
-   "Simulation",
-   "Transportation",
-   "Economy",
    "Strategy",
    "Capitalism",
    "Resource Management",
    "Sandbox",
    "Realistic",
    "Grand Strategy",
-   "Flight",
    "Singleplayer",
    "Modern",
-   "3D"
+   "3D",
+   "Moddable",
+   "Trading",
+   "Open World",
+   "Logic"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-26"
  },
  "4021110": {
   "name": "Factory Time",
