@@ -529,7 +529,7 @@
    "Open World",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "1162750": {
   "name": "Songs of Syx",
@@ -987,7 +987,7 @@
    "Indie",
    "Transportation"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "2934220": {
   "name": "Monsters are Coming!",
@@ -1511,15 +1511,15 @@
    "Automation",
    "Minimalist",
    "2D",
-   "Indie",
    "Management",
+   "Indie",
    "Singleplayer",
    "Relaxing",
    "Futuristic",
    "Resource Management",
    "Time Manipulation"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-27"
  },
  "1419170": {
   "name": "My Singing Monsters",
@@ -1967,7 +1967,7 @@
    "Funny",
    "Colorful"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "701160": {
   "name": "Kingdom Two Crowns",
@@ -2008,22 +2008,22 @@
   "first_review": "2022-11-01",
   "steam_tags": [
    "Strategy",
-   "Simulation",
    "City Builder",
+   "Simulation",
    "Base Building",
+   "Roguelite",
    "Grand Strategy",
    "Building",
    "Management",
    "Colony Sim",
    "Resource Management",
    "Historical",
-   "Sandbox",
    "Open World",
-   "Roguelite",
+   "Sandbox",
    "Survival",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "2438680": {
   "name": "Airborne Empire",
@@ -2163,7 +2163,7 @@
    "2D",
    "Historical"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "1368140": {
   "name": "Corsair Cove",
@@ -3796,16 +3796,16 @@
    "Action Roguelike",
    "Automation",
    "First-Person",
-   "Cartoony",
    "Singleplayer",
-   "Indie",
+   "Cartoony",
    "Resource Management",
+   "Indie",
    "Stylized",
    "Building",
    "Cozy",
-   "Capybaras"
+   "Multiplayer"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-27"
  },
  "4358690": {
   "name": "Graveyard Keeper 2",
@@ -5177,7 +5177,7 @@
    "Sandbox",
    "Realistic"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "2679100": {
   "name": "Witchspire",
@@ -5793,7 +5793,7 @@
    "Adventure",
    "Management"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "600480": {
   "name": "Megaquarium",
@@ -5947,8 +5947,8 @@
   "steam_tags": [
    "Incremental",
    "Strategy",
-   "Simulation",
    "Casual",
+   "Simulation",
    "Resource Management",
    "Management",
    "Hand-drawn",
@@ -5961,7 +5961,7 @@
    "Arcade",
    "Cute"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "3547270": {
   "name": "Worming from Home",
@@ -6038,14 +6038,14 @@
    "Singleplayer",
    "Life Sim",
    "Trading",
-   "Immersive Sim",
    "First-Person",
+   "Immersive Sim",
    "Building",
    "Capitalism",
    "Sandbox",
    "Resource Management"
   ],
-  "tags_fetched": "2026-12-05"
+  "tags_fetched": "2026-12-27"
  },
  "4626940": {
   "name": "Scratch the Ticket",
@@ -6184,7 +6184,7 @@
    "Capitalism",
    "Management"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "4381180": {
   "name": "Coin Harvest",
@@ -8388,23 +8388,23 @@
   "fetched": "2026-10-30",
   "first_review": "2017-09-28",
   "steam_tags": [
-   "Resource Management",
-   "Moddable",
-   "Management",
-   "Simulation",
-   "Singleplayer",
    "Flight",
-   "Building",
    "Immersive Sim",
-   "Strategy",
+   "City Builder",
    "Sandbox",
    "Automation",
+   "Building",
    "Capitalism",
+   "Economy",
+   "Management",
+   "Transportation",
+   "Base Building",
+   "Strategy",
    "2D",
    "Top-Down",
-   "Realistic"
+   "Simulation"
   ],
-  "tags_fetched": "2026-10-30"
+  "tags_fetched": "2026-12-27"
  },
  "1380910": {
   "name": "Stardeus",
@@ -9254,7 +9254,7 @@
    "Tutorial",
    "Time Management"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "4917510": {
   "name": "Click&Fix",
@@ -19223,7 +19223,7 @@
    "Satire",
    "Casual"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-27"
  },
  "1731270": {
   "name": "Global City",
@@ -20341,7 +20341,7 @@
    "Sandbox",
    "Post-apocalyptic"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2026-12-27"
  },
  "1705140": {
   "name": "Final Profit: A Shop RPG",
@@ -23363,7 +23363,7 @@
    "Economy",
    "Fantasy"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2026-12-27"
  },
  "5167550": {
   "name": "MAR: Millions Are Rising",
@@ -25806,5 +25806,61 @@
    "Alternate History"
   ],
   "tags_fetched": "2026-12-25"
+ },
+ "5551820": {
+  "name": "Pave The Universe",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/6b77e9e19cb981a87fbaaab5cb8aa6d2bb4bc72e/header_alt_assets_0.jpg?t=1798053658",
+  "release_date": "2026-12-15",
+  "coming_soon": false,
+  "fetched": "2026-12-27",
+  "first_review": "2026-12-15",
+  "steam_tags": [
+   "Simulation",
+   "Incremental",
+   "Co-op",
+   "Automation",
+   "Space Sim",
+   "Job Simulator",
+   "Organizing",
+   "Building",
+   "Multiplayer",
+   "Online Co-Op",
+   "Funny",
+   "First-Person",
+   "Space",
+   "Cute",
+   "3D"
+  ],
+  "tags_fetched": "2026-12-27"
+ },
+ "5783200": {
+  "name": "Boom and Bust: A Minister's Dilemma",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798329336",
+  "release_date": "2026-12-26",
+  "coming_soon": false,
+  "fetched": "2026-12-27",
+  "first_review": "2026-12-26",
+  "steam_tags": [
+   "Simulation",
+   "Strategy",
+   "Economy",
+   "Grand Strategy",
+   "Immersive Sim",
+   "Education",
+   "Political Sim",
+   "Turn-Based Strategy",
+   "2D",
+   "Pixel Graphics",
+   "Stylized",
+   "Co-op Campaign",
+   "Singleplayer",
+   "1990's",
+   "Online Co-Op"
+  ],
+  "tags_fetched": "2026-12-27"
  }
 }
