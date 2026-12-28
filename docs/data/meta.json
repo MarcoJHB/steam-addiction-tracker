@@ -1403,11 +1403,11 @@
    "Sandbox",
    "Adventure",
    "Automation",
-   "Action-Adventure",
    "Co-op",
+   "Action-Adventure",
    "Exploration"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "1313140": {
   "name": "Cult of the Lamb",
@@ -5287,9 +5287,9 @@
    "Action",
    "Third Person",
    "Action-Adventure",
-   "Adventure"
+   "Base Building"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "346110": {
   "name": "ARK: Survival Evolved",
@@ -5457,7 +5457,7 @@
    "Building",
    "Choose Your Own Adventure"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "2295060": {
   "name": "Beyond These Stars",
@@ -5877,7 +5877,7 @@
    "Simulation",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "4173620": {
   "name": "I Know a Guy: Shady Life Simulator",
@@ -6950,7 +6950,7 @@
    "Capitalism",
    "Story Rich"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "2400510": {
   "name": "Dungeons & Degenerate Gamblers",
@@ -8014,7 +8014,7 @@
    "RPG",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "940230": {
   "name": "Geoplanetical",
@@ -8037,10 +8037,12 @@
    "Tactical",
    "Indie",
    "Early Access",
-   "Artificial Intelligence",
-   "Grand Strategy"
+   "Grand Strategy",
+   "RTS",
+   "Strategy",
+   "4X"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "1167820": {
   "name": "Airport Contraband",
@@ -9198,7 +9200,7 @@
    "Management",
    "Realistic"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-28"
  },
  "5077930": {
   "name": "Tire Dealer Simulator",
@@ -9310,7 +9312,7 @@
    "Life Sim",
    "Indie"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-28"
  },
  "1351210": {
   "name": "Gord",
@@ -13716,8 +13718,8 @@
    "Management",
    "Simulation",
    "Building",
-   "Funny",
    "Singleplayer",
+   "Funny",
    "Strategy",
    "Sandbox",
    "Indie",
@@ -13728,7 +13730,7 @@
    "City Builder",
    "Cozy"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "2860490": {
   "name": "Warota: I Live Next to The Demon King's Castle LOL",
@@ -13948,11 +13950,11 @@
    "First-Person",
    "Realistic",
    "Atmospheric",
-   "Capitalism",
    "Driving",
+   "Capitalism",
    "Economy"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "4943970": {
   "name": "Franchise Hockey Manager 13",
@@ -14064,7 +14066,7 @@
    "PvE",
    "Open World"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "4932820": {
   "name": "Bottle Flip Inc",
@@ -16703,7 +16705,7 @@
    "Casual",
    "Indie"
   ],
-  "tags_fetched": "2026-11-19"
+  "tags_fetched": "2026-12-28"
  },
  "1645820": {
   "name": "SurrounDead",
@@ -20777,19 +20779,19 @@
    "Simulation",
    "Crime",
    "Co-op",
-   "Management",
    "Multiplayer",
+   "Management",
    "First-Person",
    "Life Sim",
    "Sandbox",
    "Exploration",
    "Economy",
-   "Immersive Sim",
    "Pixel Graphics",
+   "Immersive Sim",
    "3D",
    "Time Management"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-28"
  },
  "2431590": {
   "name": "Starship Crafter",
@@ -24364,8 +24366,8 @@
   "first_review": "2026-12-11",
   "steam_tags": [
    "Automation",
-   "Farming Sim",
    "Incremental",
+   "Farming Sim",
    "Online Co-Op",
    "Life Sim",
    "Relaxing",
@@ -24375,11 +24377,11 @@
    "Simulation",
    "Casual",
    "3D",
-   "Collectathon",
    "Cleaning",
+   "Collectathon",
    "Co-op"
   ],
-  "tags_fetched": "2026-12-11"
+  "tags_fetched": "2026-12-28"
  },
  "3164960": {
   "name": "Hold The Mine",
