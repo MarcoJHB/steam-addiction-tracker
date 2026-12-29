@@ -1239,7 +1239,7 @@
    "Resource Management",
    "Fantasy"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "1588530": {
   "name": "Dungeon Alchemist",
@@ -2443,7 +2443,7 @@
    "Casual",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "3024130": {
   "name": "PAO PAO",
@@ -6128,7 +6128,7 @@
    "Isometric",
    "City Builder"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "4356780": {
   "name": "Screen Stocks",
@@ -6782,7 +6782,7 @@
    "First-Person",
    "Colorful"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "3180150": {
   "name": "Mall Simulator",
@@ -7090,7 +7090,7 @@
    "Third Person",
    "Assassins"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-29"
  },
  "481510": {
   "name": "Night in the Woods",
@@ -9480,7 +9480,7 @@
    "Atmospheric",
    "PvP"
   ],
-  "tags_fetched": "2026-12-08"
+  "tags_fetched": "2026-12-29"
  },
  "5251070": {
   "name": "Want a Bomb?",
@@ -10460,7 +10460,7 @@
    "Time Management",
    "Cute"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "1454970": {
   "name": "New Tales from the Borderlands",
@@ -13256,7 +13256,7 @@
    "Casual",
    "Simulation"
   ],
-  "tags_fetched": "2026-11-11"
+  "tags_fetched": "2026-12-29"
  },
  "5047230": {
   "name": "Combustor",
@@ -14234,7 +14234,7 @@
    "Automation",
    "Family Friendly"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-29"
  },
  "3124550": {
   "name": "Liquor Store Simulator",
@@ -14447,18 +14447,18 @@
    "Zombies",
    "Outbreak Sim",
    "Top-Down",
+   "Artificial Intelligence",
    "2D",
    "Singleplayer",
-   "PvE",
    "Military",
+   "PvE",
    "Simulation",
    "Management",
-   "Artificial Intelligence",
    "Early Access",
    "War",
    "Co-op"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "2174510": {
   "name": "Backseat Champions",
@@ -14500,21 +14500,21 @@
   "steam_tags": [
    "Online Co-Op",
    "Automation",
-   "Building",
+   "Artificial Intelligence",
    "Incremental",
+   "Building",
    "Simulation",
    "Base Building",
-   "Funny",
    "Co-op",
+   "Funny",
    "Multiplayer",
    "Resource Management",
    "Casual",
    "First-Person",
    "Management",
-   "3D",
-   "Historical"
+   "3D"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "4599880": {
   "name": "Grandma Left Me A Building",
@@ -24540,16 +24540,16 @@
    "Tactical RPG",
    "Sci-fi",
    "Real Time Tactics",
-   "Roguelike",
+   "Artificial Intelligence",
    "2.5D",
+   "Roguelike",
    "Isometric",
    "Pixel Graphics",
    "Top-Down",
    "Voxel",
-   "Aliens",
-   "Building"
+   "Aliens"
   ],
-  "tags_fetched": "2026-12-14"
+  "tags_fetched": "2026-12-29"
  },
  "4551060": {
   "name": "Salt and Soil: A Frontier Family Sim",
@@ -25864,5 +25864,33 @@
    "Online Co-Op"
   ],
   "tags_fetched": "2026-12-27"
+ },
+ "4090330": {
+  "name": "Mall Rivals",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4090330/e10565b5b4fcd9b55b2cedbd12145bc14b6af43e/header.jpg?t=1797161686",
+  "release_date": "2026-08-27",
+  "coming_soon": false,
+  "fetched": "2026-12-29",
+  "first_review": "2026-03-24",
+  "steam_tags": [
+   "Simulation",
+   "PvP",
+   "Online Co-Op",
+   "Job Simulator",
+   "Replay Value",
+   "Sandbox",
+   "Economy",
+   "Multiplayer",
+   "Resource Management",
+   "Management",
+   "Building",
+   "Life Sim",
+   "Co-op",
+   "Singleplayer",
+   "3D"
+  ],
+  "tags_fetched": "2026-12-29"
  }
 }
