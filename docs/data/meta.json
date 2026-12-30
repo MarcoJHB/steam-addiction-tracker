@@ -12444,7 +12444,7 @@
    "Building",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-11-09"
+  "tags_fetched": "2026-12-30"
  },
  "5132310": {
   "name": "High Voltage",
@@ -13870,7 +13870,7 @@
    "Top-Down",
    "3D"
   ],
-  "tags_fetched": "2026-12-13"
+  "tags_fetched": "2026-12-30"
  },
  "860890": {
   "name": "Factory Town",
@@ -15238,21 +15238,21 @@
   "steam_tags": [
    "Auto Battler",
    "Incremental",
-   "Relaxing",
    "Tower Defense",
+   "Relaxing",
    "2D",
    "Zombies",
    "Singleplayer",
    "Top-Down",
    "Dark Humor",
    "Casual",
-   "Colorful",
    "Fantasy",
+   "Colorful",
    "Medieval",
    "Automation",
    "Resource Management"
   ],
-  "tags_fetched": "2026-12-03"
+  "tags_fetched": "2026-12-30"
  },
  "4321920": {
   "name": "Topdeck Automat",
@@ -16817,7 +16817,7 @@
    "Shooter",
    "RPG"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-30"
  },
  "285920": {
   "name": "TerraTech",
@@ -22275,7 +22275,7 @@
    "Realistic",
    "Capitalism"
   ],
-  "tags_fetched": "2026-12-04"
+  "tags_fetched": "2026-12-30"
  },
  "4614970": {
   "name": "Plink Lab",
@@ -25892,5 +25892,33 @@
    "3D"
   ],
   "tags_fetched": "2026-12-29"
+ },
+ "5695060": {
+  "name": "No More BzZz",
+  "type": "game",
+  "is_free": false,
+  "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/8f7701faee2a8449ca20b2862a5a132bf2777a46/header.jpg?t=1798541644",
+  "release_date": "2026-12-29",
+  "coming_soon": false,
+  "fetched": "2026-12-30",
+  "first_review": "2026-12-29",
+  "steam_tags": [
+   "Incremental",
+   "Automation",
+   "Simulation",
+   "Co-op",
+   "Indie",
+   "FPS",
+   "Comedy",
+   "3D",
+   "Building",
+   "First-Person",
+   "Funny",
+   "Multiplayer",
+   "Online Co-Op",
+   "Singleplayer",
+   "Casual"
+  ],
+  "tags_fetched": "2026-12-30"
  }
 }
