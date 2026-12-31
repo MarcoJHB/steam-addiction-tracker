@@ -1211,7 +1211,7 @@
    "Atmospheric",
    "Transportation"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "975370": {
   "name": "Dwarf Fortress",
@@ -1687,7 +1687,7 @@
    "Tactical RPG",
    "Pixel Graphics"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "3590290": {
   "name": "DIVE or DIE - Children of Rain",
@@ -1783,8 +1783,8 @@
   "fetched": "2026-10-27",
   "first_review": "2024-10-16",
   "steam_tags": [
-   "Automation",
    "Open World Survival Craft",
+   "Automation",
    "Base Building",
    "Crafting",
    "Sandbox",
@@ -1799,7 +1799,7 @@
    "Resource Management",
    "3D"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1029780": {
   "name": "Going Medieval",
@@ -3917,7 +3917,7 @@
    "Casual",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "4364930": {
   "name": "Birb",
@@ -4050,14 +4050,14 @@
    "Exploration",
    "Survival",
    "Adventure",
-   "Simulation",
    "Base Building",
+   "Simulation",
    "Strategy",
    "Action",
    "RPG",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "293760": {
   "name": "Automation - The Car Company Tycoon Game",
@@ -4533,7 +4533,7 @@
    "Underground",
    "Casual"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "4170200": {
   "name": "Data Center",
@@ -5429,7 +5429,7 @@
    "Singleplayer",
    "First-Person"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "916440": {
   "name": "Anno 1800",
@@ -6530,7 +6530,7 @@
    "Simulation",
    "Turn-Based Tactics"
   ],
-  "tags_fetched": "2026-11-28"
+  "tags_fetched": "2026-12-31"
  },
  "4487060": {
   "name": "Northgard Battlegrounds",
@@ -6683,8 +6683,8 @@
   "first_review": "2021-01-21",
   "steam_tags": [
    "Automation",
-   "Space",
    "Base Building",
+   "Space",
    "Building",
    "Resource Management",
    "Open World",
@@ -6698,7 +6698,7 @@
    "Space Sim",
    "3D"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "2237970": {
   "name": "Outpath",
@@ -7118,7 +7118,7 @@
    "Mystery",
    "Platformer"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1449110": {
   "name": "The Outer Worlds 2",
@@ -7398,7 +7398,7 @@
    "Survival",
    "Post-apocalyptic"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1324130": {
   "name": "Stranded: Alien Dawn",
@@ -7802,8 +7802,8 @@
   "fetched": "2026-10-28",
   "first_review": "2020-10-06",
   "steam_tags": [
-   "Strategy",
    "Political Sim",
+   "Strategy",
    "Management",
    "Simulation",
    "Economy",
@@ -7818,7 +7818,7 @@
    "2D",
    "Minimalist"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "2276930": {
   "name": "Chillquarium",
@@ -9032,7 +9032,7 @@
    "Sandbox",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "979110": {
   "name": "Space Haven",
@@ -9116,7 +9116,7 @@
    "Funny",
    "Hand-drawn"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "5304530": {
   "name": "AUTOMATE DEATH",
@@ -9816,7 +9816,7 @@
    "Singleplayer",
    "Adventure"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "3159330": {
   "name": "Assassin’s Creed Shadows",
@@ -13172,7 +13172,7 @@
    "Multiplayer",
    "Controller"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "4335460": {
   "name": "BOXROOM",
@@ -13898,7 +13898,7 @@
    "Moddable",
    "Trains"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "4459590": {
   "name": "Slotbound",
@@ -19947,11 +19947,11 @@
    "Action",
    "Wargame",
    "Team-Based",
-   "Online Co-Op",
    "War",
+   "Online Co-Op",
    "Massively Multiplayer"
   ],
-  "tags_fetched": "2026-11-26"
+  "tags_fetched": "2026-12-31"
  },
  "4989110": {
   "name": "TCG Shop Life",
@@ -20707,7 +20707,7 @@
    "City Builder",
    "3D"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "2553040": {
   "name": "Nested Lands",
@@ -21155,7 +21155,7 @@
    "Resource Management",
    "Destruction"
   ],
-  "tags_fetched": "2026-12-01"
+  "tags_fetched": "2026-12-31"
  },
  "5073430": {
   "name": "Worm Capitalist",
@@ -21267,7 +21267,7 @@
    "Voxel",
    "RPG"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "300570": {
   "name": "Infinifactory",
@@ -21295,7 +21295,7 @@
    "Great Soundtrack",
    "Strategy"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "344850": {
   "name": "Big Pharma",
@@ -21323,7 +21323,7 @@
    "2D",
    "Sandbox"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "574720": {
   "name": "Little Big Workshop",
@@ -21351,7 +21351,7 @@
    "Base Building",
    "Funny"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "591370": {
   "name": "Production Line : Car factory simulation",
@@ -21379,7 +21379,7 @@
    "Realistic",
    "Replay Value"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "732050": {
   "name": "Voxel Tycoon",
@@ -21407,7 +21407,7 @@
    "Cute",
    "Relaxing"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "979120": {
   "name": "Autonauts",
@@ -21435,7 +21435,7 @@
    "Management",
    "Agriculture"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1127400": {
   "name": "Mindustry",
@@ -21463,7 +21463,7 @@
    "PvE",
    "Sci-fi"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1318690": {
   "name": "shapez",
@@ -21491,7 +21491,7 @@
    "Moddable",
    "Simulation"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1450900": {
   "name": "Desynced",
@@ -21519,7 +21519,7 @@
    "Resource Management",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1457320": {
   "name": "Techtonica",
@@ -21547,7 +21547,7 @@
    "First-Person",
    "Co-op"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1501610": {
   "name": "Nova Lands",
@@ -21575,7 +21575,7 @@
    "Building",
    "2D"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1511460": {
   "name": "InfraSpace",
@@ -21603,7 +21603,7 @@
    "Crafting",
    "Moddable"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "1817800": {
   "name": "Oddsparks: An Automation Adventure",
@@ -21631,7 +21631,7 @@
    "RTS",
    "City Builder"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "5279840": {
   "name": "SCRAPSCRAP",
@@ -21650,16 +21650,16 @@
    "3D",
    "First-Person",
    "Post-apocalyptic",
-   "Futuristic",
    "Automation",
+   "Futuristic",
+   "Cleaning",
    "Physics",
    "Singleplayer",
-   "Cleaning",
-   "Controller",
-   "Collectathon",
-   "Job Simulator"
+   "Artificial Intelligence",
+   "Co-op",
+   "Controller"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "2464880": {
   "name": "Terracards",
@@ -24700,22 +24700,22 @@
   "first_review": "2026-12-15",
   "steam_tags": [
    "Sandbox",
+   "Relaxing",
    "Casual",
    "Simulation",
-   "Relaxing",
    "Physics",
    "Hidden Object",
    "Top-Down",
    "Indie",
    "Building",
    "Colorful",
+   "Cozy",
    "City Builder",
    "Decorating",
-   "Cozy",
    "3D",
    "Singleplayer"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "5578780": {
   "name": "DYNASTY: Silk & Blood",
@@ -24867,23 +24867,23 @@
   "fetched": "2026-12-16",
   "first_review": "2026-12-15",
   "steam_tags": [
+   "Artificial Intelligence",
    "Strategy",
    "RTS",
    "Action RTS",
-   "Tactical",
    "War",
-   "Old School",
+   "Tactical",
    "Base Building",
-   "Artificial Intelligence",
+   "Old School",
    "Resource Management",
    "Isometric",
-   "Singleplayer",
    "Real Time Tactics",
+   "Singleplayer",
    "Modern",
    "Early Access",
    "Violent"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2026-12-31"
  },
  "4806510": {
   "name": "Island Miner",
