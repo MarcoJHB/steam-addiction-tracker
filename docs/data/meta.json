@@ -753,7 +753,7 @@
    "Real-Time with Pause",
    "Space"
   ],
-  "tags_fetched": "2026-12-09"
+  "tags_fetched": "2027-01-01"
  },
  "690830": {
   "name": "Foundation",
@@ -2135,7 +2135,7 @@
    "Real-Time with Pause",
    "Difficult"
   ],
-  "tags_fetched": "2026-12-17"
+  "tags_fetched": "2027-01-01"
  },
  "3024040": {
   "name": "Stronghold Crusader: Definitive Edition",
@@ -2851,8 +2851,8 @@
    "Indie",
    "Life Sim",
    "RPG",
-   "Early Access",
    "Management",
+   "Early Access",
    "Dystopian",
    "Strategy RPG",
    "Building",
@@ -2860,10 +2860,10 @@
    "Mystery",
    "Open World",
    "Singleplayer",
-   "Investigation",
-   "Resource Management"
+   "Resource Management",
+   "Investigation"
   ],
-  "tags_fetched": "2026-11-17"
+  "tags_fetched": "2027-01-01"
  },
  "3070070": {
   "name": "TCG Card Shop Simulator",
@@ -5373,7 +5373,7 @@
    "Survival Horror",
    "Action"
   ],
-  "tags_fetched": "2026-12-17"
+  "tags_fetched": "2027-01-01"
  },
  "3041230": {
   "name": "Windrose",
@@ -6268,7 +6268,7 @@
    "Shop Keeper",
    "Automation"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2027-01-01"
  },
  "1602000": {
   "name": "Hotel Architect",
@@ -6408,7 +6408,7 @@
    "Romance",
    "Time Management"
   ],
-  "tags_fetched": "2026-12-17"
+  "tags_fetched": "2027-01-01"
  },
  "2085660": {
   "name": "Devices Tycoon",
@@ -8864,7 +8864,7 @@
    "Character Customization",
    "PvP"
   ],
-  "tags_fetched": "2026-12-12"
+  "tags_fetched": "2027-01-01"
  },
  "2928410": {
   "name": "Under Par Golf Architect",
@@ -10544,7 +10544,7 @@
    "Singleplayer",
    "Soundtrack"
   ],
-  "tags_fetched": "2026-12-16"
+  "tags_fetched": "2027-01-01"
  },
  "569480": {
   "name": "Kingdoms and Castles",
@@ -14346,7 +14346,7 @@
    "Turn-Based Tactics",
    "Military"
   ],
-  "tags_fetched": "2026-12-07"
+  "tags_fetched": "2027-01-01"
  },
  "2718320": {
   "name": "Green Again",
@@ -18553,7 +18553,7 @@
    "Sports",
    "Economy"
   ],
-  "tags_fetched": "2026-12-07"
+  "tags_fetched": "2027-01-01"
  },
  "897450": {
   "name": "The Survivalists",
@@ -18878,18 +18878,18 @@
    "Capitalism",
    "Economy",
    "Management",
-   "Resource Management",
-   "Retro",
+   "Shop Keeper",
    "Pixel Graphics",
+   "Retro",
+   "Resource Management",
    "1990's",
    "Cozy",
    "Relaxing",
    "Point & Click",
    "Automation",
-   "Casual",
-   "2D"
+   "Casual"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2027-01-01"
  },
  "3105440": {
   "name": "Heroes of Might and Magic: Olden Era",
@@ -19281,7 +19281,7 @@
    "Open World",
    "Sandbox"
   ],
-  "tags_fetched": "2026-11-24"
+  "tags_fetched": "2027-01-01"
  },
  "2896380": {
   "name": "Beyond the Map",
@@ -25163,7 +25163,7 @@
    "Job Simulator",
    "Multiplayer"
   ],
-  "tags_fetched": "2026-12-17"
+  "tags_fetched": "2027-01-01"
  },
  "1459800": {
   "name": "Fakutori",
